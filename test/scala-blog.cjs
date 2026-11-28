@@ -12,6 +12,14 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       8,
       "Three historical workshops, four 2026 event reports, and the group photo story are published"
     );
+    for (const card of await page.locator(".scala-blog-card").all()) {
+      assert.equal(await card.locator(":scope > a > img").count(), 1, "Every published post has one preview image");
+      const arrow = card.locator(".scala-blog-card-arrow");
+      assert.equal(await arrow.count(), 1, "Every card has one compact arrow link");
+      assert.equal(await arrow.getAttribute("href"), await card.locator("h2 a").getAttribute("href"));
+      assert.match(await arrow.getAttribute("aria-label"), /^Read post: .+/);
+      assert.equal(await arrow.locator('svg[aria-hidden="true"]').count(), 1);
+    }
     const posts = await page.locator(".scala-blog-card h2 a").evaluateAll((links) => links.map((a) => a.getAttribute("href")));
     for (const path of ["/blog/", ...posts.map((url) => url.replace("/al-folio", ""))]) {
       const response = await page.goto(`${base}${path}`);
@@ -24,9 +32,9 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
           "2023 programme links stay with the archived meeting"
         );
       }
-      if (/group-photos|cominds-workshop-2024|eurotug2023/.test(path)) {
-        assert.equal(await page.locator(".post-content img").count(), 0, "Non-TU Delft photographs stay excluded");
-      }
+      const photoCounts = { "/blog/2026/group-photos/": 3, "/blog/2024/cominds-workshop-2024/": 8, "/blog/2023/eurotug2023/": 1 };
+      if (photoCounts[path])
+        assert.equal(await page.locator(".post-content img").count(), photoCounts[path], "Approved event and group photos remain visible");
       for (const image of await page.locator("main img").all()) {
         await image.evaluate((img) => img.decode());
         assert.ok(await image.evaluate((img) => img.naturalWidth > 0));

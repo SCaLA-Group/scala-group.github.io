@@ -525,3 +525,12 @@ simone-mombelli:
   links:
     - label: Project details
       url: /teaching/projects/member-simone-mombelli/
+
+daan-gruntjes:
+  teaching_project_id: member-daan-gruntjes
+  kind: Master’s thesis project
+  title_is_descriptive: true
+  source_note: Topic-level summary from supervision notes; descriptive title, with the research question still being refined.
+  review_source: 2026-11-18-meeting-with-daan-gruntjes.md
+  reviewed_on: "2026-11-28"
+  link_label: Thesis project

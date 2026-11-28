@@ -98,11 +98,15 @@ References
   doi         = {10.1145/3802822},
   journal     = {ACM Trans. Math. Softw.},
   keywords    = {published, reviewed},
-  month       = {March},
+  month       = {June},
   preprint    = {https://arxiv.org/abs/2503.08126},
   title       = {Trilinos: Enabling Scientific Computing Across Diverse Hardware Architectures at Scale},
   url         = {https://dl.acm.org/doi/10.1145/3802822},
-  year        = {2026}
+  year        = {2026},
+  volume      = {52},
+  number      = {2},
+  eid         = {12},
+  pages       = {12},
 }
 
 @article{Heinlein:2026:MBO,
@@ -140,16 +144,20 @@ References
 @article{Heinlein:2025:CDF,
   abbr        = {ACM TOMS},
   abstract    = {In this work, restricted additive Schwarz (RAS) and optimized restricted additive Schwarz (ORAS) preconditioners from the Trilinos package FROSch (Fast and Robust Overlapping Schwarz) are employed to solve model problems implemented using deal.II (differential equations analysis library). Therefore, a Tpetra-based interface for coupling deal.II and FROSch is implemented. While RAS preconditioners have been available before, ORAS preconditioners have been newly added to FROSch. The deal.II--FROSch interface works for both Lagrange-based and Nédélec finite elements. Here, as model problems, nonstationary, nonlinear, variational-monolithic fluid-structure interaction and the indefinite time-harmonic Maxwell's equations are considered. Several numerical experiments in two and three spatial dimensions confirm the performance of the preconditioners as well as the FROSch-deal.II interface. In conclusion, the overall software interface is straightforward and easy to use while giving satisfactory solver performances for challenging PDE systems.},
-  author      = {Heinlein, Alexander and Kinnewig, Sebastian and Wick, Thomas},
+  author      = {Kinnewig, Sebastian and Heinlein, Alexander and Wick, Thomas},
   bibtex_show = {true},
   doi         = {10.1145/3766906},
   journal     = {ACM Trans. Math. Softw.},
   keywords    = {published, reviewed},
-  month       = {September},
+  month       = {December},
   preprint    = {https://arxiv.org/abs/2410.22871},
   title       = {Coupling deal.{II} and {FROSch}: {A} {Sustainable} and {Accessible} ({O}){RAS} {Preconditioner}},
   url         = {https://dl.acm.org/doi/10.1145/3766906},
-  year        = {2025}
+  year        = {2025},
+  volume      = {51},
+  number      = {4},
+  eid         = {22},
+  pages       = {22},
 }
 
 @article{Zandbergen:2025:IPT,
@@ -441,7 +449,7 @@ References
   pages       = {112347},
   title       = {Towards parallel time-stepping for the numerical simulation of atherosclerotic plaque growth},
   url         = {https://www.sciencedirect.com/science/article/pii/S0021999123004424},
-  volume      = {},
+  volume      = {491},
   year        = {2023}
 }
 
@@ -456,11 +464,11 @@ References
   issn        = {},
   journal     = {Computational Methods in Applied Mathematics},
   keywords    = {published, reviewed},
-  number      = {},
-  pages       = {},
+  number      = {4},
+  pages       = {953--968},
   title       = {A Multi-Level Extension of the {GDSW} Overlapping {Schwarz} Preconditioner in Two Dimensions},
   url         = {https://doi.org/10.1515/cmam-2022-0168},
-  volume      = {},
+  volume      = {23},
   year        = {2023}
 }
 
@@ -592,12 +600,12 @@ References
   doi         = {10.1137/21M1433605},
   journal     = {SIAM Journal on Scientific Computing},
   keywords    = {published, reviewed},
-  number      = {},
-  pages       = {152-S172},
+  number      = {3},
+  pages       = {S152--S172},
   preprint    = {https://kups.ub.uni-koeln.de/id/eprint/52537},
   title       = {Adaptive nonlinear domain decomposition methods with an application to the $p$-Laplacian},
   url         = {https://epubs.siam.org/doi/pdf/10.1137/21M1433605},
-  volume      = {},
+  volume      = {45},
   year        = {2022}
 }
 
@@ -610,11 +618,11 @@ References
   doi         = {10.1557/s43580-022-00321-3},
   journal     = {MRS Advances},
   keywords    = {published, reviewed},
-  number      = {},
-  pages       = {},
+  number      = {30},
+  pages       = {706--712},
   title       = {Irradiation-dependent Topology Optimization of Metallization Grid Patterns and Variation of Contact Layer Thickness used for Latitude-based Yield Gain of Thin-film Solar Modules},
   url         = {https://doi.org/10.1557/s43580-022-00321-3},
-  volume      = {},
+  volume      = {7},
   year        = {2022}
 }
 
@@ -783,7 +791,8 @@ References
   keywords    = {published},
   title       = {Choosing the Subregions in Three-Level FROSch Preconditioners},
   url         = {https://www.scipedia.com/public/Hainlein_et_al_2021},
-  year        = {2021}
+  year        = {2021},
+  doi         = {10.23967/wccm-eccomas.2020.084},
 }
 
 @article{Heinlein:2021:CML2,
@@ -1288,18 +1297,23 @@ References
 
 # accepted
 
-@techreport{Meng:2026:OML,
+@article{Meng:2026:OML,
   abbr        = {MLCSE},
   abstract    = {Systems of equations arise in a wide range of scientific and engineering applications. The present work focuses on solvers for systems of general equations, including but not limited to those arising from partial differential equations. These systems can be broadly categorized into linear and nonlinear problems. For large linear systems, iterative solvers are generally preferred over direct methods due to the latter's superlinear growth of computational costs. Although convergence theory is well-developed under certain assumptions on the coefficient matrix, many classes of systems still pose open challenges. These difficulties become even more severe for systems of nonlinear equations, where nonlinear solvers typically rely on repeated linearization. For example, Newton's method may even converge quadratically near the solution; it can also converge slowly or diverge when the initial guess is not chosen appropriately. A wide range of solvers with diverse variants and hyperparameter settings exists, and the development of efficient and robust iterative methods remains an active area of research. Recently, machine learning (ML) techniques have been applied to enhance the efficiency of classical iterative methods while preserving their interpretability and reliability. We refer to these ML-enhanced iterative methods as hybrid iterative methods, in the sense that they combine classical iterative methods with ML. This paper provides a comprehensive overview of state-of-the-art approaches to constructing hybrid iterative methods for both systems of linear and nonlinear equations, while also discussing open challenges and outlining potential directions for future research.},
   author      = {Yuhuang Meng and Jing Zhao and Alexander Heinlein},
   bibtex_show = {true},
   journal     = {Machine Learning for Computational Science and Engineering},
-  keywords    = {accepted, reviewed, recent},
-  month       = {October},
-  note        = {Accepted for publication in Machine Learning for Computational Science and Engineering},
+  keywords    = {published, reviewed, recent},
+  month       = {November},
   preprint    = {https://arxiv.org/abs/2610.07211},
   title       = {An overview of machine learning-enhanced iterative methods for systems of linear and nonlinear equations},
-  year        = {2026}
+  year        = {2026},
+  doi         = {10.1007/s44379-026-00102-x},
+  volume      = {2},
+  number      = {2},
+  eid         = {58},
+  pages       = {58},
+  url         = {https://link.springer.com/article/10.1007/s44379-026-00102-x},
 }
 
 @article{Howard:2025:FBK,
@@ -1443,7 +1457,8 @@ References
   month       = {November},
   note        = {Submitted},
   title       = {Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks},
-  year        = {2026}
+  year        = {2026},
+  preprint    = {https://arxiv.org/abs/2611.05659},
 }
 
 @techreport{Cumaru:2026:AMF,

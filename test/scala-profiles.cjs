@@ -23,7 +23,9 @@ const data = JSON.parse(
       if (member.id === "alexander-heinlein") {
         assert.equal(member.photo, "/assets/img/people/alexander-heinlein.jpg", "Owner-requested supplied portrait");
       } else if (member.photo) {
-        const photo = new URL(member.photo);
+        assert.ok(member.photo_source, `Portrait provenance: ${member.id}`);
+        assert.ok(member.photo.startsWith("/assets/img/people/"), `Local portrait cache: ${member.id}`);
+        const photo = new URL(member.photo_source);
         const origin =
           photo.hostname === "t.e7096c671.entry.domains"
             ? new URL(decodeURIComponent(photo.pathname.slice(photo.pathname.indexOf("https%3A"))))
@@ -33,6 +35,17 @@ const data = JSON.parse(
       const response = await page.goto(`${base}/people/${member.id}/`);
       assert.equal(response.status(), 200, member.id);
       assert.equal(await page.locator(".scala-profile-hero").count(), 1);
+      if (member.photo) {
+        const portrait = page.locator(".scala-profile-hero img[data-portrait-initials]");
+        assert.equal(await portrait.count(), 1, `Portrait present: ${member.id}`);
+        assert.ok(
+          await portrait.evaluate(async (image) => {
+            await image.decode();
+            return image.naturalWidth > 0;
+          }),
+          `Portrait loaded: ${member.id}`
+        );
+      }
       assert.equal(await page.locator('.scala-breadcrumb a[href="/al-folio/group/"]').count(), 1);
       assert.equal(await page.locator("#project").count(), 1);
       assert.equal(await page.locator(".post-content pre.highlight").count(), 0, `Escaped profile markup: ${member.id}`);

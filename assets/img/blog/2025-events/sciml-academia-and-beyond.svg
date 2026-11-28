@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Scientific ML. In practice.</title>
+  <desc id="desc">Original event cover for Scientific Machine Learning in Academia and Beyond, June 17, 2025, Utrecht.</desc>
+  <rect width="1200" height="675" fill="#0c2340" />
+  <rect width="1200" height="8" fill="#00a6d6" />
+  <circle cx="1130" cy="330" r="345" fill="#102e47" />
+  <path d="M840 220L1050 220L945 440ZM840 220L1120 390M1050 220L790 390M790 390H1120M945 440V160" fill="none" stroke="#7bd6eb" stroke-width="4" opacity=".65" />
+  <g stroke="#c1eff6" stroke-width="3">
+    <circle cx="840" cy="220" r="40" fill="#1b506a" />
+    <circle cx="1050" cy="220" r="40" fill="#176780" />
+    <circle cx="790" cy="390" r="27" fill="#176780" />
+    <circle cx="1120" cy="390" r="27" fill="#1b506a" />
+    <circle cx="945" cy="440" r="40" fill="#2596be" />
+    <circle cx="945" cy="160" r="24" fill="#2596be" />
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="93" fill="#7bd6eb" font-size="22" letter-spacing="2">SCIML WORKSHOP · 2025</text>
+    <text x="60" y="292" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Scientific ML.</text>
+    <text x="60" y="376" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">In practice.</text>
+    <path d="M60 498H710" stroke="#45627b" />
+    <text x="60" y="552" fill="#c6d9e6" font-size="24" letter-spacing="1">JUNE 17 · UTRECHT</text>
+  </g>
+</svg>

@@ -6,7 +6,7 @@ permalink: "/teaching/courses/2022-2023-q1-fundamentals-of-ai-recommender-system
 nav: false
 ---
 
-**Instructors:** Alexander Heinlein and Martin van Gijzen
+**Instructors:** {% include linked_member_names.liquid names='Alexander Heinlein and Martin van Gijzen' %}
 
 ## Lecture topics and videos
 

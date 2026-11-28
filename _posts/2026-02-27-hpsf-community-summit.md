@@ -5,6 +5,8 @@ date: 2026-02-27
 last_modified_at: 2026-11-28
 permalink: /blog/2026/hpsf-community-summit/
 description: Alexander Heinlein served on the organizing and program committees of the HPSF Community Summit in Braunschweig.
+thumbnail: /assets/img/blog/2026-events/hpsf-community-summit.svg
+thumbnail_credit: Original SCaLA event cover
 categories: Workshops
 tags: hpsf parallel-computing trilinos community
 author: Alexander Heinlein

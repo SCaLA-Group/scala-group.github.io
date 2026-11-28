@@ -5,6 +5,8 @@ date: 2025-06-17
 last_modified_at: 2026-11-28
 permalink: /blog/2025/sciml-academia-and-beyond/
 description: Alexander Heinlein co-organized a joint workshop on scientific machine learning in research and industry in Utrecht.
+thumbnail: /assets/img/blog/2025-events/sciml-academia-and-beyond.svg
+thumbnail_credit: Original SCaLA event cover
 categories: Workshops
 tags: scientific-machine-learning 4tu aim community
 author: Alexander Heinlein

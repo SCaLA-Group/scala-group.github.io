@@ -1,6 +1,6 @@
 # Website image-rights audit — 25 October 2026
 
-Current selection policy: photographs are restricted to official TU Delft sources as of November 28, 2026. Non-TU Delft photographs described in this historical audit are now excluded from public pages and the build. See [the current checklist](IMAGE_REUSE_CHECKLIST.md). Research figures and official software logos are retained.
+Current selection policy: the official TU Delft source restriction applies only to individual profile portraits, with Alexander’s supplied portrait as an explicit exception. Following his clarification, event photographs and supplied group photos are restored. See [the current checklist](IMAGE_REUSE_CHECKLIST.md). Research figures and official software logos are retained.
 
 ## Scope and conclusion
 

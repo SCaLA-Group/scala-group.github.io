@@ -3,7 +3,6 @@ ems: EMS
 tutorial: Tutorial
 trilinos: Trilinos
 4tu: 4TU
-docker: Docker
 community: Community
 photos: Photos
 numerical-solvers: Numerical solvers

@@ -13,8 +13,9 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     await gallery.locator("[data-gallery-controls]").waitFor({ state: "visible" });
     const total = await gallery.locator("[data-gallery-slide]").count();
     const position = (index) => `${index}/${total}`;
-    assert.equal(total, 7, "Four research slides and three software slides");
-    assert.equal(await gallery.locator('[data-gallery-kind="group"]').count(), 0);
+    assert.equal(total, 8, "Four research slides, three software slides, and one group photo");
+    assert.equal(await gallery.locator('[data-gallery-kind="group"]').count(), 1);
+    assert.equal(await gallery.locator('[data-gallery-kind="group"] .scala-gallery-action').getAttribute("href"), "/al-folio/group/#group-photos");
     assert.equal((await gallery.textContent()).includes("FEDDLib"), false, "FEDDLib is mentioned on Software, not featured on the homepage");
     assert.equal(await gallery.locator('[data-gallery-kind="research"]').count(), 4);
     const finiteBasis = gallery

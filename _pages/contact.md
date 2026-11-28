@@ -8,7 +8,7 @@ nav: false
 
 ## Start a conversation
 
-For collaborations, research visits, and student projects, contact **Alexander Heinlein**, who coordinates inquiries for the group: [a.heinlein@tudelft.nl](mailto:a.heinlein@tudelft.nl).
+For collaborations, research visits, and student projects, contact **[Alexander Heinlein]({{ "/people/alexander-heinlein/" | relative_url }})**, who coordinates inquiries for the group: [a.heinlein@tudelft.nl](mailto:a.heinlein@tudelft.nl).
 
 You can also contact researchers directly through the [Group page]({{ '/group/' | relative_url }}).
 

@@ -69,14 +69,14 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _layouts/post.liquid
     upstream_sha256: b70376c20e97692e319650efd8db6e224439f4ea3257bc32a04b3299d54ad94b
-    local_sha256: aefce703da2b831c7973a22d841e4e966cf995575ad628823ffda864b9bff67f
+    local_sha256: 23ea72f4e93e9faaafe82a5f79845fbb6b513cabcb42a1ed1ee577472e5cb9a2
     acknowledged_at: "2026-11-28"
   assets/css/main.scss:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: assets/css/main.scss
     upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
-    local_sha256: 7c8ba4baa3b91708699cee91eee9aac6a8d914a9249ea853d3cf07c09db2b554
+    local_sha256: d45720126997c7402f5996c140d0020a867726414fc9af20f3c5b7ba41e19052
     acknowledged_at: "2026-11-28"
   assets/js/bibsearch.js:
     owner: al_folio_core

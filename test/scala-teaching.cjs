@@ -15,6 +15,17 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     const internship = page.locator('[aria-labelledby="teaching-students"] li').filter({ hasText: "Simone Mombelli" });
     assert.equal(await internship.count(), 1, "The overview includes ongoing research internships");
     assert.match(await internship.textContent(), /Research internship/);
+    assert.equal(await internship.locator(".scala-teaching-summary-meta a").getAttribute("href"), "/al-folio/people/simone-mombelli/");
+    assert.equal(await internship.locator("h3 a").getAttribute("href"), "/al-folio/teaching/projects/member-simone-mombelli/");
+    await page.goto(`${base}/teaching/projects/member-kaylee-directo/`);
+    assert.equal(await page.getByRole("link", { name: "Kaylee Directo", exact: true }).getAttribute("href"), "/al-folio/people/kaylee-directo/");
+    assert.equal(
+      await page.locator("article").getByRole("link", { name: "Alexander Heinlein", exact: true }).getAttribute("href"),
+      "/al-folio/people/alexander-heinlein/"
+    );
+    await page.goto(`${base}/people/kaylee-directo/`);
+    assert.equal(await page.locator("#project h3 a").getAttribute("href"), "/al-folio/teaching/projects/member-kaylee-directo/");
+
     await page.goto(`${base}/teaching/master-thesis-projects/`);
     const externalProject = page.locator("#project-master-thesis-projects-20-pinns-longtime-behavior");
     assert.equal(await externalProject.getAttribute("data-university"), "tu-braunschweig");

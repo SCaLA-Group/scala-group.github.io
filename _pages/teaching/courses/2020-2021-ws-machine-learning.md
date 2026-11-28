@@ -6,7 +6,7 @@ permalink: "/teaching/courses/2020-2021-ws-machine-learning/"
 nav: false
 ---
 
-**Instructors:** Alexander Heinlein
+**Instructors:** {% include linked_member_names.liquid names='Alexander Heinlein' %}
 
 ## Time and Location
 

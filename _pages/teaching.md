@@ -36,7 +36,7 @@ nav_order: 5
   <section aria-labelledby="teaching-students">
     <div class="scala-teaching-section-heading">
       <h2 id="teaching-students">Current student research</h2>
-      <a href="{{ '/group/#master-students' | relative_url }}">Meet the students</a>
+      <a href="{{ '/group/#master-students' | relative_url }}">View student profiles</a>
     </div>
     <ul class="scala-teaching-summary-list">
       {% for member in site.data.people %}
@@ -44,8 +44,8 @@ nav_order: 5
           {% assign member_project = site.data.member_projects[member.id] %}
           {% assign teaching_project = site.data.teaching.projects | where: 'id', member_project.teaching_project_id | first %}
           <li>
-            <h3><a href="{{ member.profile_url | relative_url }}#project">{{ member_project.title | default: teaching_project.title | escape }}</a></h3>
-            <p class="scala-teaching-summary-meta">{{ member.name | escape }} · {% case member.category %}{% when 'master students' %}Master’s thesis{% when 'bachelor students' %}Bachelor’s thesis{% when 'internship students' %}Research internship{% endcase %}</p>
+            <h3>{% if teaching_project %}<a href="{{ teaching_project.url | relative_url }}">{% else %}<a href="{{ member.profile_url | relative_url }}#project">{% endif %}{{ member_project.title | default: teaching_project.title | escape }}</a></h3>
+            <p class="scala-teaching-summary-meta"><a href="{{ member.profile_url | relative_url }}">{{ member.name | escape }}</a> · {% case member.category %}{% when 'master students' %}Master’s thesis{% when 'bachelor students' %}Bachelor’s thesis{% when 'internship students' %}Research internship{% endcase %}</p>
           </li>
         {% endif %}
       {% endfor %}

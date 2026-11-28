@@ -5,7 +5,13 @@
 <section id="project" class="scala-member-project">
   <h2>{{ member_project.kind | default: 'Project' | escape }}</h2>
   {% if project_title %}
-    <h3>{{ project_title | escape }}</h3>
+    <h3>
+      {% if teaching_project -%}
+        <a href="{{ teaching_project.url | relative_url }}">{{ project_title | escape }}</a>
+      {%- else -%}
+        {{- project_title | escape -}}
+      {%- endif %}
+    </h3>
   {% endif %}
   {% if project_summary %}
     <p>{{ project_summary | escape }}</p>
@@ -18,11 +24,13 @@
     <p><strong>Collaboration:</strong> {{ member_project.collaboration | escape }}</p>
   {% endif %}
   {% if member_project.co_supervisors %}
-    <p><strong>Co-supervision:</strong> {{ member_project.co_supervisors | escape }}</p>
+    <p><strong>Co-supervision:</strong> {% include linked_member_names.liquid names=member_project.co_supervisors %}</p>
   {% endif %}
-  {% if member_project.links.size > 0 %}
+  {% assign member_project_links = member_project.links %}
+  {% if teaching_project %}{% assign member_project_links = member_project_links | where_exp: 'link', 'link.url != teaching_project.url' %}{% endif %}
+  {% if member_project_links.size > 0 %}
     <ul>
-      {% for link in member_project.links %}
+      {% for link in member_project_links %}
         <li>
           <a href="{{ link.url | relative_url }}">{{ link.label | escape }}</a>
         </li>

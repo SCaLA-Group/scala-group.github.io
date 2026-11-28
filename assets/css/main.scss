@@ -226,47 +226,66 @@ html[data-theme="dark"] {
     border-color: #4e9d6a;
   }
 }
+.scala-member-group[aria-labelledby="faculty"] .scala-card {
+  align-self: start;
+}
 .scala-group-photos {
-  margin-top: 2rem;
+  min-width: 0;
+  align-self: start;
+  h3 {
+    margin: 0 0 0.65rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
   .scala-group-photo-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1rem;
+    align-items: start;
   }
   figure {
+    min-width: 0;
     margin: 0;
   }
   figure > a {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 18rem;
+    height: auto;
   }
   img {
     display: block;
     max-width: 100%;
-    width: auto;
+    width: 100%;
     height: auto;
-    max-height: 100%;
     border-radius: 0.3rem;
   }
   figcaption {
-    margin-top: 0.5rem;
+    margin-top: 0.4rem;
     text-align: center;
     color: var(--scala-muted-text);
-    font-size: 0.85rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
   }
-  @media (max-width: 575px) {
+}
+@media (max-width: 575px) {
+  .scala-group-photos {
     .scala-group-photo-grid {
       grid-template-columns: minmax(0, 1fr);
     }
-    figure > a {
-      height: auto;
-      max-height: 18rem;
-    }
     img {
-      max-height: 18rem;
+      width: auto;
+      max-height: 20rem;
     }
+  }
+}
+.scala-group-photo-sidebar {
+  .scala-group-photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  img {
+    width: auto;
+    max-height: 18rem;
   }
 }
 .scala-group-photo-story {
@@ -295,6 +314,24 @@ html[data-theme="dark"] {
   grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   margin: 0 0 2.5rem;
+}
+@media (min-width: 992px) {
+  .scala-member-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    > .scala-member-group {
+      grid-column: 1 / -1;
+    }
+    > .scala-member-group[aria-labelledby="faculty"],
+    > .scala-member-group[aria-labelledby="postdoctoral-researchers"] {
+      grid-column: 1;
+    }
+    > .scala-group-photo-sidebar {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      padding-top: 2.75rem;
+    }
+  }
 }
 .scala-member-group > h2 {
   margin-top: 0;
@@ -861,7 +898,8 @@ html[data-theme="dark"] .scala-home {
   margin: 0;
 }
 .scala-home-paper-arrow,
-.scala-home-story-arrow {
+.scala-home-story-arrow,
+.scala-blog-card-arrow {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -871,10 +909,10 @@ html[data-theme="dark"] .scala-home {
   position: absolute;
   right: 0;
   top: 0;
-  color: var(--home-accent);
+  color: var(--home-accent, var(--global-theme-color));
   font-size: 1.3rem;
   &:hover {
-    background: color-mix(in srgb, var(--home-accent) 10%, transparent);
+    background: color-mix(in srgb, var(--home-accent, var(--global-theme-color)) 10%, transparent);
   }
 }
 .scala-home-activity {
@@ -1585,12 +1623,16 @@ html[data-theme="dark"] .post .scala-year-group .scala-year-count {
   flex-direction: column;
 }
 .scala-blog-card-body {
+  position: relative;
   flex: 1;
   display: flex;
   flex-direction: column;
-  > a:last-child {
-    margin-top: auto;
-    padding-top: 0.5rem;
+  > .scala-home-meta {
+    padding-right: 2.5rem;
+  }
+  > .scala-blog-card-arrow {
+    top: 1rem;
+    right: 1rem;
   }
 }
 .scala-topic-grid {

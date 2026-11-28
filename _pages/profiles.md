@@ -57,9 +57,24 @@ nav_order: 1
 </article>
 {% endif %}
 {% endfor %}
+
 </div>
 
 </section>
+{% if group == 'faculty' %}
+<aside class="scala-group-photos scala-group-photo-sidebar" id="group-photos" aria-label="Group photos">
+<div class="scala-group-photo-grid">
+{% for photo in site.data.group_photos %}
+<figure>
+<a href="{{ photo.original | relative_url }}" aria-label="View full-size photo: {{ photo.caption | escape }}">
+<img src="{{ photo.image | relative_url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt | escape }}" loading="eager" decoding="async">
+</a>
+<figcaption>{{ photo.caption }} · November 2026</figcaption>
+</figure>
+{% endfor %}
+</div>
+</aside>
+{% endif %}
 {% endif %}
 {% endfor %}
 </div>

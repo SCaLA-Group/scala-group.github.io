@@ -769,7 +769,7 @@ projects:
   - id: master-thesis-projects-19-ml-post-storm-profile-predictions-part1
     category: master-thesis-projects
     title: Machine learning for post-storm profile predictions
-    summary: The thesis explores U-Net convolutional neural networks for predicting one-dimensional dune-erosion profile shapes along the Holland Coast. It uses XBeach simulations and spatial input data to develop and test the surrogate model.
+    summary: The thesis explores U-Net convolutional neural networks for predicting dune-erosion profiles along the Holland Coast, using XBeach simulations and spatial data.
     summary_source: https://repository.tudelft.nl/record/uuid:c7a27842-2d77-4f63-ae9e-806844a89087
     summary_source_note: Concise version of the thesis abstract.
     summary_reviewed_on: "2026-11-28"
@@ -1069,7 +1069,7 @@ projects:
   - id: master-thesis-projects-39-predicting-patient-discharge-machine-learning
     category: master-thesis-projects
     title: Predicting Patient Discharge Dates Using Machine Learning
-    summary: The project develops a machine learning model to predict individual patient discharge dates from anonymized historical hospital data. It combines data preprocessing, model development, and evaluation to support bed-occupancy and resource planning at Reinier de Graaf hospital.
+    summary: The project develops machine-learning models for predicting individual patient discharge dates from anonymized historical hospital data, supporting bed-occupancy and resource planning at Reinier de Graaf hospital.
     summary_source: /assets/pdf/thesis_projects/2025/2025-heinlein_pistorius-predicting-patient-discharge-machine-learning/2025-heinlein_pistorius-predicting-patient-discharge-machine-learning-project-description.pdf
     summary_source_note: Concise version of the project description.
     summary_reviewed_on: "2026-11-28"
@@ -1278,7 +1278,7 @@ projects:
   - id: master-thesis-projects-51-gnns-learning-preconditioners
     category: master-thesis-projects
     title: Learning Preconditioners Using Neural Networks
-    summary: The project investigates neural networks, including graph neural networks, for learning preconditioners that exploit matrix structure and governing physics. It develops loss functions and evaluates the learned operators on finite element test problems.
+    summary: The project investigates neural networks, including graph neural networks, for learning preconditioners that exploit matrix structure and governing physics.
     summary_source: /assets/pdf/thesis_projects/2025/2025-heinlein_li-gnns-learning-preconditioners/2025-heinlein_li-gnns-learning-preconditioners-project-description.pdf
     summary_source_note: Concise version of the project description.
     summary_reviewed_on: "2026-11-28"
@@ -1303,7 +1303,7 @@ projects:
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/53-near-ground-turbulence-ml.md
     student: Martyna Maziukiewicz
     member_id: martyna-maziukiewicz
-    summary: The project studies physics-guided machine learning for characterising
+    summary: The project studies physics-guided machine learning for characterizing
       optical turbulence.
     collaboration: TNO
     supervisors: Alexander Heinlein
@@ -1414,7 +1414,7 @@ projects:
     category: master-thesis-projects
     title: Surrogate models for the characterization of hydrodynamic loads on perforated
       monopiles
-    summary: The project develops convolutional neural network surrogates for hydrodynamic loads on perforated monopiles. The networks are trained on automated CFD simulations for parameterized geometries and evaluated against the reference flow fields.
+    summary: The project develops convolutional neural network surrogates for hydrodynamic loads on perforated monopiles, using CFD simulations of varying geometries.
     summary_source: /assets/pdf/thesis_projects/2021/2021-colomes_heinlein-machine_learning_for_monopile_hydrodynamics/2021-colomes_heinlein-machine-learning-for-monopile-hydrodynamics-project-description.pdf
     summary_source_note: Concise version of the project description.
     summary_reviewed_on: "2026-11-28"
@@ -1566,7 +1566,7 @@ projects:
   - id: bachelor-thesis-projects-4-photonic-crystal-fiber
     category: bachelor-thesis-projects
     title: Analytical approach to hollow core Photonic Crystal Fiber for gas sensing
-    summary: The thesis studies hollow-core photonic crystal fibers for gas sensing. It derives analytical electromagnetic modes for simpler fibers and compares them with COMSOL simulations, before investigating light confinement and attenuation in hollow-core geometries.
+    summary: The thesis studies electromagnetic modes, light confinement, and attenuation in hollow-core photonic crystal fibers for gas sensing, combining analytical models and COMSOL simulations.
     summary_source: https://repository.tudelft.nl/record/uuid:c3e83917-9239-48fa-ab32-aa3d2a85e005
     summary_source_note: Concise version of the thesis abstract.
     summary_reviewed_on: "2026-11-28"
@@ -1798,7 +1798,7 @@ projects:
     url: /teaching/projects/member-giovanni-matarazzo/
     member_id: giovanni-matarazzo
     student: Giovanni Matarazzo
-    summary: The project is in collaboration with SISSA. A possible direction is scientific machine learning for Helmholtz problems; the specific research question is still being developed.
+    summary: The project explores potential applications of scientific machine learning to Helmholtz problems, in collaboration with SISSA.
     supervisors: Alexander Heinlein
     source_note: Updated by Alexander on November 28, 2026. SISSA collaboration and tentative SciML/Helmholtz direction supersede the older COMSOL-based description.
     reviewed_on: "2026-11-28"
@@ -1815,4 +1815,19 @@ projects:
     student: Simone Mombelli
     summary: Simone’s research internship focuses on training methods for physics-informed neural networks (PINNs).
     source_note: Descriptive topic title and broad project area supplied by Alexander on November 28, 2026. Home university, dates, specific methods, and supervision details remain unspecified.
+    reviewed_on: "2026-11-28"
+
+  - id: member-daan-gruntjes
+    category: master-thesis-projects
+    title: Domain decomposition and operator learning
+    institution: Delft University of Technology
+    status: ongoing
+    status_checked_on: "2026-11-28"
+    order: 101
+    url: /teaching/projects/member-daan-gruntjes/
+    member_id: daan-gruntjes
+    student: Daan Gruntjes
+    summary: The project investigates how operator learning can be combined with domain decomposition to develop scalable iterative solvers. It explores learned local solvers and their coupling with global coarse corrections.
+    supervisors: Alexander Heinlein
+    source_note: Descriptive topic title and summary from the November 18, 2026 supervision meeting; proposed directions, without unpublished results or a fixed final scope.
     reviewed_on: "2026-11-28"

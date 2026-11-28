@@ -29,3 +29,7 @@ Added at Alexander’s request as a dated event report instead of an initiative-
 ## SciML in academia and beyond, June 17, 2025
 
 Added at Alexander’s request to move the AIM workshop item from the initiatives list to the blog. The [official program](https://www.computationalsciencenl.nl/en/scientific-machine-learning-in-academia-and-beyond/) establishes the date, Crowne Plaza venue in Utrecht, organizers (Wil Schilders, Victorita Dolean, Alexander Heinlein, and Silke Glas), collaborators, speakers, and discussion session. The [official recap](https://www.computationalsciencenl.nl/en/events/recap-scientific-machine-learning-in-academia-and-beyond/) corroborates the event and its themes. The post uses the event date, June 17, rather than the recap’s June 18 publication date. No image, attendance total, or unsupported outcome is added.
+
+## Preview image completeness
+
+All eight published blog posts now have one thumbnail. Added original vector covers for the HPSF summit and the 2025 Utrecht SciML workshop, matching the existing navy/cyan event-cover style. They use the event dates and locations verified above and contain no third-party logos or photographs. The restored COMinDS, EuroTUG, and group-photo previews remain unchanged. No public license for the original event covers is asserted; `thumbnail_credit` records their origin.

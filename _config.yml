@@ -219,9 +219,6 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  - assets/img/group/
-  - assets/img/blog/2023-eurotug/
-  - assets/img/blog/2024-cominds/
   - assets/img/research/fbkan-architecture.png
   - test/
   - "IMG_5609 2.jpg"

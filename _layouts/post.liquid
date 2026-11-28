@@ -17,7 +17,7 @@ layout: default
 {% if page.collection == 'news' %}{% assign date_archive_url = '/news/' | relative_url %}{% endif %}
 {% capture post_metadata %}
   <a href="{{ date_archive_url }}"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></a>
-  {% if page.author %}<span>{{ page.author }}</span>{% endif %}
+  {% if page.author %}<span>{% include linked_member_names.liquid names=page.author %}</span>{% endif %}
   {% for category in page.categories %}
     <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category }}</a>
   {% endfor %}

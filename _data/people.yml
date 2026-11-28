@@ -83,7 +83,8 @@
   role: PhD candidate
   id: filipe-antonio-cumaru-silva-alves
   profile_url: /people/filipe-antonio-cumaru-silva-alves/
-  photo: https://filelist.tudelft.nl/_processed_/4/8/csm_cumaru_f_de4f165110.webp
+  photo: /assets/img/people/filipe-antonio-cumaru-silva-alves.webp
+  photo_source: https://filelist.tudelft.nl/_processed_/4/8/csm_cumaru_f_de4f165110.webp
 - first_name: Arturo
   last_name: De Marinis
   university: Delft University of Technology
@@ -95,7 +96,8 @@
   role: Postdoctoral researcher
   id: arturo-de-marinis
   profile_url: /people/arturo-de-marinis/
-  photo: https://t.e7096c671.entry.domains/HtIwcAiXRsOMWdbORTxL5PkdVpQ=/501x726:1211x1436/451x451/filters:strip_exif()/https%3A%2F%2Ffilelist.tudelft.nl%2FLR%2FOrganisatie%2FAfdelingen%2FDepartment_Space_Engineering%2FA_SM%2FImg%2FArturo%2520de%2520Marinis.jpeg%3Fhash%3D774bb26baa
+  photo: /assets/img/people/arturo-de-marinis.jpg
+  photo_source: https://t.e7096c671.entry.domains/HtIwcAiXRsOMWdbORTxL5PkdVpQ=/501x726:1211x1436/451x451/filters:strip_exif()/https%3A%2F%2Ffilelist.tudelft.nl%2FLR%2FOrganisatie%2FAfdelingen%2FDepartment_Space_Engineering%2FA_SM%2FImg%2FArturo%2520de%2520Marinis.jpeg%3Fhash%3D774bb26baa
 - first_name: Kaylee
   last_name: Directo
   university: Delft University of Technology
@@ -151,6 +153,15 @@
   role: Former member
   id: karel-gimbergh
   profile_url: /people/karel-gimbergh/
+- first_name: Daan
+  last_name: Gruntjes
+  university: Delft University of Technology
+  category: master students
+  name: Daan Gruntjes
+  initials: DG
+  role: Master’s student
+  id: daan-gruntjes
+  profile_url: /people/daan-gruntjes/
 - first_name: Alexander
   last_name: Heinlein
   university: Delft University of Technology
@@ -302,7 +313,8 @@
   role: PhD candidate
   id: yuhuang-meng
   profile_url: /people/yuhuang-meng/
-  photo: https://filelist.tudelft.nl/_processed_/d/6/csm_Meng_Yuhuang_f96b1f07ef.webp
+  photo: /assets/img/people/yuhuang-meng.webp
+  photo_source: https://filelist.tudelft.nl/_processed_/d/6/csm_Meng_Yuhuang_f96b1f07ef.webp
 - first_name: Simone
   last_name: Mombelli
   university: Delft University of Technology
@@ -330,7 +342,8 @@
   role: Former member
   id: shreyas-prashanth
   profile_url: /people/shreyas-prashanth/
-  photo: https://filelist.tudelft.nl/_processed_/5/6/csm_kkjzs6_4261a99015.webp
+  photo: /assets/img/people/shreyas-prashanth.webp
+  photo_source: https://filelist.tudelft.nl/_processed_/5/6/csm_kkjzs6_4261a99015.webp
 - first_name: Hugo
   last_name: Reijersen van Buuren
   email: H.J.G.ReijersenvanBuuren@student.tudelft.nl
@@ -383,7 +396,8 @@
   role: PhD candidate
   id: ksenia-slepova
   profile_url: /people/ksenia-slepova/
-  photo: https://filelist.tudelft.nl/_processed_/7/3/csm_wl16nq_31763815f4.webp
+  photo: /assets/img/people/ksenia-slepova.webp
+  photo_source: https://filelist.tudelft.nl/_processed_/7/3/csm_wl16nq_31763815f4.webp
 - first_name: Philip
   last_name: Soliman
   email: P.M.Soliman@student.tudelft.nl
@@ -459,7 +473,8 @@
   role: PhD candidate
   id: corne-verburg
   profile_url: /people/corne-verburg/
-  photo: https://filelist.tudelft.nl/_processed_/e/1/csm_verburg_c_62e9588aa4.jpg
+  photo: /assets/img/people/corne-verburg.jpg
+  photo_source: https://filelist.tudelft.nl/_processed_/e/1/csm_verburg_c_62e9588aa4.jpg
 - first_name: Coen
   last_name: Visser
   category: alumni

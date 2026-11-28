@@ -15,10 +15,10 @@
 {% endif %}
 {% include teaching_project_context.liquid project=project %}
 {% if project.supervisors %}
-  <p><strong>Supervision:</strong> {{ project.supervisors | escape }}</p>
+  <p><strong>Supervision:</strong> {% include linked_member_names.liquid names=project.supervisors %}</p>
 {% endif %}
 {% if project.co_supervisors %}
-  <p><strong>Co-supervision:</strong> {{ project.co_supervisors | escape }}</p>
+  <p><strong>Co-supervision:</strong> {% include linked_member_names.liquid names=project.co_supervisors %}</p>
 {% endif %}
 {% if project.links.size > 0 %}
   <h2>Documents and links</h2>

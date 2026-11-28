@@ -8,6 +8,8 @@ nav_order: 5.5
 blog_filters: true
 ---
 
+{% capture blog_link_icon %}<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.25"/><path d="m8.5 6.5 3.5 3.5-3.5 3.5"/></svg>{% endcapture %}
+
 <div class="scala-blog-browser" data-blog-browser data-blog-tag-aliases="{{ site.data.blog_tag_aliases | jsonify | escape }}">
   <form class="scala-blog-filters" role="search" aria-label="Blog posts" data-blog-filters hidden>
     <div class="scala-blog-filter-fields">
@@ -65,6 +67,7 @@ blog_filters: true
       <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.thumbnail | relative_url }}" alt="" width="1181" height="786" loading="lazy" decoding="async"></a>
       {% endif %}
       <div class="scala-blog-card-body">
+        <a class="scala-blog-card-arrow" href="{{ post.url | relative_url }}" aria-label="Read post: {{ post.title | escape }}">{{ blog_link_icon }}</a>
         <p class="scala-home-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d, %Y' }}</time> · {{ post.categories | join: ', ' }}</p>
         <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
         <p>{{ post.description }}</p>
@@ -76,7 +79,6 @@ blog_filters: true
             {% endfor %}
           </ul>
         {% endif %}
-        <a href="{{ post.url | relative_url }}">Read the story <span aria-hidden="true">→</span></a>
       </div>
     </article>
   {% endfor %}

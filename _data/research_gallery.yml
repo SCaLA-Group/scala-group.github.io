@@ -33,6 +33,18 @@
   visual_type: logo
   package_source: https://shylu-frosch.github.io/
   kind: software
+- title: The group at TU Delft
+  description: On November 23, 2026, we met for a group photo session on the TU Delft campus. This photo was taken outside the Aula.
+  image: /assets/img/group/scala-group-aula-2026-11-23.jpg
+  width: 1600
+  height: 1178
+  alt: Group members gathered outside the Aula at TU Delft.
+  url: /group/#group-photos
+  link_label: Meet the group
+  credit: Group photos · November 2026
+  source: /group/#group-photos
+  source_internal: true
+  kind: group
 - title: Virtual cardiac cohorts
   description: Generative models create virtual cardiac anatomies for different demographic
     profiles. These synthetic cohorts support research into population variability

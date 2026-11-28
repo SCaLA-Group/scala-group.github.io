@@ -20,7 +20,7 @@ The portrait scan of the personal group directory found reliable portrait refere
 
 Research projects use `status: current` or `status: previous` in `_projects/` front matter. The listing keeps those sections separate, with compact previous-project cards. The [2 November status review](PROJECT_STATUS_AUDIT_2026-11-02.md) records evidence for all 12 entries: four current and eight previous. FSCI and the original 4TU-AMI initiative have moved to previous. For historical FASTMath, MALI and LDRD entries, the label describes an earlier research contribution rather than closure of the wider programme or software.
 
-The homepage gallery is maintained in `_data/research_gallery.yml`. Seven slides mix four research topics and three software packages (FROSch, Trilinos, and NGSolve). FEDDLib remains a text-only Software entry. Photographs without an official TU Delft source are excluded from the public site, including the uploaded group photos and historical event photos. Their originals remain local and are not included in this release. Research figures and official software logos retain their documented source/license credits.
+The homepage gallery is maintained in `_data/research_gallery.yml`. Eight slides mix four research topics, three software packages (FROSch, Trilinos, and NGSolve), and one group photo. FEDDLib remains a text-only Software entry. The supplied group photos and historical COMinDS/EuroTUG photos are displayed at the owner’s request. The official TU Delft source restriction applies only to individual profile portraits. Research figures and official software logos retain their documented source/license credits.
 
 Research figures are unchanged downloads from Cumaru et al. (arXiv:2610.16359v1, Fig. 12a), Kevopoulos et al. (arXiv:2608.09460v1, Fig. 2), Visser et al. (published PACMANN article, DOI 10.1016/j.cma.2025.118723, Fig. 1), and Howard et al. (arXiv:2406.19662v2, Fig. 1). Captions credit the source figures, and the data records exact download URLs and available licence information. The first three are CC BY 4.0. PACMANN uses the published figure and its published licence, rather than inferring a reuse licence from the arXiv version. The Howard figure retains the unresolved rights finding documented in `docs/IMAGE_RIGHTS_AUDIT.md`. The original personal-site figures are not used.
 
@@ -44,7 +44,7 @@ Brand colours remain TU Delft cyan (`#00a6d6`), blue (`#0076c2`) and navy (`#0c2
 
 Add new dated Markdown files under `_posts/` with `layout: post`, `published: true`, a title, date, description, author and local thumbnail. The default for posts is `published: false` so the existing starter demo posts remain hidden. Blog navigation uses order 5.5, between Teaching and Opportunities. Short announcements remain in `_news/`; longer reports belong in `_posts/`.
 
-Photographs must come from an official TU Delft website, following the owner’s November 28, 2026 instruction. Alexander’s supplied cropped portrait is an explicitly requested exception. This source restriction does not apply to licensed research figures or official software logos. When an applicable image license is documented, show a short linked license name beside the existing credit, without adding a separate block. See `docs/IMAGE_REUSE_CHECKLIST.md`.
+Individual profile portraits must come from an official TU Delft website, following the owner’s clarified November 28, 2026 instruction. Event photographs and supplied group photos are outside that restriction. Alexander’s supplied cropped portrait is an explicitly requested exception. This source restriction does not apply to licensed research figures or official software logos. When an applicable image license is documented, show a short linked license name beside the existing credit, without adding a separate block. See `docs/IMAGE_REUSE_CHECKLIST.md`.
 
 Pages can opt into a compact breadcrumb above their title with `parent_title` and `parent_url` in front matter. The course catalogue uses Teaching → Courses, replacing the standalone body link. Other pages retain their existing headers.
 
@@ -135,3 +135,21 @@ The small Honours projects archive opens by default (`show_completed_projects: t
 ## Page structure conventions
 
 Keep related-page navigation outside the final content section, with a visible separator and a descriptive navigation label. Research and research-project pages share `scala-related-links`; a general closing paragraph must not read as part of the last initiative or project block. Year archive breadcrumbs use the year as their current-page label. Publication and talk entry titles are level-three headings beneath the year headings, styled to retain the compact bibliography typography. Keep one main page heading and maintain the heading hierarchy when adding sections.
+
+Every published blog post should have exactly one preview image via its `thumbnail` field. Reuse the existing original vector event-cover style when no suitable approved photograph is available. Keep preview images at a consistent 16:9 display ratio and retain documented source/credit/license information.
+
+Blog cards use the same circular right-arrow icon as homepage stories, positioned at the top right of the text area beside the date/category row. Each arrow links to its post and has an explicit accessible name; the old visible “Read the story” footer is removed.
+
+## Cross-linking related content
+
+Use existing member and project IDs to connect related pages. On the Teaching overview, student names link to profiles and project titles link to project pages when available. Project pages link back through the student name; member-profile project headings link to the matching teaching project. Avoid duplicate links labeled “Project details” when the heading already provides that route.
+
+Teaching instructor/supervisor metadata uses `linked_member_names.liquid` to link known group members while retaining the source spelling and punctuation. It accepts plain text only, recognizes existing publication-name aliases and explicit `link_names` aliases, and leaves people without profiles as text. Named group members in news and bibliography author rows should also link to their profiles. Do not infer new affiliations or create empty profiles simply to add a link.
+
+## Project summary style
+
+Public project summaries describe the research topic, aims, and relevant applications in one or two concise sentences. Omit supervision-process details such as starting test cases, literature phases, prototypes, and plans to refine the research question. Keep meaningful scientific methods and scope, preserve uncertainty about tentative directions, and retain source/provenance notes in the data rather than showing them as public project descriptions.
+
+## Group photo placement
+
+On the Group page, the two group photos are stacked in a right-hand column beside Faculty and Postdocs on desktop. Other member categories retain the full-width responsive card grid. On narrower screens the photos follow Faculty. The visible “Group photos” heading/link is omitted; the labeled aside retains the `group-photos` anchor and both full-size image links.

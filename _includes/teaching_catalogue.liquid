@@ -34,7 +34,7 @@
               </h3>
               <p>{{ course.institution | escape }} · {{ course.term | escape }}</p>
               {% if course.instructors %}
-                <p class="scala-detail"><strong>Instructors:</strong> {{ course.instructors | escape }}</p>
+                <p class="scala-detail"><strong>Instructors:</strong> {% include linked_member_names.liquid names=course.instructors %}</p>
               {% endif %}
               {% if course.teaching_role %}
                 <p class="scala-detail">{{ course.teaching_role | escape }}</p>
@@ -151,7 +151,9 @@
                   </p>
                 {% endif %}
                 {% if include.category == 'honours-projects' and project.co_supervisors %}
-                  <p class="scala-archive-meta"><strong>Co-supervision:</strong> {{ project.co_supervisors | escape }}</p>
+                  <p class="scala-archive-meta">
+                    <strong>Co-supervision:</strong> {% include linked_member_names.liquid names=project.co_supervisors %}
+                  </p>
                 {% endif %}
               </article>
             {% else %}
@@ -183,7 +185,9 @@
                   <p class="scala-card-actions"><a href="{{ description.url | relative_url }}">Project PDF</a></p>
                 {% endif %}
                 {% if include.category == 'honours-projects' and project.co_supervisors %}
-                  <p class="scala-archive-meta"><strong>Co-supervision:</strong> {{ project.co_supervisors | escape }}</p>
+                  <p class="scala-archive-meta">
+                    <strong>Co-supervision:</strong> {% include linked_member_names.liquid names=project.co_supervisors %}
+                  </p>
                 {% endif %}
               </article>
             {% endif %}
