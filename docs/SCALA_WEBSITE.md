@@ -153,3 +153,9 @@ Public project summaries describe the research topic, aims, and relevant applica
 ## Group photo placement
 
 On the Group page, the two group photos are stacked in a right-hand column beside Faculty and Postdocs on desktop. Other member categories retain the full-width responsive card grid. On narrower screens the photos follow Faculty. The visible “Group photos” heading/link is omitted; the labeled aside retains the `group-photos` anchor and both full-size image links.
+
+## Research theme organization
+
+Keep the Research overview’s three themes as Scalable solvers, Scientific machine learning, and Applications. The final theme emphasizes application areas and collaborations, rather than introducing another methods category. Its existing anchor is retained for compatibility with earlier links.
+
+The [application coverage inventory](APPLICATION_COVERAGE.md) records the project/publication examples behind the public list and related topics grouped under them. Check it before shortening or replacing application examples.

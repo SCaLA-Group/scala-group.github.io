@@ -39,7 +39,7 @@
     - label: Domain-decomposed learning
       url: /publications/#Howard:2025:FBK
 - id: multiphysics-and-multiscale-models
-  title: Multiphysics and multiscale models
+  title: Applications
   visual:
     image: /assets/img/research/arterial-wall-balzani-fig3.png
     width: 969
@@ -50,13 +50,39 @@
     source: https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3
     license: CC BY 4.0
     license_url: https://creativecommons.org/licenses/by/4.0/
-  summary: We develop discretizations, coupling algorithms, and solvers for interacting physical processes and multiple scales. Applications range from cardiovascular simulation and heterogeneous materials to offshore energy and life sciences.
+  summary: Our applications span energy systems, geoscience, health and life sciences, climate and environmental modeling, materials, and semiconductor manufacturing. We work with collaborators on simulation, prediction, and inverse problems in these areas.
   links:
-    - label: Cardiovascular modeling
-      url: /publications/#Balzani:2023:CAW
+    - label: Power-grid simulation
+      url: /people/shivang-sachar/#project
+    - label: Solar cell design
+      url: /publications/#Zinsser:2022:IDT
     - label: Offshore wind
       url: /projects/rapid-wind/
+    - label: Cardiovascular modeling
+      url: /publications/#Balzani:2023:CAW
     - label: Biofabrication
       url: /projects/fab4future/
     - label: Wound care
       url: /projects/nbs/
+    - label: Crop modeling
+      url: /people/corne-verburg/#project
+    - label: Epidemiology
+      url: /publications/#Schmidt:2026:TGNN
+    - label: Fluid-flow simulation
+      url: /people/kaylee-directo/#project
+    - label: Geoscience & reservoir simulation
+      url: /teaching/projects/master-thesis-projects-60-foundation-model-proxies-porous-media/
+    - label: Groundwater heat transport
+      url: /publications/#Pelzer:2025:FLE
+    - label: Ice-sheet modeling
+      url: /publications/#Propp:2026:GNS
+    - label: Coastal engineering
+      url: /publications/#Ehlers:2023:MLP
+    - label: Image processing
+      url: /people/ksenia-slepova/#project
+    - label: Semiconductor metrology
+      url: /people/elena-gijon-ruiz/#project
+    - label: Materials mechanics
+      url: /projects/exasteel/
+    - label: Photonics
+      url: /publications/#Giammatteo:2025:HDA
