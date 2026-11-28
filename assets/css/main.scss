@@ -40,11 +40,13 @@
   --scala-dark-blue: #0c2340;
   --scala-link-light: #0068ac;
   --scala-link-dark: #51c5ea;
+  --scala-muted-text: #626262;
   --global-theme-color: var(--scala-link-light);
   --global-hover-color: #0c2340;
   --global-hover-text-color: #ffffff;
 }
 html[data-theme="dark"] {
+  --scala-muted-text: #b5b5b5;
   --global-theme-color: var(--scala-link-dark);
   --global-hover-color: var(--scala-link-dark);
   --global-hover-text-color: #000000;
@@ -170,7 +172,8 @@ a.scala-card:hover {
   overflow-wrap: anywhere;
   line-height: 1.35;
 }
-.scala-publication-status {
+.scala-publication-status,
+.scala-talk-type {
   display: inline-block;
   margin: 0 0.5rem 0 0;
   padding: 0.2rem 0.6rem;
@@ -180,6 +183,11 @@ a.scala-card:hover {
   font-weight: 700;
   line-height: 1.4;
   vertical-align: middle;
+}
+.scala-talk-type {
+  color: #00558a;
+  background: #e6f4ff;
+  border-color: #0076c2;
 }
 .scala-publication-status--submitted {
   color: #704300;
@@ -197,6 +205,11 @@ a.scala-card:hover {
   border-color: #2d7a4b;
 }
 html[data-theme="dark"] {
+  .scala-talk-type {
+    color: #8fd5ff;
+    background: #12354a;
+    border-color: #4ba9d8;
+  }
   .scala-publication-status--submitted {
     color: #ffd58a;
     background: #3a2b14;
@@ -213,11 +226,69 @@ html[data-theme="dark"] {
     border-color: #4e9d6a;
   }
 }
+.scala-group-photos {
+  margin-top: 2rem;
+  .scala-group-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  figure {
+    margin: 0;
+  }
+  figure > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 18rem;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    max-height: 100%;
+    border-radius: 0.3rem;
+  }
+  figcaption {
+    margin-top: 0.5rem;
+    text-align: center;
+    color: var(--scala-muted-text);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 575px) {
+    .scala-group-photo-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    figure > a {
+      height: auto;
+      max-height: 18rem;
+    }
+    img {
+      max-height: 18rem;
+    }
+  }
+}
+.scala-group-photo-story {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  .scala-group-photo-hero {
+    margin-bottom: 1.5rem;
+    > a {
+      height: auto;
+      max-height: none;
+    }
+    img {
+      width: 100%;
+      max-height: none;
+    }
+  }
+}
 .scala-people {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
-  gap: 1.25rem;
-  align-items: start;
+  gap: 1rem;
+  align-items: stretch;
 }
 .scala-member-groups {
   display: grid;
@@ -233,21 +304,34 @@ html[data-theme="dark"] {
 }
 .scala-people .scala-card {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
+  grid-template-columns: 104px minmax(0, 1fr);
   gap: 1rem;
   align-items: start;
   padding: 1rem;
+  a {
+    margin-right: 0;
+  }
+  &:focus-within {
+    border-color: var(--global-theme-color);
+  }
 }
 .scala-member-details {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  min-height: 180px;
-  gap: 0.5rem;
+  min-height: 156px;
+  height: 100%;
+  gap: 0.65rem;
   h3 {
     margin: 0;
-    font-size: 1.1rem;
-    line-height: 1.25;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    a {
+      text-decoration: none;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
   }
   p {
     margin: 0;
@@ -257,20 +341,40 @@ html[data-theme="dark"] {
 }
 .scala-member-heading .scala-role {
   margin-top: 0.2rem;
+  font-size: 0.8rem;
+}
+.scala-member-heading .scala-member-affiliation {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--scala-muted-text);
 }
 .scala-member-copy {
   display: grid;
-  gap: 0.3rem;
+  gap: 0.4rem;
+  .scala-member-topic {
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .scala-member-note {
+    font-size: 0.8rem;
+    color: var(--scala-muted-text);
+  }
 }
 .scala-member-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 0.75rem;
+  gap: 0.4rem 0.75rem;
   margin-top: auto;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--global-divider-color);
   font-size: 0.8rem;
   line-height: 1.4;
   a {
     margin-right: 0;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
   }
 }
 .scala-member-project {
@@ -283,7 +387,7 @@ html[data-theme="dark"] {
     padding: 0.85rem;
   }
   .scala-people .scala-portrait-card,
-  .scala-people .scala-avatar {
+  .scala-people .scala-card .scala-avatar {
     width: 88px;
     height: 132px;
   }
@@ -305,8 +409,8 @@ html[data-theme="dark"] {
   border: 1px solid var(--global-divider-color);
 }
 .scala-portrait-card {
-  width: 120px;
-  height: 180px;
+  width: 104px;
+  height: 156px;
   aspect-ratio: 2 / 3;
 }
 .scala-portrait-profile {
@@ -316,8 +420,8 @@ html[data-theme="dark"] {
   margin-bottom: 1.5rem;
 }
 .scala-people .scala-avatar {
-  width: 120px;
-  height: 180px;
+  width: 104px;
+  height: 156px;
   border-radius: 0.3rem;
   font-size: 2rem;
 }
@@ -617,7 +721,10 @@ html[data-theme="dark"] .scala-home {
   flex-wrap: wrap;
   gap: 0.35rem 0.75rem;
   > .scala-gallery-action {
-    flex: 0 0 auto;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 }
 .scala-home-gallery .scala-gallery-credit {
@@ -753,12 +860,22 @@ html[data-theme="dark"] .scala-home {
   line-height: 1.45;
   margin: 0;
 }
-.scala-home-paper-arrow {
+.scala-home-paper-arrow,
+.scala-home-story-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
   position: absolute;
   right: 0;
   top: 0;
   color: var(--home-accent);
   font-size: 1.3rem;
+  &:hover {
+    background: color-mix(in srgb, var(--home-accent) 10%, transparent);
+  }
 }
 .scala-home-activity {
   grid-area: activity;
@@ -769,6 +886,19 @@ html[data-theme="dark"] .scala-home {
   border-top: 1px solid var(--home-border);
 }
 .scala-home-news-item {
+  h3 {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin: 0.45rem 0;
+    a {
+      color: var(--global-text-color);
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--home-accent);
+      text-decoration: underline;
+    }
+  }
   > div {
     margin-top: 0.8rem;
     line-height: 1.7;
@@ -946,7 +1076,7 @@ html[data-theme="dark"] .scala-home {
 /* Blog stories share the site's compact card style. */
 .scala-blog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 1.5rem;
   margin: 1.5rem 0 2rem;
 }
@@ -1267,6 +1397,8 @@ html[data-theme="dark"] .post .scala-year-group .scala-year-count {
 
 /* Recent stories stay current automatically; historical events live in the blog. */
 .scala-home-story {
+  position: relative;
+  padding-right: 2rem;
   h3 {
     font-size: 1.35rem;
     line-height: 1.4;
@@ -1283,10 +1415,6 @@ html[data-theme="dark"] .post .scala-year-group .scala-year-count {
   > p {
     line-height: 1.6;
     margin: 0.75rem 0 1rem;
-  }
-  > a:last-child {
-    font-size: 0.9rem;
-    text-decoration: underline;
   }
 }
 .scala-home-updates {
@@ -1739,9 +1867,11 @@ html[data-theme="dark"] .scala-header-meta {
       }
       h2 {
         display: flex;
+        flex-wrap: wrap;
         align-items: baseline;
         gap: 0.65rem;
         flex: 1;
+        min-width: 0;
         margin: 0;
         font-size: 1.25rem;
         line-height: 1.4;
@@ -1761,11 +1891,14 @@ html[data-theme="dark"] .scala-header-meta {
     }
   }
   .scala-catalogue-title {
-    flex: 1;
+    flex: 1 1 10rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
   .scala-catalogue-count {
-    flex: 0 0 auto;
-    white-space: nowrap;
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
     font-size: 0.85rem;
   }
   .scala-catalogue-availability {
@@ -1885,6 +2018,9 @@ html[data-theme="dark"] .scala-header-meta {
     }
     .scala-button {
       flex: 0 0 auto;
+      max-width: 100%;
+      padding-inline: 0.65em;
+      overflow-wrap: anywhere;
       font-size: 0.9rem;
     }
   }
@@ -1899,7 +2035,7 @@ html[data-theme="dark"] .scala-header-meta {
     > section {
       display: grid;
       grid-template-rows: subgrid;
-      grid-row: span 4;
+      grid-row: span 3;
       align-items: start;
     }
   }
@@ -1934,7 +2070,7 @@ html[data-theme="dark"] .scala-catalogue-count {
 .scala-research-themes {
   .scala-research-theme {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 240px;
+    grid-template-columns: minmax(0, 1fr) 300px;
     gap: 1rem 2rem;
     padding: 1.1rem 0;
     border-top: 1px solid var(--global-divider-color);
@@ -1951,19 +2087,65 @@ html[data-theme="dark"] .scala-catalogue-count {
     figure {
       min-width: 0;
       margin: 0;
+      align-self: center;
+    }
+    .scala-research-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 156px;
+      padding: 0.65rem;
+      background: #fff;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.6rem;
+      box-shadow: 0 3px 12px rgba(12, 35, 64, 0.06);
+      &:hover,
+      &:focus-visible {
+        border-color: var(--global-theme-color);
+        .scala-research-zoom {
+          background: #0c2340;
+          color: #fff;
+        }
+      }
+    }
+    .scala-research-zoom {
+      position: absolute;
+      right: 0.4rem;
+      bottom: 0.4rem;
+      display: grid;
+      place-items: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      background: #eef5f9;
+      color: #0c2340;
     }
     img {
       display: block;
-      width: 100%;
-      height: 145px;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: 100%;
+      margin: 0 auto;
       object-fit: contain;
       background: #fff;
       border-radius: 0.25rem;
     }
     figcaption {
-      margin-top: 0.4rem;
-      font-size: 0.7rem;
+      margin-top: 0.5rem;
       line-height: 1.45;
+      text-align: center;
+    }
+    .scala-research-caption {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    .scala-research-credit {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.7rem;
     }
   }
   .scala-topic-links {
@@ -1972,10 +2154,47 @@ html[data-theme="dark"] .scala-catalogue-count {
     font-size: 0.85rem;
   }
 }
-.scala-research-closing {
-  margin: 1rem 0 0;
-  font-size: 0.9rem;
-  max-width: 74ch;
+.scala-research-initiatives {
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1.1rem;
+  > h2 {
+    margin: 0 0 0.8rem;
+    font-size: 1.45rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+}
+.scala-initiative-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  li {
+    min-width: 0;
+  }
+  h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
+@media (max-width: 991px) {
+  .scala-initiative-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 575px) {
+  .scala-initiative-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .scala-research-intro {
   margin-bottom: 1rem;
@@ -1999,6 +2218,7 @@ html[data-theme="dark"] .scala-catalogue-count {
 }
 .scala-research-section-heading {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
   gap: 0.75rem;
@@ -2063,10 +2283,16 @@ html[data-theme="dark"] .scala-catalogue-count {
 }
 .scala-software-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   min-height: 90px;
   gap: 1rem;
   margin-bottom: 0.75rem;
+  h2 {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
 }
 .scala-software-identity {
   flex: 0 0 120px;
@@ -2108,7 +2334,7 @@ html[data-theme="dark"] .scala-catalogue-count {
   border-radius: 0.25rem;
   font-weight: 500;
 }
-.scala-project-return-links {
+.scala-related-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem 1.25rem;
@@ -2124,8 +2350,11 @@ html[data-theme="dark"] .scala-catalogue-count {
   .scala-software-grid {
     grid-template-columns: 1fr;
   }
+  .scala-research-themes .scala-research-theme {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .scala-research-themes .scala-research-theme figure {
-    width: 240px;
+    width: 300px;
     max-width: 100%;
   }
 }
@@ -2153,4 +2382,194 @@ html[data-theme="dark"] .scala-catalogue-count {
     font-size: 0.82rem;
     line-height: 1.45;
   }
+}
+
+/* University identity follows the project's main university, independently of partners. */
+.scala-thesis-card,
+.scala-thesis-context {
+  --scala-university-accent: var(--scala-university-color, var(--global-theme-color));
+}
+.scala-card.scala-thesis-card {
+  border-inline-start: 4px solid var(--scala-university-accent);
+  border-top-color: var(--scala-university-accent);
+  background: color-mix(in srgb, var(--scala-university-accent) 4%, var(--global-bg-color));
+}
+.scala-university-swatch {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-inline-end: 0.4em;
+  border-radius: 50%;
+  background: var(--scala-university-accent);
+  vertical-align: 0.05em;
+}
+html[data-theme="dark"] .scala-thesis-card,
+html[data-theme="dark"] .scala-thesis-context {
+  --scala-university-accent: var(--scala-university-color-dark, var(--global-theme-color));
+}
+
+/* Featured vacancies precede the general opportunities without altering its three columns. */
+.scala-opportunities .scala-featured-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--global-divider-color);
+  border-inline-start: 4px solid var(--global-theme-color);
+  border-radius: 0.35rem;
+  background: color-mix(in srgb, var(--global-theme-color) 4%, var(--global-bg-color));
+  .scala-eyebrow {
+    font-size: 0.78rem;
+    margin-bottom: 0.4rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+  .scala-opening-team {
+    margin-bottom: 0;
+    font-size: 0.88rem;
+  }
+  .scala-opening-application {
+    min-width: 13rem;
+  }
+  .scala-opening-dates {
+    margin: 0 0 0.9rem;
+    > div + div {
+      margin-top: 0.65rem;
+    }
+    dt {
+      font-size: 0.8rem;
+      font-weight: 400;
+    }
+    dd {
+      margin: 0;
+      font-weight: 500;
+    }
+  }
+  .scala-button {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 767px) {
+  .scala-opportunities .scala-featured-opening {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    .scala-opening-application {
+      min-width: 0;
+    }
+  }
+}
+
+/* Blog discovery stays local to the listing; cards and archives work without JS. */
+.scala-blog-browser {
+  [hidden] {
+    display: none !important;
+  }
+  .scala-blog-grid {
+    margin-top: 1rem;
+  }
+}
+.scala-blog-filters {
+  margin: 0.8rem 0 0;
+}
+.scala-blog-filter-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr) minmax(0, 1.45fr) minmax(0, 0.75fr);
+  gap: 0.75rem;
+  > div {
+    min-width: 0;
+  }
+  label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+  input,
+  select {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    padding: 0.5rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.3rem;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font: inherit;
+    font-size: 0.9rem;
+  }
+}
+.scala-blog-filter-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  p {
+    margin: 0;
+  }
+  button {
+    min-height: 32px;
+    padding: 0.2rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+    cursor: pointer;
+    font: inherit;
+    &:disabled {
+      color: var(--global-text-color-light);
+      text-decoration: none;
+      cursor: default;
+    }
+  }
+}
+.scala-blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  list-style: none;
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    text-decoration: none !important;
+    &:hover {
+      border-color: var(--global-theme-color);
+      background: color-mix(in srgb, var(--global-theme-color) 7%, var(--global-bg-color));
+    }
+  }
+}
+.scala-blog-empty {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.3rem;
+}
+@media (max-width: 767px) {
+  .scala-blog-filter-fields {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+    gap: 0.5rem;
+    .scala-blog-query {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+/* Bibliography titles remain compact while participating in the page outline. */
+.publications ol.bibliography h3.title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
 }

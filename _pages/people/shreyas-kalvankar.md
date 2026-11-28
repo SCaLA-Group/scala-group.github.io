@@ -1,7 +1,7 @@
 ---
 layout: page
 title: shreyas kalvankar
-description: Former member
+description: "Master’s thesis project. Training Dynamics of Overparameterized Neural Networks"
 permalink: /people/shreyas-kalvankar/
 nav: false
 member_id: shreyas-kalvankar

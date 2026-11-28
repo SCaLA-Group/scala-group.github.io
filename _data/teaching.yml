@@ -180,7 +180,7 @@ courses:
     studyguide_url: https://filelist.tudelft.nl/Websections/Studyguides/2021_2022/EWI/MSc_AM_Master_AM_2021_en.pdf#page=30
     studyguide_label: Study Guide (PDF)
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2021/2022
     term: Q3 & Q4 2021/2022
     institution: TU Delft
@@ -222,7 +222,7 @@ courses:
     studyguide_url: https://filelist.tudelft.nl/Websections/Studyguides/2022_2023/EWI/MSc_AM_Master_AM_2022_en.pdf#page=30
     studyguide_label: Study Guide (PDF)
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2022/2023
     term: Q1 & Q2 2022/2023
     institution: TU Delft
@@ -267,7 +267,7 @@ courses:
     studyguide_url: https://filelist.tudelft.nl/Websections/Studyguides/2023_2024/EWI/MSc_AM_Master_AM_2023_en.pdf#page=13
     studyguide_label: Study Guide (PDF)
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2023/2024
     term: Q1 & Q2 2023/2024
     institution: TU Delft
@@ -327,7 +327,7 @@ courses:
     studyguide_url: https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/EWI/MSc_AM_Master_AM_2024_en.pdf#page=13
     studyguide_label: Study Guide (PDF)
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2024/2025
     term: Q1 & Q2 2024/2025
     institution: TU Delft
@@ -402,7 +402,7 @@ courses:
     studyguide_url: https://studyguide.tudelft.nl/courses/study-guide/educations/33633
     studyguide_label: Study Guide
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2026/2027
     term: Q1 & Q2 2026/2027
     institution: TU Delft
@@ -425,7 +425,7 @@ courses:
     order: 29
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/lectures/2026_2027-q3_q4/scientific-machine-learning.markdown
     source_status: planned
-    teaching_role: Responsible instructor · planned offering
+    teaching_role: Responsible instructor
     cv_source: cv/sections/teaching_experience/2026-04-17.tex
   - id: 2015-2016-ws-numii
     title: Seminar on Numerical Mathematics II
@@ -477,7 +477,7 @@ courses:
     studyguide_url: https://studyguide.tudelft.nl/courses/study-guide/educations/14607
     studyguide_label: Study Guide
     studyguide_checked: "2026-10-25"
-    title: Linear Algebra and Optimisation for Machine Learning (WI4635)
+    title: Linear Algebra and Optimization for Machine Learning (WI4635)
     academic_year: 2025/2026
     term: 2025/2026
     institution: TU Delft
@@ -624,7 +624,7 @@ projects:
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/10-rom-fluid-flow-transient.markdown
     student: Sylle Hoogeveen
     member_id: sylle-hoogeveen
-    summary: The project investigates convolutional neural networks for modelling time-dependent
+    summary: The project investigates convolutional neural networks for modeling time-dependent
       fluid flow.
     supervisors: Alexander Heinlein
     links:
@@ -642,7 +642,7 @@ projects:
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/11-turbulence-ml-part2.markdown
     student: Gonzalo Bonilla Moreno
     member_id: gonzalo-bonilla-moreno
-    summary: The project explores machine-learning approaches to turbulence modelling
+    summary: The project explores machine-learning approaches to turbulence modeling
       for two-phase flows in nuclear reactors.
     collaboration: NRG
     supervisors: Alexander Heinlein
@@ -681,6 +681,10 @@ projects:
   - id: master-thesis-projects-13-nonlinear-solver-ml
     category: master-thesis-projects
     title: Improving Nonlinear Solver Convergence Using Machine Learning
+    summary: The project investigates neural networks for predicting local pseudo-time step sizes to improve nonlinear solver convergence in fluid simulations. It extends earlier work on local CFL-number prediction to other flow problems and network designs.
+    summary_source: /assets/pdf/thesis_projects/2022/2022-heinlein_van_noorden-nonlinear_convergence_ml/2022-heinlein_van_noorden-nonlinear-convergence-ml-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 13
@@ -721,6 +725,10 @@ projects:
     category: master-thesis-projects
     title: Surrogate models for the characterization of hydrodynamic loads on perforated
       monopiles
+    summary: The thesis trains machine learning surrogates on two-dimensional CFD simulations of perforated monopiles to accelerate design optimization. It compares random forests, Gaussian processes, and neural networks for predicting hydrodynamic loads.
+    summary_source: https://repository.tudelft.nl/person/Person_66602ece-9af4-4361-b9ae-da7fb2be83b5
+    summary_source_note: Concise version of the thesis abstract on the official repository author record.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 15
@@ -761,6 +769,10 @@ projects:
   - id: master-thesis-projects-19-ml-post-storm-profile-predictions-part1
     category: master-thesis-projects
     title: Machine learning for post-storm profile predictions
+    summary: The thesis explores U-Net convolutional neural networks for predicting one-dimensional dune-erosion profile shapes along the Holland Coast. It uses XBeach simulations and spatial input data to develop and test the surrogate model.
+    summary_source: https://repository.tudelft.nl/record/uuid:c7a27842-2d77-4f63-ae9e-806844a89087
+    summary_source_note: Concise version of the thesis abstract.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 19
@@ -774,6 +786,10 @@ projects:
   - id: master-thesis-projects-20-pinns-longtime-behavior
     category: master-thesis-projects
     title: Separating longtime behavior and learning of mechanisms
+    summary: The project investigates physics-informed neural networks for learning mechanisms in dynamical systems with several time scales. It explores coupled models for short-time and long-time behavior, motivated by models of viral infection and immune response.
+    summary_source: /assets/pdf/thesis_projects/2023/2023-heinlein_reisch-pinns-longtime_behavior/2023-heinlein_reisch-pinns-longtime-behavior-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Braunschweig
     status: archive
     order: 20
@@ -830,7 +846,8 @@ projects:
     category: master-thesis-projects
     title: Machine Learning-Accelerated Solvers for Computational Fluid Dynamics Simulations
     institution: TU Delft
-    status: ongoing
+    status: archive
+    status_checked_on: "2026-11-28"
     order: 25
     url: "/teaching/projects/master-thesis-projects-25-nn-convergence-acceleration/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/25-nn-convergence-acceleration.markdown
@@ -886,7 +903,7 @@ projects:
     student: Mirko Kemna
     member_id: mirko-kemna
     summary: The project explores generative adversarial networks for reduced-order
-      modelling of fluid flow.
+      modeling of fluid flow.
     supervisors: Alexander Heinlein
     co_supervisors: Kees Vuik (TU Delft, Numerical Analysis)
     links:
@@ -912,8 +929,14 @@ projects:
   - id: master-thesis-projects-31-dd-gnns-training
     category: master-thesis-projects
     title: Improving Graph Neural Network Training Using Domain Decomposition
+    summary: The thesis investigates nonlinear domain decomposition methods for training graph neural networks. It partitions graphs into subgraphs, performs local optimization with a shared global model, and combines parameter corrections using Schwarz-type aggregation strategies.
+    summary_source: https://en.bul.sbu.usi.ch/search/theses?page=9&per_page=10&search%5Btitle%5D=&utf8=%E2%9C%93
+    summary_source_note: Concise version of the USI library thesis abstract.
+    summary_reviewed_on: "2026-11-28"
     institution: Università della Svizzera italiana
-    status: ongoing
+    status: archive
+    status_checked_on: "2026-11-28"
+    source_note: Completion confirmed by Alexander Heinlein on November 28, 2026; exact completion date not supplied.
     order: 31
     url: "/teaching/projects/master-thesis-projects-31-dd-gnns-training/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/31-dd-gnns-training.markdown
@@ -970,6 +993,10 @@ projects:
   - id: master-thesis-projects-35-ml-post-storm-profile-predictions-part2
     category: master-thesis-projects
     title: Machine learning for post-storm profile predictions
+    summary: The thesis develops a deep learning surrogate for spatial flood-depth predictions from the SFINCS model. It uses synthetic tropical-cyclone scenarios and inputs including precipitation, wind speed, and river-outlet water depth to forecast compound coastal flooding.
+    summary_source: https://repository.tudelft.nl/record/uuid:a3d2fdda-74f4-43d7-8147-b47bf77fdea7
+    summary_source_note: Concise version of the thesis abstract; final thesis scope differs from the original working project title.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 35
@@ -991,13 +1018,17 @@ projects:
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/36-deeponet-convergence.markdown
     student: Johannes Taraz
     member_id: johannes-taraz
-    summary: The project investigates mode decomposition in DeepONets, focusing on generalisation
+    summary: The project investigates mode decomposition in DeepONets, focusing on generalization
       and coupling between learned components.
     supervisors: Alexander Heinlein
   - id: master-thesis-projects-37-gnn-abm-pandemic
     category: master-thesis-projects
     title: Graph Neural Network Surrogates to Replace Agent-Based Models for Pandemic
       Response
+    summary: The project investigates graph neural network surrogates for agent-based models of infectious disease spread. It focuses on the additional challenges of stochastic dynamics and the larger datasets needed when individuals and their contacts are modeled explicitly.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-heinlein_kuehn-gnn-abm-pandemic/2025-heinlein_kuehn-gnn-abm-pandemic-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 37
@@ -1038,6 +1069,10 @@ projects:
   - id: master-thesis-projects-39-predicting-patient-discharge-machine-learning
     category: master-thesis-projects
     title: Predicting Patient Discharge Dates Using Machine Learning
+    summary: The project develops a machine learning model to predict individual patient discharge dates from anonymized historical hospital data. It combines data preprocessing, model development, and evaluation to support bed-occupancy and resource planning at Reinier de Graaf hospital.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-heinlein_pistorius-predicting-patient-discharge-machine-learning/2025-heinlein_pistorius-predicting-patient-discharge-machine-learning-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 39
@@ -1104,7 +1139,8 @@ projects:
     category: master-thesis-projects
     title: Coarse Spaces for Schwarz Preconditioning of Diffusion and Convection–Diffusion Problems
     institution: TU Delft
-    status: ongoing
+    status: archive
+    status_checked_on: "2026-11-28"
     order: 43
     url: "/teaching/projects/master-thesis-projects-43-domain-decomposition-frosch/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/43-domain-decomposition-frosch.md
@@ -1112,12 +1148,14 @@ projects:
     member_id: thijs-terwiel
     summary: The thesis investigates coarse spaces for overlapping Schwarz preconditioners
       for diffusion and convection–diffusion problems, with analysis and development
-      for FROSch. Defense scheduled for 3 November 2026.
+      for FROSch.
     supervisors: Alexander Heinlein
     co_supervisors: Filipe Antônio Cumaru Silva Alves (TU Delft, DIAM)
   - id: master-thesis-projects-45-collection-bosch
     category: master-thesis-projects
-    title: Several open projects
+    title: Scientific computing and machine learning at Bosch
+    summary: Possible topics include data analysis for vehicle-component design, loss functions for multiscale physics-informed neural networks, surrogate models for nonlinear high-dimensional problems, and multiscale optimization for robust design.
+    source_note: Topic list recovered from the original personal-website project description on November 28, 2026; availability has not been newly confirmed with the partner.
     institution: TU Delft
     status: open
     order: 45
@@ -1163,6 +1201,10 @@ projects:
     category: master-thesis-projects
     title: Efficient Inexact Subdomain Solvers for Domain Decomposition Methods with
       RACE
+    summary: The project compares inexact and direct subdomain solvers for overlapping Schwarz preconditioners, examining memory use, computational cost, and hardware efficiency. It combines FROSch with cache-blocking matrix-power kernels from the RACE framework.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-cumaru_heinlein_lacey_wellein-frosch-race/2025-cumaru_heinlein_lacey_wellein-frosch-race-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 48
@@ -1177,6 +1219,10 @@ projects:
   - id: master-thesis-projects-49-conditional-generative-modeling-cardiac-anatomy
     category: master-thesis-projects
     title: Conditional generative modeling of cardiac anatomy with flow-based architectures
+    summary: The project extends a normalizing-flow model that generates cardiac anatomies conditioned on characteristics such as age, sex, and body mass index. Possible directions include improving efficiency and explainability or using data likelihoods to identify anatomical abnormalities.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-kevopoulos_heinlein_peirlinck-conditional-generative-modeling-cardiac-anatomy/2025-kevopoulos_heinlein_peirlinck-conditional-generative-modeling-cardiac-anatomy-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 49
@@ -1214,6 +1260,10 @@ projects:
     category: master-thesis-projects
     title: Sparse identification of shape variation dynamics in cardiac anatomy, and
       generative modeling based on sparse regression
+    summary: The project investigates sparse regression to identify explicit relationships between cardiac shape representations and demographic or anthropometric characteristics. It also explores a probabilistic extension for generating synthetic anatomies by sampling the learned coefficients.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-kevopoulos_heinlein_peirlinck-sindy-cardiac-anatomy/2025-kevopoulos_heinlein_peirlinck-sindy-cardiac-anatomy-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 50
@@ -1228,6 +1278,10 @@ projects:
   - id: master-thesis-projects-51-gnns-learning-preconditioners
     category: master-thesis-projects
     title: Learning Preconditioners Using Neural Networks
+    summary: The project investigates neural networks, including graph neural networks, for learning preconditioners that exploit matrix structure and governing physics. It develops loss functions and evaluates the learned operators on finite element test problems.
+    summary_source: /assets/pdf/thesis_projects/2025/2025-heinlein_li-gnns-learning-preconditioners/2025-heinlein_li-gnns-learning-preconditioners-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 51
@@ -1265,7 +1319,7 @@ projects:
     student: Aidan Engelhard
     member_id: aidan-engelhard
     summary: The project investigates physics-informed neural networks for infrared
-      atomic force microscopy, combining physical modelling with machine learning.
+      atomic force microscopy, combining physical modeling with machine learning.
     collaboration: TNO
     supervisors: Alexander Heinlein
     co_supervisors: Maarten van Es (TNO)
@@ -1273,6 +1327,10 @@ projects:
     category: master-thesis-projects
     title: Physics‑Informed LIF Inversion for Full‑Field Temperature and Scalar Transport
       in Convective Jet Flows
+    summary: The project investigates whether physics-informed learning can reconstruct temperature fields from single-dye, single-camera laser-induced fluorescence measurements in convective flows. It uses synthetic jet-flow data to assess accuracy and robustness against conventional calibration methods.
+    summary_source: /assets/pdf/thesis_projects/2026/2026-heinlein-van_meerkerk-pinns-inverse_problems/2026-heinlein_van_meerkerk-pinns-inverse-problems-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 55
@@ -1287,6 +1345,10 @@ projects:
   - id: master-thesis-projects-56-fem-multiphase-flow
     category: master-thesis-projects
     title: Finite Element Simulation of Multiphase Flow in Porous Media
+    summary: The project investigates phase-field formulations coupled with the Navier–Stokes equations for multiphase flow in porous media, using the MOOSE finite element framework. It examines convergence, stability, contact angles, and sensitivity to interface thickness and mesh resolution.
+    summary_source: /assets/pdf/thesis_projects/2026/2026-heinlein-lesueur-fem-multiphase-flow/2026-heinlein_lesueur-fem-multiphase-flow-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 56
@@ -1315,6 +1377,10 @@ projects:
   - id: master-thesis-projects-58-waterlily-multigpu-poisson
     category: master-thesis-projects
     title: Efficient Poisson Solver for Multi-GPU WaterLily.jl Simulations
+    summary: The project develops and adapts a distributed-memory multigrid Poisson solver for multi-GPU CFD simulations in WaterLily.jl. It compares efficiency and parallel scalability with reference solvers.
+    summary_source: /assets/pdf/thesis_projects/2026/2026-font_lauber_heinlein-waterlily-multigpu-poisson/2026-font_lauber_heinlein-waterlily-multigpu-poisson-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 58
@@ -1348,6 +1414,10 @@ projects:
     category: master-thesis-projects
     title: Surrogate models for the characterization of hydrodynamic loads on perforated
       monopiles
+    summary: The project develops convolutional neural network surrogates for hydrodynamic loads on perforated monopiles. The networks are trained on automated CFD simulations for parameterized geometries and evaluated against the reference flow fields.
+    summary_source: /assets/pdf/thesis_projects/2021/2021-colomes_heinlein-machine_learning_for_monopile_hydrodynamics/2021-colomes_heinlein-machine-learning-for-monopile-hydrodynamics-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 6
@@ -1366,6 +1436,10 @@ projects:
     category: master-thesis-projects
     title: Pre-trained Foundation Models as Fast Proxies for Flow and Transport in Porous
       Media
+    summary: The project investigates whether pretrained PDE foundation models improve accuracy and data efficiency for flow and transport in porous media. It compares fine-tuned models with neural operators trained from scratch, using open-DARTS simulations as reference data.
+    summary_source: /assets/pdf/thesis_projects/2026/2026-voskov_heinlein-foundation-model-proxies-porous-media/2026-voskov_heinlein-foundation-model-proxies-porous-media-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 60
@@ -1459,6 +1533,10 @@ projects:
   - id: bachelor-thesis-projects-2-nn-error-estimator
     category: bachelor-thesis-projects
     title: Error Estimates for Finite Element Simulations Using Neural Networks
+    summary: The thesis investigates neural networks for estimating local residual errors in finite element solutions. These estimates guide adaptive mesh refinement, using local information about the equation and surrounding elements.
+    summary_source: https://repository.tudelft.nl/file/File_3ee98190-d98b-4cae-a6e9-fd22e2d48276?preview=1
+    summary_source_note: Concise version of the thesis, Chapter 4, pp. 19–20.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 2
@@ -1473,6 +1551,10 @@ projects:
   - id: bachelor-thesis-projects-3-dl-nonlinear-dynamics
     category: bachelor-thesis-projects
     title: Deep Learning the Nonlinear Dynamics of Mechanical Systems
+    summary: The thesis investigates whether a linear autoencoder can reduce the dimension of data describing the dynamics of a cantilever beam while reconstructing the original motion. It also examines the limitations when an external force makes the dynamics more complex.
+    summary_source: https://repository.tudelft.nl/person/supervised/Person_58ef4b86-98cf-4aa5-a096-8472fa44e308?page=1
+    summary_source_note: Concise version of the thesis abstract on the official repository supervisor record.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 3
@@ -1484,6 +1566,10 @@ projects:
   - id: bachelor-thesis-projects-4-photonic-crystal-fiber
     category: bachelor-thesis-projects
     title: Analytical approach to hollow core Photonic Crystal Fiber for gas sensing
+    summary: The thesis studies hollow-core photonic crystal fibers for gas sensing. It derives analytical electromagnetic modes for simpler fibers and compares them with COMSOL simulations, before investigating light confinement and attenuation in hollow-core geometries.
+    summary_source: https://repository.tudelft.nl/record/uuid:c3e83917-9239-48fa-ab32-aa3d2a85e005
+    summary_source_note: Concise version of the thesis abstract.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: archive
     order: 4
@@ -1528,6 +1614,10 @@ projects:
   - id: internships-1-reusability-preconditioners
     category: internships
     title: Reusability of preconditioners
+    summary: The project investigates when a previously computed preconditioner can be reused effectively. It defines measures of reusability and studies their relationship to solver performance through analytical and numerical test cases.
+    summary_source: /assets/pdf/internships/2025/2025-ignition_dolean_heinlein-reusability_preconditioners/project_description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
     status: open
     order: 1
@@ -1557,8 +1647,14 @@ projects:
   - id: honours-projects-1-neural-networks-error-estimation
     category: honours-projects
     title: Error Estimates for Finite Element Simulations Using Neural Networks
+    summary: The project investigates whether neural networks can identify which mesh elements should be refined from a discrete finite element solution. It combines learned error indicators with adaptive finite element methods and compares their efficiency with conventional refinement.
+    summary_source: /assets/pdf/thesis_projects/2021/2021-heinlein_toshniwal-neural_networks_error_estimation/2021-heinlein_toshniwal-neural-networks-error-estimation-project-description.pdf
+    summary_source_note: Concise version of the project description.
+    summary_reviewed_on: "2026-11-28"
     institution: TU Delft
-    status: ongoing
+    status: archive
+    status_checked_on: "2026-11-28"
+    source_note: Completion confirmed by Alexander Heinlein on November 28, 2026; exact completion date not supplied.
     order: 1
     url: "/teaching/projects/honours-projects-1-neural-networks-error-estimation/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/honors/1-neural-networks-error-estimation.markdown
@@ -1587,7 +1683,8 @@ projects:
     category: master-thesis-projects
     title: Influence estimation in reinforcement learning
     institution: Delft University of Technology
-    status: ongoing
+    status: archive
+    status_checked_on: "2026-11-28"
     order: 100
     url: "/teaching/projects/member-thai-ha-bui/"
     member_id: thai-ha-bui
@@ -1611,7 +1708,7 @@ projects:
     summary: The thesis studies how input data and model architecture interact in short-term
       probabilistic net-load forecasting. It compares linear models, multilayer perceptrons
       and Mamba models, with attention to weather and calendar covariates, uncertainty
-      and generalisation.
+      and generalization.
     source_note: Source-checked topic summary; see _data/member_projects.yml for the
       review source. The title is descriptive.
     review_needed: false
@@ -1641,7 +1738,7 @@ projects:
     student: Sieds Lykles
     summary: The thesis studies learned models for sampling molecular configurations.
       It examines sampling corrections, replica exchange, and the ability of trained
-      models to generalise across state-space regions and molecular systems.
+      models to generalize across state-space regions and molecular systems.
     co_supervisors: Othonas A. Moultos
     source_note: Final thesis title page, October 2026.
   - id: member-mirte-van-loenen
@@ -1656,8 +1753,66 @@ projects:
     summary: The thesis experimentally studies how the Lagrangian multiplier, annealing
       schedule, and embedding affect the performance of standard and reverse quantum
       annealing.
-    source_url: https://repository.tudelft.nl/file/File_57eb9b87-8a07-4c1d-8774-38dcdf1f26ab
+    source_url: https://repository.tudelft.nl/record/uuid:b2b3986c-1cd9-41ad-b61b-58ebe1223dbd
     links:
       - label: Thesis
-        url: https://repository.tudelft.nl/file/File_57eb9b87-8a07-4c1d-8774-38dcdf1f26ab
+        url: https://repository.tudelft.nl/record/uuid:b2b3986c-1cd9-41ad-b61b-58ebe1223dbd
     supervisors: Matthias Möller
+  - id: member-amelia-bartelink
+    category: master-thesis-projects
+    title: Physics-informed learning on perforated domains
+    institution: Delft University of Technology
+    status: ongoing
+    status_checked_on: "2026-11-28"
+    order: 101
+    url: /teaching/projects/member-amelia-bartelink/
+    member_id: amelia-bartelink
+    student: Amelia Bartelink
+    summary: The project investigates physics-informed formulations for differential equations on perforated domains, motivated by offshore-wind flow simulations. It explores how geometry, boundary conditions, and solution regularity affect the choice of loss formulation.
+    supervisors: Alexander Heinlein
+    source_note: Descriptive topic title; see _data/member_projects.yml for the review source.
+    reviewed_on: "2026-11-28"
+  - id: member-kaylee-directo
+    category: master-thesis-projects
+    title: Robust solvers for variable-coefficient Poisson problems
+    institution: Delft University of Technology
+    status: ongoing
+    status_checked_on: "2026-11-28"
+    order: 101
+    url: /teaching/projects/member-kaylee-directo/
+    member_id: kaylee-directo
+    student: Kaylee Directo
+    summary: The project studies efficient iterative solvers for variable-coefficient Poisson equations arising in two-phase computational fluid dynamics. It focuses on robustness to coefficient variation and the use of multigrid and preconditioning.
+    supervisors: Alexander Heinlein
+    collaboration: NRG
+    co_supervisors: Edo Frederix (NRG)
+    source_note: Descriptive topic title from supervision notes; NRG collaboration and co-supervisor Edo Frederix confirmed by Alexander on November 28, 2026.
+    reviewed_on: "2026-11-28"
+  - id: member-giovanni-matarazzo
+    category: master-thesis-projects
+    title: Scientific machine learning for Helmholtz problems
+    institution: Delft University of Technology
+    status: ongoing
+    status_checked_on: "2026-11-28"
+    order: 101
+    url: /teaching/projects/member-giovanni-matarazzo/
+    member_id: giovanni-matarazzo
+    student: Giovanni Matarazzo
+    summary: The project is in collaboration with SISSA. A possible direction is scientific machine learning for Helmholtz problems; the specific research question is still being developed.
+    supervisors: Alexander Heinlein
+    source_note: Updated by Alexander on November 28, 2026. SISSA collaboration and tentative SciML/Helmholtz direction supersede the older COMSOL-based description.
+    reviewed_on: "2026-11-28"
+    collaboration: SISSA
+
+  - id: member-simone-mombelli
+    category: internships
+    title: Training physics-informed neural networks
+    status: ongoing
+    status_checked_on: "2026-11-28"
+    order: 101
+    url: /teaching/projects/member-simone-mombelli/
+    member_id: simone-mombelli
+    student: Simone Mombelli
+    summary: Simone’s research internship focuses on training methods for physics-informed neural networks (PINNs).
+    source_note: Descriptive topic title and broad project area supplied by Alexander on November 28, 2026. Home university, dates, specific methods, and supervision details remain unspecified.
+    reviewed_on: "2026-11-28"

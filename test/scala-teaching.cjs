@@ -7,10 +7,52 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
     await page.goto(`${base}/teaching/`);
-    const plannedCourse = page
+    const upcomingCourse = page
       .locator(".scala-teaching-summary-list li")
       .filter({ has: page.getByRole("heading", { name: "Scientific Machine Learning", exact: true }) });
-    assert.match(await plannedCourse.locator(".scala-teaching-summary-meta").textContent(), /Planned/);
+    assert.match(await upcomingCourse.locator(".scala-teaching-summary-meta").textContent(), /Q3 & Q4/);
+    assert.doesNotMatch(await page.locator('[aria-labelledby="teaching-courses"] .scala-teaching-summary-list').textContent(), /Planned/);
+    const internship = page.locator('[aria-labelledby="teaching-students"] li').filter({ hasText: "Simone Mombelli" });
+    assert.equal(await internship.count(), 1, "The overview includes ongoing research internships");
+    assert.match(await internship.textContent(), /Research internship/);
+    await page.goto(`${base}/teaching/master-thesis-projects/`);
+    const externalProject = page.locator("#project-master-thesis-projects-20-pinns-longtime-behavior");
+    assert.equal(await externalProject.getAttribute("data-university"), "tu-braunschweig");
+    assert.match(await externalProject.getAttribute("style"), /#be1e3c/);
+    const usiProject = page.locator(".scala-thesis-card").filter({
+      has: page.getByRole("heading", {
+        name: "Improving Graph Neural Network Training Using Domain Decomposition",
+        exact: true,
+        includeHidden: true,
+      }),
+    });
+    assert.equal(await usiProject.getAttribute("data-university"), "usi");
+    const berlinCollaboration = page.locator(".scala-thesis-card").filter({
+      has: page.getByRole("heading", {
+        name: "Machine Learning-Accelerated Solvers for Computational Fluid Dynamics Simulations",
+        exact: true,
+        includeHidden: true,
+      }),
+    });
+    assert.equal(
+      await berlinCollaboration.getAttribute("data-university"),
+      "tu-delft",
+      "Partner university does not override main university colour"
+    );
+    await page.goto(`${base}/teaching/bachelor-thesis-projects/`);
+    assert.equal(
+      await page.locator("#project-bachelor-thesis-projects-1-dimension-reduction-autoencoder").getAttribute("data-university"),
+      "stuttgart"
+    );
+    await page.goto(`${base}/teaching/honours-projects/`);
+    const coenProject = page.locator("#project-honours-projects-2-pacmann");
+    assert.equal(await coenProject.isVisible(), true, "Coen’s honours project is visible without expanding the archive");
+    assert.match(await coenProject.innerText(), /Coen Visser/);
+    assert.match(await coenProject.innerText(), /Bianca Giovanardi/);
+    assert.notEqual(await coenProject.locator("xpath=ancestor::details").getAttribute("open"), null);
+    await coenProject.locator("h3 a").click();
+    assert.match(await page.locator("main").innerText(), /Coen Visser/);
+    assert.match(await page.locator("main").innerText(), /Bianca Giovanardi/);
     await page.goto(`${base}/teaching/courses/`);
     const guides = page.getByRole("link", { name: /^Study Guide/, includeHidden: true });
     assert.equal(await guides.count(), 25);
@@ -49,13 +91,14 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       await page.goto(`${base}/teaching/${category}/`);
       const archive = page.locator("details[data-catalogue-disclosure]");
       if (!(await archive.count())) continue;
-      assert.equal(await archive.getAttribute("open"), null, category);
+      const startsOpen = category === "honours-projects";
+      assert.equal((await archive.getAttribute("open")) !== null, startsOpen, category);
       const cards = archive.locator(".scala-card");
       assert.match(await archive.locator("summary").innerText(), new RegExp(`${await cards.count()} project`));
       const id = await cards.first().getAttribute("id");
       await archive.locator("summary").focus();
       await page.keyboard.press("Enter");
-      assert.equal(await cards.first().isVisible(), true);
+      assert.equal(await cards.first().isVisible(), !startsOpen);
       await page.goto(`${base}/teaching/${category}/#${id}`);
       await page.locator(`[id="${id}"]`).waitFor({ state: "visible" });
       assert.notEqual(await archive.getAttribute("open"), null, "Direct project links reveal the archive");

@@ -20,6 +20,16 @@ const data = JSON.parse(
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
     for (const member of data.people) {
+      if (member.id === "alexander-heinlein") {
+        assert.equal(member.photo, "/assets/img/people/alexander-heinlein.jpg", "Owner-requested supplied portrait");
+      } else if (member.photo) {
+        const photo = new URL(member.photo);
+        const origin =
+          photo.hostname === "t.e7096c671.entry.domains"
+            ? new URL(decodeURIComponent(photo.pathname.slice(photo.pathname.indexOf("https%3A"))))
+            : photo;
+        assert.equal(origin.hostname, "filelist.tudelft.nl", `Official TU Delft portrait source: ${member.id}`);
+      }
       const response = await page.goto(`${base}/people/${member.id}/`);
       assert.equal(response.status(), 200, member.id);
       assert.equal(await page.locator(".scala-profile-hero").count(), 1);

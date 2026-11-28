@@ -1,10 +1,19 @@
 {% assign context_project = include.project %}
+{% include teaching_university_context.liquid institution=context_project.institution %}
 {% if context_project.institution or context_project.collaboration %}
-  <dl class="scala-thesis-context{% if include.compact %} scala-thesis-context--compact{% endif %}">
+  <dl
+    class="scala-thesis-context{% if include.compact %} scala-thesis-context--compact{% endif %}"
+    {% if university_style != '' %}
+      style="{{ university_style }}"
+    {% endif %}
+  >
     {% if context_project.institution %}
       <div>
         <dt>Main university:</dt>
-        <dd>{{ context_project.institution | escape }}</dd>
+        <dd>
+          {% if project_university %}<span class="scala-university-swatch" aria-hidden="true"></span>{% endif -%}
+          {{- context_project.institution | escape }}
+        </dd>
       </div>
     {% endif %}
     {% if context_project.collaboration %}

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Shreyas Prashanth
-description: Former member
+description: "Master’s thesis project. Block Preconditioners for Monolithic Solvers of Very Large Floating Structures"
 permalink: /people/shreyas-prashanth/
 nav: false
 member_id: shreyas-prashanth

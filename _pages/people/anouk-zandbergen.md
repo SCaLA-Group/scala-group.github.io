@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Anouk Zandbergen
-description: Former member
+description: "Master’s thesis project. Predicting the Optimal Solver Settings with Machine Learning in COMSOL CFD Module"
 permalink: /people/anouk-zandbergen/
 nav: false
 member_id: anouk-zandbergen

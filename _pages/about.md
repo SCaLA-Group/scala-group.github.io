@@ -3,7 +3,7 @@ layout: default
 title: Home
 permalink: /
 homepage: true
-description: Scalable Scientific and Learning Algorithms at TU Delft. Research in scientific computing, numerical methods and machine learning.
+description: Scalable Scientific and Learning Algorithms at TU Delft. Research in scientific computing, numerical methods, and machine learning.
 ---
 
 {% capture home_link_icon %}<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: text-bottom"><circle cx="10" cy="10" r="8.25"/><path d="m8.5 6.5 3.5 3.5-3.5 3.5"/></svg>{% endcapture %}
@@ -13,7 +13,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
     <div class="scala-home-introduction">
       <p class="scala-eyebrow">SCaLA · TU Delft</p>
       <h1 id="home-title">Scientific computing.<br>Machine learning.<br><span>At scale.</span></h1>
-      <p class="scala-home-summary">SCaLA (Scalable Scientific and Learning Algorithms) brings together numerical analysis, scientific computing and machine learning at TU Delft. We develop scalable methods for partial differential equations, combining domain decomposition, multiscale methods, high-performance computing and scientific machine learning. Our work connects mathematical foundations with research software and applications in engineering and the life sciences.</p>
+      <p class="scala-home-summary">SCaLA (Scalable Scientific and Learning Algorithms) brings together numerical analysis, scientific computing, and machine learning at TU Delft. We develop scalable methods for partial differential equations, combining domain decomposition, multiscale methods, high-performance computing, and scientific machine learning. Our work connects mathematical foundations with research software and applications in engineering and the life sciences.</p>
       <div class="scala-actions">
         <a class="scala-button" href="{{ '/research/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a>
         <a class="scala-home-text-link" href="{{ '/group/' | relative_url }}">Meet the group <span aria-hidden="true">→</span></a>
@@ -21,7 +21,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
     </div>
   </section>
 
-  <section class="scala-home-gallery" data-research-gallery role="region" aria-roledescription="carousel" aria-label="Research, software and community in pictures">
+  <section class="scala-home-gallery" data-research-gallery role="region" aria-roledescription="carousel" aria-label="Research, software, and community in pictures">
     <div data-gallery-stage aria-live="off" aria-atomic="true">
       {% for item in site.data.research_gallery %}
         <figure data-gallery-slide data-gallery-kind="{{ item.kind }}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}" {% unless forloop.first %}hidden{% endunless %}>
@@ -51,19 +51,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
   <section class="scala-home-activity" aria-labelledby="home-latest">
     <div class="scala-home-section-heading scala-home-latest-heading">
       <h2 id="home-latest">Latest from SCaLA</h2>
-      <a href="{{ '/blog/' | relative_url }}">All stories <span aria-hidden="true">→</span></a>
     </div>
-    {% if latest_post %}
-    <section class="scala-home-blog" aria-labelledby="home-blog">
-      <p class="scala-eyebrow" id="home-blog">From the blog</p>
-      <article class="scala-home-story">
-        <time class="scala-home-meta" datetime="{{ latest_post.date | date: '%Y-%m-%d' }}">{{ latest_post.date | date: '%d %B %Y' }}</time>
-        <h3><a href="{{ latest_post.url | relative_url }}">{{ latest_post.title | escape }}</a></h3>
-        <p>{{ latest_post.description | default: latest_post.excerpt | strip_html | truncatewords: 35 }}</p>
-        <a href="{{ latest_post.url | relative_url }}">Read the story {{ home_link_icon }}</a>
-      </article>
-    </section>
-    {% endif %}
     <div class="scala-home-updates">
     <section class="scala-home-news" aria-labelledby="home-news">
       <p class="scala-eyebrow" id="home-news"><a href="{{ '/news/' | relative_url }}">Group news</a></p>
@@ -71,10 +59,10 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
       {% assign news_count = 0 %}
       {% for item in recent_news %}
         {% if latest_post and item.related_post == latest_post.url %}{% continue %}{% endif %}
-        {% if news_count == 2 %}{% break %}{% endif %}
+        {% if news_count == 1 %}{% break %}{% endif %}
         {% assign news_count = news_count | plus: 1 %}
         <article class="scala-home-news-item">
-          <time class="scala-home-meta" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%d %B %Y' }}</time>
+          <time class="scala-home-meta" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%B %-d, %Y' }}</time>
           {% if item.inline %}
             <div>{{ item.content }}</div>
           {% else %}
@@ -84,6 +72,18 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
         </article>
       {% endfor %}
     </section>
+
+    {% if latest_post %}
+    <section class="scala-home-blog" aria-labelledby="home-blog">
+      <p class="scala-eyebrow" id="home-blog"><a href="{{ '/blog/' | relative_url }}" title="All blog posts">From the blog</a></p>
+      <article class="scala-home-story">
+        <time class="scala-home-meta" datetime="{{ latest_post.date | date: '%Y-%m-%d' }}">{{ latest_post.date | date: '%B %-d, %Y' }}</time>
+        <h3><a href="{{ latest_post.url | relative_url }}">{{ latest_post.title | escape }}</a></h3>
+        <p>{{ latest_post.description | default: latest_post.excerpt | strip_html | truncatewords: 35 }}</p>
+        <a class="scala-home-story-arrow" href="{{ latest_post.url | relative_url }}" aria-label="Read story: {{ latest_post.title | escape }}">{{ home_link_icon }}</a>
+      </article>
+    </section>
+    {% endif %}
 
     <section class="scala-home-talks" aria-labelledby="home-talks">
       <p class="scala-eyebrow" id="home-talks"><a href="{{ '/talks/' | relative_url }}">Talks &amp; seminars</a></p>
@@ -110,7 +110,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
           <p class="scala-home-meta"><span class="scala-publication-status scala-publication-status--{{ item.status }}">{{ item.status | capitalize }}</span> {{ item.month }} {{ item.year }}</p>
           <h3><a href="{{ '/publications/' | relative_url }}#{{ item.key | uri_escape }}">{{ item.title }}</a></h3>
           <p class="scala-home-authors">{{ item.authors }}</p>
-          <span class="scala-home-paper-arrow" aria-hidden="true">{{ home_link_icon }}</span>
+          <a class="scala-home-paper-arrow" href="{{ "/publications/" | relative_url }}#{{ item.key | uri_escape }}" aria-label="View publication: {{ item.title | escape }}">{{ home_link_icon }}</a>
         </article>
       {% endfor %}
     </div>

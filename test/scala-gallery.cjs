@@ -13,15 +13,23 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     await gallery.locator("[data-gallery-controls]").waitFor({ state: "visible" });
     const total = await gallery.locator("[data-gallery-slide]").count();
     const position = (index) => `${index}/${total}`;
-    assert.equal(total, 8, "Four research slides and four software slides");
+    assert.equal(total, 7, "Four research slides and three software slides");
+    assert.equal(await gallery.locator('[data-gallery-kind="group"]').count(), 0);
+    assert.equal((await gallery.textContent()).includes("FEDDLib"), false, "FEDDLib is mentioned on Software, not featured on the homepage");
     assert.equal(await gallery.locator('[data-gallery-kind="research"]').count(), 4);
+    const finiteBasis = gallery
+      .locator("[data-gallery-slide]")
+      .filter({ has: page.getByRole("heading", { name: "FBPINNs and FBKANs", exact: true, includeHidden: true }) });
+    assert.equal(await finiteBasis.count(), 1);
+    assert.match(await finiteBasis.locator("img").getAttribute("src"), /finite-basis-overlap-window-functions\.jpeg$/);
+    assert.equal(await finiteBasis.locator(".scala-gallery-action").getAttribute("href"), "/al-folio/software/#finite-basis-networks");
     assert.equal(await gallery.locator('[data-gallery-kind="event"]').count(), 0);
     const slides = gallery.locator('[data-gallery-kind="software"]');
-    for (const [index, name] of ["FROSch", "FEDDLib", "Trilinos", "NGSolve"].entries()) {
+    for (const [index, name] of ["FROSch", "Trilinos", "NGSolve"].entries()) {
       const software = slides.nth(index);
       assert.ok((await software.locator("img").getAttribute("alt")).includes(name));
       assert.ok((await software.locator("img").getAttribute("src")).includes("/assets/img/software/"));
-      const officialSites = ["https://shylu-frosch.github.io/", "https://feddlib.github.io/", "https://trilinos.github.io/", "https://ngsolve.org/"];
+      const officialSites = ["https://shylu-frosch.github.io/", "https://trilinos.github.io/", "https://ngsolve.org/"];
       assert.equal(await software.locator(".scala-gallery-image").getAttribute("href"), officialSites[index]);
       assert.equal(await software.locator(".scala-gallery-action").getAttribute("href"), `/al-folio/software/#${name.toLowerCase()}`);
     }

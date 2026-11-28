@@ -41,7 +41,7 @@ The catalogue now contains 42 academic course offerings and six short-course/tut
 
 Corrected Advanced Reservoir Simulation and Numerical Software Development With Finite Elements titles, added David de Laat to the 2026/27 Linear Algebra and Optimisation course, and recorded the teaching roles given in the CV. Scientific Computing (WI4201) lists Vandana Dwarka as co-instructor. The CV identifies the 2011/12 Duisburg-Essen course as Mathematics for Students of Business Informatics, replacing the old personal-site title Introduction to Numerical Mathematics; its existing record ID is retained for stable anchors.
 
-CV-based records retain `cv_source` as editorial provenance. Co-instructors and quarters absent from the CV were not copied from earlier offerings. The 2026/27 Q3/Q4 Scientific Machine Learning offering remains explicitly planned. All 68 student-project records and the existing three material pages are preserved.
+CV-based records retain `cv_source` as editorial provenance. Co-instructors and quarters absent from the CV were not copied from earlier offerings. The 2026/27 offerings display their academic year and quarters without a “Planned” label derived from old source metadata. `source_status` retains the original import status for provenance, not as a current public teaching status. All 68 student-project records and the existing three material pages are preserved.
 
 ## Internship roster correction, 25 October 2026
 
@@ -68,3 +68,11 @@ All migrated project university and collaboration fields were compared with the 
 The shared context is rendered by `_includes/teaching_project_context.liquid`. Update `_data/teaching.yml` to change it everywhere, including the member profile. Research projects without a linked teaching record retain their existing member-project collaboration fields.
 
 Validation: all 67 project cards display the expected main university and, where supplied, collaboration/industry partner. Representative external-university, industry and member-profile detail pages were checked. No horizontal overflow at 320, 390 or 1440 pixels; teaching regression checks, both builds and override audit passed.
+
+## University colours
+
+Thesis-project cards now use a coloured edge and light background tint for the **main university**, following the original personal site's palette: TU Delft `#2596be`, TU Braunschweig `#be1e3c`, USI black, and Stuttgart `#24b6fc`. These are the existing site's display colours, not newly asserted official brand specifications. USI uses light grey in dark mode; Braunschweig uses a lighter red. University names remain written out, so colour is supplementary. Collaboration partners do not determine the card colour.
+
+The palette and aliases are maintained in `_data/teaching_universities.yml`; `_includes/teaching_university_context.liquid` resolves each project's `institution`. Unknown universities receive the neutral site fallback. University markers also appear in the shared context on project and member detail pages. No new legend or introductory block is added above the project lists.
+
+Validation: all 67 cards resolve to a configured university and retain their university/partner labels. Expanded catalogues pass Chromium and WebKit layout checks at 320, 390, 768 and 1440px; both themes pass Chromium accessibility checks. The production build and 174-page internal-link scan pass, and CSS purging retains the university styling.

@@ -27,6 +27,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       ],
       ["/blog/2024/cominds-workshop-2024/", ["Home", "Blog", "COMinDS Workshop 2024"], "/blog/"],
       ["/news/", ["Home", "Blog", "News"], "/blog/"],
+      ["/blog/2025/", ["Home", "Blog", "2025"], "/blog/"],
     ];
     const checked = new Set();
     for (const [path, crumbs, root] of samples) {
@@ -63,7 +64,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       assert.equal(await page.locator(".scala-sticky-submenu .scala-context-nav").count(), 1, "Section links belong to the sticky submenu");
     }
     await page.goto(base + "/group/");
-    assert.equal(await page.locator(".scala-sticky-submenu .scala-group-nav a:visible").count(), 7);
+    assert.equal(await page.locator(".scala-sticky-submenu .scala-group-nav a:visible").count(), 8);
     assert.equal(await page.locator(".scala-page-outline").count(), 0, "Group category links replace the automatic outline");
     for (const width of [320, 390, 1440]) {
       await page.setViewportSize({ width, height: 900 });

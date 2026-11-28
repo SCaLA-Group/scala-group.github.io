@@ -29,7 +29,11 @@ def publication_highlights(source)
     raise "Expected one publication status for #{entry.key}" unless status.length == 1
 
     names = entry[:author]
-    first = names.respond_to?(:first) ? names.first.to_s : names.to_s.split(' and ').first
+    first = if names.respond_to?(:first) && names.first.respond_to?(:display_order)
+              names.first.display_order
+            else
+              names.to_s.split(' and ').first
+            end
     month = MONTHS.index(entry[:month].to_s.downcase[0, 3])
     {
       'status' => status.first,

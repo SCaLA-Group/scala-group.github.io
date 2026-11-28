@@ -15,6 +15,10 @@
     <div class="scala-avatar scala-avatar-profile" aria-hidden="true">{{ member.initials }}</div>
   {% endif %}
   <div class="scala-profile-introduction">
+    {% if member.category == 'alumni' %}
+      {% assign alumni_project = site.data.member_projects[member.id] %}
+      <p class="scala-role">{{ alumni_project.kind | default: member.role | escape }}</p>
+    {% endif %}
     {% if member.department or member.university %}
       <p class="scala-profile-affiliation">
         {% if member.department -%}

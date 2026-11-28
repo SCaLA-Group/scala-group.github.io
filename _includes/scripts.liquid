@@ -75,6 +75,9 @@
 {% endif %}
 
 <script defer src="{{ "/assets/js/scala-site.js" | relative_url | bust_file_cache }}"></script>
+{% if page.blog_filters %}
+  <script defer src="{{ '/assets/js/scala-blog.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
 
 <!-- Load Common JS -->
 <script src="{{ '/assets/js/no_defer.js' | relative_url | bust_file_cache }}"></script>

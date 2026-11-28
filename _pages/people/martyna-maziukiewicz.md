@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Martyna Maziukiewicz
-description: Master’s thesis · completed or finishing
+description: "Master’s thesis project. Physics-Guided Machine Learning for Optical Turbulence Characterization"
 permalink: /people/martyna-maziukiewicz/
 nav: false
 member_id: martyna-maziukiewicz

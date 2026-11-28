@@ -13,8 +13,10 @@ layout: default
   </style>
 {% endif %}
 
+{% assign date_archive_url = year | prepend: '/blog/' | relative_url %}
+{% if page.collection == 'news' %}{% assign date_archive_url = '/news/' | relative_url %}{% endif %}
 {% capture post_metadata %}
-  <a href="{{ year | prepend: '/blog/' | relative_url }}"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d %B %Y' }}</time></a>
+  <a href="{{ date_archive_url }}"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></a>
   {% if page.author %}<span>{{ page.author }}</span>{% endif %}
   {% for category in page.categories %}
     <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category }}</a>
@@ -23,7 +25,7 @@ layout: default
     <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">#{{ site.data.tag_labels[tag] | default: tag }}</a>
   {% endfor %}
   {% assign last_date = page.last_modified_at | default: page.last_updated %}
-  {% if last_date %}<span>Updated {{ last_date | date: '%d %B %Y' }}</span>{% endif %}
+  {% if last_date %}<span>Updated {{ last_date | date: '%B %-d, %Y' }}</span>{% endif %}
   {% if page.meta %}<span>{{ page.meta }}</span>{% endif %}
 {% endcapture %}
 <div class="post">

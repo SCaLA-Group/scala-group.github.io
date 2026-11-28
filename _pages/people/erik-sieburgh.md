@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Erik Sieburgh
-description: Former member
+description: "Master’s thesis project. Domain Decomposition Techniques for the Helmholtz Equation"
 permalink: /people/erik-sieburgh/
 nav: false
 member_id: erik-sieburgh

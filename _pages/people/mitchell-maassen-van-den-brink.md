@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Mitchell Maassen van den Brink
-description: Former member
+description: "Master’s thesis project. A Study on the Stability Limits of Graph Neural Network Surrogates for Advection-Diffusion Problems"
 permalink: /people/mitchell-maassen-van-den-brink/
 nav: false
 member_id: mitchell-maassen-van-den-brink

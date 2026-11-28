@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Michael Aldorf
-description: Former member
+description: "Master’s thesis project. Adapting Contrastive Learning Methods for Few-Shot Imputation in High-Dimensional Data"
 permalink: /people/michael-aldorf/
 nav: false
 member_id: michael-aldorf

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Coen Visser
-description: Former member
+description: "Honours project. PACMANN -- Point Adaptive Collocation Method for Artificial Neural Networks"
 permalink: /people/coen-visser/
 nav: false
 member_id: coen-visser

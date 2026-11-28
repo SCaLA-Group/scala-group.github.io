@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Valdimar Þórsson
-description: Former member
+description: "Master’s thesis project. Eliminating Interdependencies between Issues for Multi-issue Negotiation"
 permalink: /people/valdimar-thorsson/
 nav: false
 member_id: valdimar-thorsson

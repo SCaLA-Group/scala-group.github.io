@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Marius Kielhöfer
-description: Former member
+description: "Master’s thesis project. Operator Learning for Loss Parameter Estimation in Dredging Operations"
 permalink: /people/marius-kielhofer/
 nav: false
 member_id: marius-kielhofer

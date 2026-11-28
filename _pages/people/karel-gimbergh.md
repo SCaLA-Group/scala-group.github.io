@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Karel Gimbergh
-description: Former member
+description: "Bachelor’s thesis project. Parallel Schwarz Domain Decomposition Methods with Kokkos"
 permalink: /people/karel-gimbergh/
 nav: false
 member_id: karel-gimbergh

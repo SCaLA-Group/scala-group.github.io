@@ -15,6 +15,15 @@
   role: Former member
   id: brendan-analikwu
   profile_url: /people/brendan-analikwu/
+- first_name: Amelia
+  last_name: Bartelink
+  university: Delft University of Technology
+  category: master students
+  name: Amelia Bartelink
+  initials: AB
+  role: Master’s student
+  id: amelia-bartelink
+  profile_url: /people/amelia-bartelink/
 - first_name: Gonzalo
   last_name: Bonilla Moreno
   category: alumni
@@ -36,26 +45,21 @@
   role: Visiting PhD candidate
   id: giacomo-bottacini
   profile_url: /people/giacomo-bottacini/
-  photo: https://phd-dads.polimi.it/wp-content/uploads/2025/07/Screenshot-2025-07-01-at-22.57.42-800x800.png
 - first_name: Thai Ha
   last_name: Bui
-  university: Delft University of Technology
-  department: Delft Institute of Applied Mathematics
-  category: master students
+  category: alumni
   name: Thai Ha Bui
   initials: TB
-  role: Master’s student
+  role: Master’s thesis · completed
   id: thai-ha-bui
   profile_url: /people/thai-ha-bui/
 - first_name: Ezra
   last_name: Cerpac
-  university: Technical University Berlin
-  department: Institute of Mathematics
   email: E.Cerpac@student.tudelft.nl
-  category: master students
+  category: alumni
   name: Ezra Cerpac
   initials: EC
-  role: Master’s student
+  role: Master’s thesis · completed
   id: ezra-cerpac
   profile_url: /people/ezra-cerpac/
 - first_name: Wanxin
@@ -92,6 +96,15 @@
   id: arturo-de-marinis
   profile_url: /people/arturo-de-marinis/
   photo: https://t.e7096c671.entry.domains/HtIwcAiXRsOMWdbORTxL5PkdVpQ=/501x726:1211x1436/451x451/filters:strip_exif()/https%3A%2F%2Ffilelist.tudelft.nl%2FLR%2FOrganisatie%2FAfdelingen%2FDepartment_Space_Engineering%2FA_SM%2FImg%2FArturo%2520de%2520Marinis.jpeg%3Fhash%3D774bb26baa
+- first_name: Kaylee
+  last_name: Directo
+  university: Delft University of Technology
+  category: master students
+  name: Kaylee Directo
+  initials: KD
+  role: Master’s student
+  id: kaylee-directo
+  profile_url: /people/kaylee-directo/
 - first_name: Ruben
   last_name: Dortland
   category: alumni
@@ -239,6 +252,15 @@
   role: Former member
   id: mitchell-maassen-van-den-brink
   profile_url: /people/mitchell-maassen-van-den-brink/
+- first_name: Giovanni
+  last_name: Matarazzo
+  university: Delft University of Technology
+  category: master students
+  name: Giovanni Matarazzo
+  initials: GM
+  role: Master’s student
+  id: giovanni-matarazzo
+  profile_url: /people/giovanni-matarazzo/
 - first_name: Martyna
   last_name: Maziukiewicz
   email: M.Maziukiewicz@student.tudelft.nl
@@ -281,6 +303,15 @@
   id: yuhuang-meng
   profile_url: /people/yuhuang-meng/
   photo: https://filelist.tudelft.nl/_processed_/d/6/csm_Meng_Yuhuang_f96b1f07ef.webp
+- first_name: Simone
+  last_name: Mombelli
+  university: Delft University of Technology
+  category: internship students
+  name: Simone Mombelli
+  initials: SM
+  role: Research intern
+  id: simone-mombelli
+  profile_url: /people/simone-mombelli/
 - first_name: Henry
   last_name: Page
   email: H.Page@student.tudelft.nl
@@ -332,7 +363,6 @@
   role: PhD candidate
   id: amirreza-pouyan-sadat-madani
   profile_url: /people/amirreza-pouyan-sadat-madani/
-  photo: https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=CaodVroAAAAJ&citpid=2
 - first_name: Erik
   last_name: Sieburgh
   category: alumni
@@ -374,7 +404,6 @@
   role: PhD candidate
   id: sahir-sujahudeen
   profile_url: /people/sahir-sujahudeen/
-  photo: https://i1.rgstatic.net/ii/profile.image/11431282098077104-1777588262089_Q512/Sahir-Sujahudeen.jpg
 - first_name: Johannes
   last_name: Taraz
   email: J.J.Taraz@student.tudelft.nl
@@ -387,11 +416,10 @@
 - first_name: Thijs
   last_name: Terwiel
   email: R.M.Terwiel@student.tudelft.nl
-  category: master students
-  note: Master’s thesis defense scheduled for 3 November 2026.
+  category: alumni
   name: Thijs Terwiel
   initials: TT
-  role: Master’s thesis · defense scheduled 3 November 2026
+  role: Master’s thesis · completed
   id: thijs-terwiel
   profile_url: /people/thijs-terwiel/
 - first_name: Elske

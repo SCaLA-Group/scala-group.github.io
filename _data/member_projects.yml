@@ -34,8 +34,8 @@ gonzalo-bonilla-moreno:
   link_label: Thesis project
 giacomo-bottacini:
   kind: Visiting research project
-  title: Bayesian inversion and generative modelling
-  summary: Giacomo’s research includes Bayesian inverse problems and generative modelling
+  title: Bayesian inversion and generative modeling
+  summary: Giacomo’s research includes Bayesian inverse problems and generative modeling
     with normalizing flows and variational autoencoders. His work with Andrea Manzoni
     and Matteo Torzoni includes neural Markov chain Monte Carlo methods for Bayesian
     inversion.
@@ -256,7 +256,7 @@ tomas-medricky:
   kind: PhD research project
   title: Domain decomposition for heterogeneous materials
   summary: The research concerns domain-decomposition solvers for heterogeneous problems.
-    Related work investigates FETI-based methods for topology optimisation and coarse
+    Related work investigates FETI-based methods for topology optimization and coarse
     spaces for highly heterogeneous systems.
   title_is_descriptive: true
   co_supervisors: Martin Doškář (CTU)
@@ -332,7 +332,7 @@ shivang-sachar:
   review_source: https://searhein.github.io/
 amirreza-pouyan-sadat-madani:
   kind: PhD research project
-  title: Geometry-aware surrogate modelling for offshore wind
+  title: Geometry-aware surrogate modeling for offshore wind
   summary: Part of RAPID-Wind, this PhD project develops geometry-aware surrogate
     models for fluid–structure problems in perforated monopile design. The research
     connects high-fidelity numerical simulation, scientific machine learning and efficient
@@ -422,10 +422,10 @@ elske-van-leeuwen:
 mirte-van-loenen:
   teaching_project_id: member-mirte-van-loenen
   kind: Master’s thesis project
-  source_url: https://repository.tudelft.nl/file/File_57eb9b87-8a07-4c1d-8774-38dcdf1f26ab
+  source_url: https://repository.tudelft.nl/record/uuid:b2b3986c-1cd9-41ad-b61b-58ebe1223dbd
   links:
     - label: Thesis
-      url: https://repository.tudelft.nl/file/File_57eb9b87-8a07-4c1d-8774-38dcdf1f26ab
+      url: https://repository.tudelft.nl/record/uuid:b2b3986c-1cd9-41ad-b61b-58ebe1223dbd
   link_label: Thesis project
 zomer-van-noord:
   teaching_project_id: master-thesis-projects-42-reduced-order-network-models-for-optimization
@@ -490,3 +490,38 @@ nevan-van-laerhoven:
   co_supervisors: Sasa Kenjeres (TU Delft)
   source_note: Shared CV thesis bibliography, vanLaerhoven:2026:SMUF.
   link_label: Thesis project
+amelia-bartelink:
+  teaching_project_id: member-amelia-bartelink
+  kind: Master’s thesis project
+  title_is_descriptive: true
+  source_note: Topic-level summary from supervision notes; descriptive title, without unpublished results.
+  review_source: 2026-11-20-meeting-with-amelia-bartelink.md
+  reviewed_on: "2026-11-28"
+  link_label: Thesis project
+kaylee-directo:
+  teaching_project_id: member-kaylee-directo
+  co_supervisors: Edo Frederix (NRG)
+  kind: Master’s thesis project
+  title_is_descriptive: true
+  source_note: Topic-level summary from supervision notes; NRG collaboration and co-supervisor Edo Frederix confirmed by Alexander on November 28, 2026.
+  review_source: 2026-11-18-meeting-with-kaylee-directo.md
+  reviewed_on: "2026-11-28"
+  link_label: Thesis project
+giovanni-matarazzo:
+  teaching_project_id: member-giovanni-matarazzo
+  kind: Master’s thesis project
+  title_is_descriptive: true
+  source_note: Alexander supplied the SISSA collaboration and tentative SciML/Helmholtz direction on November 28, 2026, superseding the older COMSOL description.
+  reviewed_on: "2026-11-28"
+  link_label: Thesis project
+
+simone-mombelli:
+  teaching_project_id: member-simone-mombelli
+  kind: Research internship project
+  title_is_descriptive: true
+  source_note: Name, research-intern role, and PINN-training topic supplied by Alexander on November 28, 2026. Home university, dates, contact details, and specific training methods were not provided.
+  reviewed_on: "2026-11-28"
+  link_label: Research project
+  links:
+    - label: Project details
+      url: /teaching/projects/member-simone-mombelli/

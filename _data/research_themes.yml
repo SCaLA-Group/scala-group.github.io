@@ -1,7 +1,16 @@
 - id: scalable-solvers
   title: Scalable solvers
-  gallery_index: 0
-  summary: We study domain decomposition and multilevel methods for linear and nonlinear systems arising from partial differential equations. Robust coarse spaces, preconditioning and parallel algorithms connect numerical analysis with high-performance computing.
+  visual:
+    image: /assets/img/research/multiscale-heterogeneity.png
+    width: 880
+    height: 730
+    alt: Published three-dimensional heterogeneous coefficient field with layered fine-scale variations and its original color scale.
+    caption: Resolving heterogeneity across scales
+    credit: Cumaru et al., Fig. 12(a)
+    source: https://arxiv.org/html/2610.16359v1#S5.F12
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary: We study domain decomposition and multilevel methods for linear and nonlinear systems arising from partial differential equations. Robust coarse spaces, preconditioning, and parallel algorithms connect numerical analysis with high-performance computing.
   links:
     - label: FROSch
       url: /software/#frosch
@@ -11,20 +20,40 @@
       url: /projects/#current-projects
 - id: scientific-machine-learning
   title: Scientific machine learning
-  gallery_index: 6
-  summary: We combine mathematical structure and physical knowledge with machine learning. Our work includes neural approaches to differential equations, hybrid iterative solvers, scalable optimisation, graph learning and surrogate models.
+  visual:
+    image: /assets/img/research/finite-basis-overlap-window-functions.jpeg
+    width: 1382
+    height: 574
+    alt: Published schematic of overlapping subdomains and a smooth window function that localizes finite basis neural networks.
+    caption: Local networks, global approximations
+    credit: Howard et al., Fig. 3
+    source: https://doi.org/10.1007/s10444-026-10376-7
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary: We combine mathematical structure and physical knowledge with machine learning. Our work includes neural approaches to differential equations, hybrid iterative solvers, scalable optimization, graph learning, and surrogate models.
   links:
+    - label: Adaptive sampling
+      url: /publications/#Visser:2026:PAC
     - label: Hybrid iterative solvers
       url: /publications/#Meng:2026:OML
     - label: Domain-decomposed learning
       url: /publications/#Howard:2025:FBK
-    - label: Research spotlight
-      url: /blog/2026/learning-to-solve-equations/
 - id: multiphysics-and-multiscale-models
   title: Multiphysics and multiscale models
-  gallery_index: 2
-  summary: We develop discretisations, coupling algorithms and solvers for interacting physical processes and multiple scales. Applications range from cardiovascular simulation and heterogeneous materials to offshore energy and life sciences.
+  visual:
+    image: /assets/img/research/arterial-wall-balzani-fig3.png
+    width: 969
+    height: 337
+    alt: Published arterial-wall simulation showing von Mises stresses across a curved vessel, with the original color scale in kilopascals.
+    caption: Mechanics of the arterial wall
+    credit: Balzani et al., Fig. 3
+    source: https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary: We develop discretizations, coupling algorithms, and solvers for interacting physical processes and multiple scales. Applications range from cardiovascular simulation and heterogeneous materials to offshore energy and life sciences.
   links:
+    - label: Cardiovascular modeling
+      url: /publications/#Balzani:2023:CAW
     - label: Offshore wind
       url: /projects/rapid-wind/
     - label: Biofabrication

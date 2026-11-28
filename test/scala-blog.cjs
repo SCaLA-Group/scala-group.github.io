@@ -7,7 +7,11 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
     await page.goto(`${base}/blog/`);
-    assert.equal(await page.locator(".scala-blog-card").count(), 3, "Only the migrated stories and verified research spotlight are published");
+    assert.equal(
+      await page.locator(".scala-blog-card").count(),
+      8,
+      "Three historical workshops, four 2026 event reports, and the group photo story are published"
+    );
     const posts = await page.locator(".scala-blog-card h2 a").evaluateAll((links) => links.map((a) => a.getAttribute("href")));
     for (const path of ["/blog/", ...posts.map((url) => url.replace("/al-folio", ""))]) {
       const response = await page.goto(`${base}${path}`);
@@ -20,6 +24,9 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
           "2023 programme links stay with the archived meeting"
         );
       }
+      if (/group-photos|cominds-workshop-2024|eurotug2023/.test(path)) {
+        assert.equal(await page.locator(".post-content img").count(), 0, "Non-TU Delft photographs stay excluded");
+      }
       for (const image of await page.locator("main img").all()) {
         await image.evaluate((img) => img.decode());
         assert.ok(await image.evaluate((img) => img.naturalWidth > 0));
@@ -31,13 +38,31 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     }
     await page.goto(`${base}/`);
     assert.equal(await page.locator(".scala-home-blog h3 a").getAttribute("href"), posts[0], "Homepage features the newest published story");
+    assert.equal(posts[0], "/al-folio/blog/2026/group-photos/", "The latest story is featured first");
     const feed = await (await page.request.get(`${base}/feed.xml`)).text();
     assert.ok(feed.includes("COMinDS Workshop 2024"));
     assert.ok(feed.includes("EuroTUG 2023"));
-    assert.ok(feed.includes("Learning to solve equations"));
+    for (const slug of [
+      "lorentz-sciml-geoscience",
+      "siam-pp26",
+      "ellis-delft-symposium",
+      "group-photos",
+      "hpsf-community-summit",
+      "sciml-academia-and-beyond",
+    ]) {
+      assert.ok(feed.includes(slug), `Event post in feed: ${slug}`);
+    }
+    assert.ok(!feed.includes("Learning to solve equations"), "Removed spotlight stays out of the feed");
     assert.ok(!feed.includes("a post with"), "Starter demo posts stay unpublished");
     const search = await (await page.request.get(`${base}/assets/search-index.json`)).json();
-    assert.equal(search.filter((entry) => entry?.section === "Blog").length, 3);
+    assert.equal(search.filter((entry) => entry?.section === "Blog").length, 8);
+    assert.ok(!JSON.stringify(search).includes("learning-to-solve-equations"), "Removed spotlight stays out of search");
+    await page.goto(`${base}/news/group-growth/`);
+    assert.equal(
+      await page.locator('.scala-header-meta a[href="/al-folio/news/"]').count(),
+      1,
+      "News dates link to News rather than an empty blog year"
+    );
     for (const path of ["/blog/2024/", "/blog/2023/", "/blog/category/workshops/"]) {
       assert.equal((await page.request.get(`${base}${path}`)).status(), 200, `Archive ${path}`);
     }
@@ -52,7 +77,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     }
     await page.evaluate(() => scrollTo(0, 0));
     await page.screenshot({ path: "/tmp/scala-blog-story-mobile.png", fullPage: true });
-    console.log("Blog checks passed: three stories, photos, feed, search, archives and responsive layouts.");
+    console.log("Blog checks passed: eight stories, feed, search, archives and responsive layouts.");
   } finally {
     await browser.close();
   }

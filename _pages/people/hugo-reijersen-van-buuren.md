@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Hugo Reijersen van Buuren
-description: Former member
+description: "Bachelor’s thesis project. Preconditioned Krylov Solvers under Shared-Memory Parallelism - Evaluating Convergence, Scalability, and Parallel Overhead"
 permalink: /people/hugo-reijersen-van-buuren/
 nav: false
 member_id: hugo-reijersen-van-buuren

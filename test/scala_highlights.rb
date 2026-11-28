@@ -22,6 +22,7 @@ BIB
 highlights = publication_highlights(source)
 raise 'Selection must respect recent flags and preserve tie order' unless highlights.map { |e| e['key'] } == %w[first second]
 raise 'Statuses must come from BibTeX' unless highlights.map { |e| e['status'] } == %w[accepted submitted]
+raise 'Homepage authors must use natural name order' unless highlights.first['authors'] == 'First Author et al.'
 raise 'Missing dates must remain unknown' unless publication_highlights(source.sub('year = {2026}, keywords', 'year = {2027}, keywords')).first['month'] == ''
 begin
   publication_highlights(source + source)

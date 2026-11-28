@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Sieds Lykles
-description: Master’s thesis · completed
+description: "Master’s thesis project. Neural Hamiltonian Monte Carlo Surrogates for Molecular Sampling"
 permalink: /people/sieds-lykles/
 nav: false
 member_id: sieds-lykles

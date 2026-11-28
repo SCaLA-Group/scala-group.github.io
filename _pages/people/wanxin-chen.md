@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Wanxin Chen
-description: Former member
+description: "Master’s thesis project. Domain decomposition-based neural networks for complex shaped domains"
 permalink: /people/wanxin-chen/
 nav: false
 member_id: wanxin-chen

@@ -1,0 +1,9 @@
+{% assign project_university = null %}
+{% for university in site.data.teaching_universities %}
+  {% if university.names contains include.institution %}
+    {% assign project_university = university %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% capture university_style %}{% if project_university %}--scala-university-color: {{ project_university.color }}; --scala-university-color-dark: {{ project_university.dark_color }};{% endif %}{% endcapture %}
+{% assign university_style = university_style | strip %}

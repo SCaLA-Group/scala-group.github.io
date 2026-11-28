@@ -1,5 +1,7 @@
 # Website image-rights audit — 25 October 2026
 
+Current selection policy: photographs are restricted to official TU Delft sources as of November 28, 2026. Non-TU Delft photographs described in this historical audit are now excluded from public pages and the build. See [the current checklist](IMAGE_REUSE_CHECKLIST.md). Research figures and official software logos are retained.
+
 ## Scope and conclusion
 
 Inventoried the generated website, rather than every unused starter asset: three gallery figures, ten portraits, and three branding assets (wordmark, favicon and social preview). Two gallery figures have a verified public reuse licence. The FBKAN figure and ten portraits do not have a fully documented reuse basis in the evidence checked. “Unverified” does not mean that use is necessarily prohibited; it means this audit cannot establish permission.
@@ -121,3 +123,57 @@ Downloaded file SHA-256 checksums:
 ## Update, 1 November 2026
 
 The unverified FBKAN graphical abstract has been replaced in the gallery by an original SCaLA SVG schematic, also used in the new research spotlight. The old raster is excluded from generated output. Remaining portrait/event-photo/FEDDLib evidence gaps are itemised in [Image reuse checklist](IMAGE_REUSE_CHECKLIST.md); no permissions are inferred or requests sent.
+
+## Research overview illustrations — November 28, 2026
+
+The Research overview now uses three original vector schematics created for this website: `scalable-solvers-illustration.svg`, `scientific-machine-learning-illustration.svg`, and `multiphysics-illustration.svg`, all under `assets/img/research/`. They depict spatial domain decomposition and a coarse grid, an illustrative solution field with local-model boundaries and sample points, and a conceptual fluid–solid vessel model. No third-party figure, photograph, or logo was incorporated into these assets.
+
+The solution surface comes from an analytic function and uses a normalized Viridis scalar scale; it is not a learned model output or a reported experiment. The blue/cyan regions in the other two schematics are categorical geometry, not quantitative color scales. Captions and SVG descriptions identify the figures as illustrations. No numerical performance or physiological result is implied.
+
+The Research overview stores these visuals directly in `_data/research_themes.yml`, independently of the homepage gallery. Existing published figures, their attribution/license records, and the homepage gallery remain unchanged. Older assets are retained because some are still used there.
+
+## Art-directed research images — November 28, 2026
+
+Following the request for more attractive imagery, the Research overview now uses three AI-generated concept illustrations created with the built-in image-generation tool: `scalable-solvers-editorial-v2.jpg`, `scientific-machine-learning-editorial-v2.jpg`, and `multiphysics-editorial-v2.jpg`. This supersedes the preceding vector-schematic selection for the Research overview. The older schematics are retained as unused alternatives. No existing publication figure or photograph was supplied as an image-generation reference.
+
+All three website captions state “AI-generated concept illustration.” Their geometric meshes, flow lines, and colors are visual interpretations, not solver outputs, verified physical fields, or calibrated numerical scales. The final prompts, creation mode, and asset paths are recorded in [RESEARCH_IMAGE_PROMPTS.md](RESEARCH_IMAGE_PROMPTS.md). The homepage gallery and its existing attribution records are unchanged.
+
+## Publication-based Research overview — November 28, 2026
+
+The Research overview now uses unchanged publication figures, replacing the AI-generated editorial images. The preceding generated images and original schematics are retained as unused alternatives. All three current figure captions link the source and CC BY 4.0 license; the images open separately at their original resolution. No scientific labels, values, legends, colors, or geometry were redrawn or removed. The homepage gallery remains unchanged.
+
+- **Scalable solvers:** `coarse-space-interface-cumaru-fig2a.svg`, copied unchanged from [Cumaru, Hajibeygi, Vuik, and Heinlein, Figure 2(a)](https://arxiv.org/html/2610.16359v1#S3.F2). Original asset: <https://arxiv.org/html/2610.16359v1/interface-entities-2d.svg>. The submission states CC BY 4.0; Figure 2 has no separate third-party restriction. This panel shows the two-dimensional interface entities used in coarse-space construction.
+- **Scientific machine learning:** the existing, unchanged `pacmann-adaptive-points.jpg`, [Visser, Heinlein, and Giovanardi, Figure 1](https://doi.org/10.1016/j.cma.2025.118723). The previously recorded published-version CC BY 4.0 evidence applies. This schematic shows residual-gradient ascent for sample placement.
+- **Multiphysics:** `arterial-wall-balzani-fig3.png`, [Balzani, Heinlein, Klawonn, Rheinbach, and Schröder, Figure 3](https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3). Original asset: <https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00466-023-02321-y/MediaObjects/466_2023_2321_Fig3_HTML.png>. The article's Rights and permissions section states CC BY 4.0 for the article and images unless separately credited; Figure 3 has no separate restriction. Figure 2, which explicitly credits Wiley, was not selected. The displayed result is the von Mises wall stress for the anisotropic model at peak inflow, with the original kPa color scale intact.
+
+The solvers and PACMANN figures are schematics; the arterial-wall figure is an actual simulation result and is described accordingly. Original publication color conventions are preserved. The desktop visual column is 240 pixels wide and images have a maximum height of 140 pixels, allowing the text to determine the row height in normal use.
+
+## FEDDLib homepage feature removed — November 28, 2026
+
+At Alexander's request, the FEDDLib slide and arterial-simulation image have been removed from the homepage gallery. FEDDLib remains a text-only software entry and is mentioned where relevant to research and member profiles. The previous permission uncertainty for the arterial image is retained as historical provenance; removing the feature does not establish a reuse license.
+
+## FBPINNs and FBKANs homepage replacement — November 28, 2026
+
+The rejected `local-networks-schematic.svg` is no longer referenced by the homepage gallery. Its replacement is **Figure 3**, rather than the graphical abstract, from Howard, Jacob, Helfert, Heinlein, and Stinis, [Finite basis Kolmogorov-Arnold networks: Domain decomposition for data-driven and physics-informed problems](https://doi.org/10.1007/s10444-026-10376-7), published November 5, 2026. The figure shows overlapping subdomains and a partition-of-unity function, illustrating the localization mechanism shared by FBPINNs and FBKANs.
+
+The published article explicitly licenses its text and images under CC BY 4.0 unless separately credited; Figure 3 has no separate third-party credit. This newly verified published-version license supersedes the earlier uncertainty about the preprint's non-exclusive arXiv license, but the graphical abstract is still not displayed. The gallery credits the authors, Figure 3, the DOI, and CC BY 4.0.
+
+`assets/img/research/finite-basis-overlap-window-functions.jpeg` is the original embedded JPEG extracted unchanged from PDF page 8 (image object 181, 1382 × 574 pixels). It was visually checked against the published page. No axes, values, colors, or scientific content were redrawn or cropped. SHA-256: `f64f5e3539582fcaf86243280bda1792a3be9a2afd20cc2437f09d799d1e408f`. The homepage names both methods and links to a joint Software entry with separate code and paper links.
+
+## User-supplied group photographs — November 28, 2026
+
+Alexander supplied `DSC00887-20261123.jpeg` and `DSC00897-20261123.jpeg` and explicitly requested integration into the website. The unchanged source files have been moved from the repository root to `assets/img/group/originals/`. Web copies in `assets/img/group/` are scaled to a maximum dimension of 1600 pixels and JPEG-compressed; no people, colors, or scene details have been retouched. The wider Aula photo appears in the homepage gallery, linking to a compact two-photo section after the member list. Both images link to their full-size originals.
+
+The photographer and any separate license or consent documentation were not provided. User-supplied publication instructions are recorded here, without claiming a Creative Commons license or independently verified ownership. No names were inferred from the photographs. Captions use the month in the supplied filenames rather than asserting an independently verified capture date.
+
+## Research overview visual refresh — November 28, 2026
+
+The overview now uses the more colorful heterogeneous coefficient field from Cumaru et al., Figure 12(a), instead of the small interface-mesh diagram, and Howard et al., Figure 3, instead of the monochrome PACMANN contour schematic. Both assets and their CC BY 4.0 provenance were already recorded above for the homepage gallery. Balzani et al., Figure 3, remains the multiphysics example. The publication assets are unchanged, including their original color scales and labels.
+
+All three figures use a consistent white frame, a short explanatory caption, source/license attribution, and a full-size image link with a magnifying-glass cue. The desktop visual column is 300 pixels wide with a 156-pixel image frame; the mobile frame stays within the available width. This supersedes the earlier overview image choices and sizing described above. No generated illustrations are introduced.
+
+## Group photo blog post — November 28, 2026
+
+Alexander supplied a third photo, `DSC00882-20261123.jpeg`, and requested a blog post with it and the two previously supplied photos. Its unchanged original is now in `assets/img/group/originals/`; the 1600 × 1095 web copy is `assets/img/group/scala-group-tu-delft-2026-11-23.jpg`. It was scaled and compressed without cropping or retouching. The November 23 post date follows the supplied filenames.
+
+The post uses the new photo as its main image and lists the two existing photos from `_data/group_photos.yml` below it, preserving all three full-size links. The portrait-oriented photo is contained rather than cropped. The new Photos tag supports discovery through the existing blog filters, and the homepage automatically features the new latest story. No photographer credit or public reuse license has been invented; the source is the owner-supplied material and explicit request.

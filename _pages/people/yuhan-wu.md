@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Yuhan Wu
-description: Former member
+description: "Master’s thesis project. Blending Neural Operators and Relaxation Methods in PDE Numerical Solvers"
 permalink: /people/yuhan-wu/
 nav: false
 member_id: yuhan-wu

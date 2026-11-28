@@ -1,16 +1,16 @@
 # SCaLA website first version
 
-The site uses the existing al-folio v1 theme, locked gems, Jekyll collections, native page/about layouts, and Jekyll Scholar. No replacement framework or local Tailwind build is introduced.
+The site uses the al-folio v1 starter, locked runtime gems, Jekyll collections, native page/about layouts, and Jekyll Scholar. No replacement framework or local Tailwind build is introduced.
 
-Content reference: https://searhein.github.io/ and its repository at commit `818117391c61abfdd0fc355c4ffc8c4b1c9aef05`. People, active projects, research themes, software, and bibliography are adapted from that source. The Group page includes faculty, postdocs, PhD candidates, master’s and bachelor’s students, internship students, visitors, and alumni from both former-member and former-student categories. Membership and opportunities should be reviewed before public launch. Individual member pages are generated under `_pages/people/`. Where the existing personal group directory supplies a real portrait, the same public image source is used; all portraits are presented with a consistent square crop. Members without a reliable portrait use matching initials tiles.
+Content reference: https://searhein.github.io/ and its repository at commit `818117391c61abfdd0fc355c4ffc8c4b1c9aef05`. People, active projects, research themes, software, and bibliography are adapted from that source. The Group page includes faculty, postdocs, PhD candidates, master’s and bachelor’s students, internship students, visitors, and alumni from both former-member and former-student categories. Membership and opportunities should be reviewed before public launch. Individual member pages are generated under `_pages/people/`. Where the existing personal group directory supplies a real portrait, the same public image source is used; card portraits use a consistent 2:3 format. Members without a reliable portrait use matching initials tiles.
 
-Both papers.bib and talks.bib are imported in full. Only relative PDF/slides/poster/video asset links are converted to absolute links on the personal website, avoiding duplicate storage and broken links. Bibliographic content is preserved. The starter sample collections are excluded; the project and news collections contain actual group content.
+The paper and talk bibliographies originate from the personal website and are now curated here, including owner-confirmed corrections to speakers and group relevance. The 63 bibliography-linked PDFs, slides, and posters migrated from the personal site are served locally; their original bytes and checksums are recorded in [the download manifest](DOWNLOAD_MIGRATION.json). Bibliographic content is preserved. The starter sample collections are excluded; the project and news collections contain actual group content.
 
 Brand colours use the supplied SCaLA logo values: `color1 = #0076C2` and `color2 = color1!80!black` (`#005E9B`). The appended CSS rules in `assets/css/main.scss` retain the complete gem entry imports and use these colours for the site accents. Keep `.al-folio-overrides.yml` under version control and audit it when upgrading gems.
 
-Preview infrastructure stays in the separate Sites source repository. The source website remains on codex/website-al-folio-v1. Do not push or merge GitHub main, run a Pages deployment, or publish publicly without an explicit request.
+The local Docker preview builds from a container-local source snapshot and serves at `http://localhost:8080/al-folio/`. The source website remains on codex/website-al-folio-v1. Do not push or merge GitHub main, run a Pages deployment, or publish publicly without an explicit request.
 
-Homepage highlights are derived from the bibliography with `bundle exec ruby bin/update-homepage.rb`. The “Research highlights” cards use entries marked `recent`, sorted by year/month, retaining bibliography order for ties. Dates are bibliographic dates and may reflect acceptance or publication rather than the first preprint. The generator derives titles, authors, dates, and status from BibTeX and preserves all curated talk fields. Deployment refreshes it before building; `--check` detects stale publication metadata. The two talk cards remain separately curated, with links to complete entries. LinkedIn uses the existing profile URL from the personal site's configuration; no scraped posts or invented group account is used. Specific post links or a SCaLA LinkedIn URL can be added when supplied. Opportunities link to maintained vacancy/project listings without claiming unverified jobs. Home and Group remain separate pages.
+Homepage highlights are derived from the bibliography with `bundle exec ruby bin/update-homepage.rb`. The “Research highlights” cards use entries marked `recent`, sorted by year/month, retaining bibliography order for ties. Dates are bibliographic dates and may reflect acceptance or publication rather than the first preprint. The generator derives titles, authors, dates, and status from BibTeX and preserves all curated talk fields. Deployment refreshes it before building; `--check` detects stale publication metadata. Talk highlights remain separately curated, with one shown on the homepage and a link to the complete entry. Homepage authors use natural first-name/last-name order. LinkedIn uses the existing profile URL from the personal site's configuration; no scraped posts or invented group account is used. Specific post links or a SCaLA LinkedIn URL can be added when supplied. Opportunities link to maintained vacancy/project listings without claiming unverified jobs. Home and Group remain separate pages.
 
 The SCaLA logo source supplied by the group is preserved under `docs/branding/`. The web wordmark uses the same nine-node network, SCaLA lettering, and colours. It is used sparingly on Home, while the network mark is used as the favicon.
 
@@ -20,7 +20,7 @@ The portrait scan of the personal group directory found reliable portrait refere
 
 Research projects use `status: current` or `status: previous` in `_projects/` front matter. The listing keeps those sections separate, with compact previous-project cards. The [2 November status review](PROJECT_STATUS_AUDIT_2026-11-02.md) records evidence for all 12 entries: four current and eight previous. FSCI and the original 4TU-AMI initiative have moved to previous. For historical FASTMath, MALI and LDRD entries, the label describes an earlier research contribution rather than closure of the wider programme or software.
 
-The homepage research gallery is maintained in `_data/research_gallery.yml`. Ten slides mix four research topics (multiscale solvers, virtual cardiac cohorts, adaptive PINN collocation, and finite-basis KANs) and four software packages (FROSch, FEDDLib, Trilinos and NGSolve), plus two community photos linked to blog stories (COMinDS 2024 and EuroTUG 2023). Research slides link to the corresponding member project or bibliography entry; software slides link directly to their section on the software page. The software slides use the official FROSch, Trilinos and NGSolve logos, plus the arterial simulation image from the FEDDLib project site. Logos link directly to the respective project homepage; the caption call to action links to the local software section. All assets are copied unchanged, with source credits and provenance in `docs/IMAGE_RIGHTS_AUDIT.md`. The earlier software schematics and combined overview remain as unused assets.
+The homepage gallery is maintained in `_data/research_gallery.yml`. Seven slides mix four research topics and three software packages (FROSch, Trilinos, and NGSolve). FEDDLib remains a text-only Software entry. Photographs without an official TU Delft source are excluded from the public site, including the uploaded group photos and historical event photos. Their originals remain local and are not included in this release. Research figures and official software logos retain their documented source/license credits.
 
 Research figures are unchanged downloads from Cumaru et al. (arXiv:2610.16359v1, Fig. 12a), Kevopoulos et al. (arXiv:2608.09460v1, Fig. 2), Visser et al. (published PACMANN article, DOI 10.1016/j.cma.2025.118723, Fig. 1), and Howard et al. (arXiv:2406.19662v2, Fig. 1). Captions credit the source figures, and the data records exact download URLs and available licence information. The first three are CC BY 4.0. PACMANN uses the published figure and its published licence, rather than inferring a reuse licence from the arXiv version. The Howard figure retains the unresolved rights finding documented in `docs/IMAGE_RIGHTS_AUDIT.md`. The original personal-site figures are not used.
 
@@ -44,23 +44,23 @@ Brand colours remain TU Delft cyan (`#00a6d6`), blue (`#0076c2`) and navy (`#0c2
 
 Add new dated Markdown files under `_posts/` with `layout: post`, `published: true`, a title, date, description, author and local thumbnail. The default for posts is `published: false` so the existing starter demo posts remain hidden. Blog navigation uses order 5.5, between Teaching and Opportunities. Short announcements remain in `_news/`; longer reports belong in `_posts/`.
 
-Photo reuse follows the owner's request to reuse the existing blog photos and his statement that he believes reuse is allowed. This is recorded as an owner-requested reuse basis, not as a verified photographer permission or public licence. See `docs/IMAGE_RIGHTS_AUDIT.md`.
+Photographs must come from an official TU Delft website, following the owner’s November 28, 2026 instruction. Alexander’s supplied cropped portrait is an explicitly requested exception. This source restriction does not apply to licensed research figures or official software logos. When an applicable image license is documented, show a short linked license name beside the existing credit, without adding a separate block. See `docs/IMAGE_REUSE_CHECKLIST.md`.
 
 Pages can opt into a compact breadcrumb above their title with `parent_title` and `parent_url` in front matter. The course catalogue uses Teaching → Courses, replacing the standalone body link. Other pages retain their existing headers.
 
-Active group cards use a compact heading, project/affiliation text and a flex-wrapped link row. The text column has a 180-pixel minimum height to align with the 120 × 180 portrait or initials block; its links sit at the bottom. All 16 active cards fit that height at standard desktop sizes. The column can expand for enlarged text, and the minimum height is removed below 480 pixels where the photo and text stack. Alumni retain their separate compact cards.
+Active group cards separate the name and role, muted affiliation, project title, and optional notes. A flex-wrapped link row sits at the bottom behind a subtle divider. The text column has a 156-pixel minimum height to align with the 104 × 156 portrait or initials block, and expands naturally for longer content or enlarged text. Cards in each row stretch to the same height. Repeated notes already contained in the project title are omitted from the card. Alumni retain their separate compact cards.
 
 Full member profiles, academic account links, professional background and their editorial sources are documented in [Member profiles](MEMBER_PROFILES.md).
 
 The shared page hierarchy, breadcrumbs and section menus are described in [Site navigation](NAVIGATION.md).
 
-The latest end-to-end review and remaining editorial items are recorded in [the 26 October audit](AUDIT_2026-10-26.md).
+The latest end-to-end review and remaining editorial items are recorded in [the November 28 audit](AUDIT_2026-11-28.md).
 
 Content gaps, the 63-file download migration, additional member verification and remaining permission evidence are tracked in [the 1 November completion report](OPEN_POINTS_2026-11-01.md).
 
 ## Homepage freshness, 1 November 2026
 
-The homepage gallery contains four research and four software slides. The historical COMinDS/EuroTUG photographs remain in their blog stories. “Latest from SCaLA” groups the newest published blog post, general news and one featured talk in a single section. The blog item uses its description, date and local URL, without a duplicate homepage image. It requires no separate homepage entry when a new post is added. News records can set `related_post` to the story URL so the current featured story is not duplicated in the homepage news list. Complete blog, news and talk lists remain linked.
+At that stage, the homepage gallery contained four research and four software slides; the current inventory is described above. The historical COMinDS/EuroTUG photographs remain in their blog stories. “Latest from SCaLA” groups the newest published blog post, general news and one featured talk in a single section. The blog item uses its description, date and local URL, without a duplicate homepage image. It requires no separate homepage entry when a new post is added. News records can set `related_post` to the story URL so the current featured story is not duplicated in the homepage news list. Complete blog, news and talk lists remain linked.
 
 ## Layout refinement, 1 November 2026
 
@@ -68,7 +68,7 @@ Page titles use a responsive size and consistent spacing. Direct article paragra
 
 Cards share softer corners and aligned final links. Blog cards keep their story links aligned even when titles vary in length. Homepage blog, news and talks share a single unboxed section, with the existing automatic content selection unchanged. The hero title is slightly smaller and the gallery aligns with the top of the introduction.
 
-On phones, active-member photos and initial placeholders are 88 by 132 pixels, beside their text. Desktop listing photos remain 120 by 180 pixels; profile-page photos retain their own sizing. Member cards keep their grid layout independently of the general card flex layout.
+On phones, active-member photos and initial placeholders are 88 by 132 pixels, beside their text. Desktop listing photos are 104 by 156 pixels; profile-page photos retain their own sizing. Member cards keep their grid layout independently of the general card flex layout.
 
 ## Homepage simplification, 1 November 2026
 
@@ -105,3 +105,33 @@ Page-heading review: the shared title rule uses a 1.8–2.25rem responsive size,
 Research presents three illustrated themes using the existing gallery's licensed/original figures and shared credits. Figures link to their full-size assets; theme links connect methods to publications, member projects, current collaborations and software. Projects retain the reviewed current/previous split, with two-column current cards and a compact previous-project list. Project detail pages use shared descriptions, context labels, programme/period metadata and return links. “Previous research contribution” remains distinct from a programme's closure. Existing people links are explicit where named in current project descriptions. Software retains all four gallery anchors and uses existing official logos where available, with a plain heading for FEDDLib; no new image-reuse permission is asserted. The wound-care description was reorganised into concise paragraphs without claiming clinical deployment or validated treatment outcomes.
 
 Research-section verification: all 15 overview/detail routes pass accessibility checks in both themes and responsive checks at 320, 390, 768, 1100 and 1440px. Current/previous counts remain 4/8; the three historical-contribution labels and all four software anchors are preserved. Navigation/gallery regressions, the full local-link scan, formatting, and development/root-URL production builds pass.
+
+## Featured vacancies
+
+The structure-preserving finite element PhD announcement is stored in `_news/2026-11-28-structure-preserving-phd.md`. `_data/openings.yml` holds the shared application URL, deadline and starting date, checked against the official TU Delft vacancy on 28 November 2026. The collaboration details follow Alexander's supplied announcement. Opportunities shows a short featured listing and links to the full news item; the normal news collection also makes it available on the homepage.
+
+The featured Opportunities card is omitted when the site is rebuilt after the closing date; this is build-time behaviour, not a browser-side timer. The dated news article remains in the archive. Update the shared opening record if the official deadline changes.
+
+The homepage displays the latest eligible news summary, with headline sizing matched to the adjacent blog/talk summaries. Older items remain available on the News page.
+
+On 28 November 2026, Alexander confirmed that Thai Ha Bui, Ezra Cerpac and Thijs Terwiel had finished their theses. Their group records are now alumni and their thesis projects are archived. The previous scheduled-defense text for Thijs was removed; no exact completion date or new affiliation was inferred.
+
+## Editorial style
+
+Use American English and the Oxford comma in site-authored prose. Preserve official course, publication, thesis, organization, and program names, as well as URLs and identifiers.
+
+On November 28, 2026, Alexander requested removal of the “Learning to solve equations, from local networks to hybrid solvers” post. Its related news announcement and Research-page link were removed as well. The homepage automatically features the newest remaining blog post. The local-network schematic remains in the research gallery.
+
+Three source-checked 2026 event reports were added on November 28: the Lorentz Center SciML/geoscience workshop, SIAM PP26, and the ELLIS Delft symposium. See [event sources and date conventions](BLOG_EVENT_SOURCES_2026-11-28.md). Each has an original vector event cover; the ELLIS report is the newest homepage story.
+
+### Searching and filtering the blog
+
+The Blog listing has a compact local search with category, tag, and year filters. Search covers each published post’s title, description, author, full text, readable tag labels, categories, and year; matching ignores case and accents, and every search word must match. All selected filters combine. Tags on cards filter in place; the result count, empty state, and Clear filters button reflect the current selection. The URL stores `q`, `category`, `tag`, and `year`, so filtered views can be shared and restored when returning from a post.
+
+Equivalent topic tags are mapped in `_data/blog_tag_aliases.yml`: historical `sciml` and `scientific-machine-learning` posts share one filter, while their existing archive URLs are preserved. Filter choices and card search text come directly from published posts, with no separate index or third-party service. Only the Blog page opts into `blog_filters: true` and loads `assets/js/scala-blog.js`. Without JavaScript, all posts remain visible and tags navigate to the regular archive pages. Native links also retain modified-click behavior for opening archives in another tab. Run `node test/scala-blog-filters.cjs` against the local preview to check combinations, full-text/accent matching, empty/reset states, URLs, Back, keyboard controls, enlarged text, and the no-JavaScript fallback.
+
+The small Honours projects archive opens by default (`show_completed_projects: true`) so Coen Visser’s PACMANN project is visible immediately. Honours cards include co-supervision, including Bianca Giovanardi for Coen. Longer thesis archives retain their collapsed defaults.
+
+## Page structure conventions
+
+Keep related-page navigation outside the final content section, with a visible separator and a descriptive navigation label. Research and research-project pages share `scala-related-links`; a general closing paragraph must not read as part of the last initiative or project block. Year archive breadcrumbs use the year as their current-page label. Publication and talk entry titles are level-three headings beneath the year headings, styled to retain the compact bibliography typography. Keep one main page heading and maintain the heading hierarchy when adding sections.

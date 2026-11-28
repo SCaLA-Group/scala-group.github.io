@@ -84,7 +84,13 @@
     {% if entries.size > 0 %}
       <section aria-labelledby="teaching-{{ status }}">
         {% if status == 'archive' %}
-          <details class="scala-catalogue-disclosure" data-catalogue-disclosure>
+          <details
+            class="scala-catalogue-disclosure"
+            data-catalogue-disclosure
+            {% if page.show_completed_projects %}
+              open
+            {% endif %}
+          >
             <summary>
               <h2 id="teaching-{{ status }}">
                 <span class="scala-catalogue-title">Completed and finishing projects</span>
@@ -113,8 +119,16 @@
         {% endif %}
         <div class="scala-grid {% if status == 'archive' %}scala-archive-grid{% else %}scala-teaching-grid{% endif %}">
           {% for project in entries %}
+            {% include teaching_university_context.liquid institution=project.institution %}
             {% if status == 'archive' %}
-              <article class="scala-card scala-archive-card" id="project-{{ project.id | slugify }}">
+              <article
+                class="scala-card scala-archive-card scala-thesis-card"
+                id="project-{{ project.id | slugify }}"
+                data-university="{{ project_university.id | default: 'other' }}"
+                {% if university_style != '' %}
+                  style="{{ university_style }}"
+                {% endif %}
+              >
                 <h3>
                   <a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
                 </h3>
@@ -136,9 +150,18 @@
                     {% endif %}
                   </p>
                 {% endif %}
+                {% if include.category == 'honours-projects' and project.co_supervisors %}
+                  <p class="scala-archive-meta"><strong>Co-supervision:</strong> {{ project.co_supervisors | escape }}</p>
+                {% endif %}
               </article>
             {% else %}
-              <article class="scala-card">
+              <article
+                class="scala-card scala-thesis-card"
+                data-university="{{ project_university.id | default: 'other' }}"
+                {% if university_style != '' %}
+                  style="{{ university_style }}"
+                {% endif %}
+              >
                 <h3>
                   <a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
                 </h3>
@@ -158,6 +181,9 @@
                 {% assign description = project.links | where: 'label', 'Project description' | first %}
                 {% if description %}
                   <p class="scala-card-actions"><a href="{{ description.url | relative_url }}">Project PDF</a></p>
+                {% endif %}
+                {% if include.category == 'honours-projects' and project.co_supervisors %}
+                  <p class="scala-archive-meta"><strong>Co-supervision:</strong> {{ project.co_supervisors | escape }}</p>
                 {% endif %}
               </article>
             {% endif %}

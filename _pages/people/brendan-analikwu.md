@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Brendan Analikwu
-description: Former member
+description: "Master’s thesis project. Enhancing Sea Ice Dynamics in the Climate System by Machine Learning"
 permalink: /people/brendan-analikwu/
 nav: false
 member_id: brendan-analikwu

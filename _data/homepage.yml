@@ -1,34 +1,34 @@
 ---
 publications:
+  - status: published
+    key: Howard:2025:FBK
+    title: "Finite basis Kolmogorov-Arnold networks: domain decomposition for data-driven
+      and physics-informed problems"
+    authors: Amanda A. Howard et al.
+    year: "2026"
+    month: Nov
   - status: submitted
     key: Helfert:2026:ADD
     title: Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks
-    authors: Helfert, Sarah et al.
+    authors: Sarah Helfert et al.
     year: "2026"
     month: Nov
-  - status: accepted
-    key: Meng:2026:OML
-    title: An overview of machine learning-enhanced iterative methods for systems of
-      linear and nonlinear equations
-    authors: Meng, Yuhuang et al.
-    year: "2026"
-    month: Oct
 talks:
   - venue: BIRS workshop
-    date_label: 10 Nov 2026
+    date_label: Nov 10, 2026
     key: Heinlein:2026:BIRS:ALN
     title: Adaptivity and Localization in Neural Network-Based Discretizations of Space-Time
       PDEs
-    authors: Heinlein, Alexander
+    authors: Alexander Heinlein
     year: "2026"
     month: ""
     detail: "Invited talk. BIRS workshop 26w5643, Space-Time Approaches to PDE Solvers:
       Unlocking the Power of Co-Design, November 10, lecture 2.4"
   - venue: ICRAFMN
-    date_label: 29 Sep–1 Oct 2026
+    date_label: Sep 29–Oct 1, 2026
     key: Heinlein:2026:ICRAFMN:LET
     title: Localization and Efficient Training of Scientific Machine Learning Models
-    authors: Heinlein, Alexander
+    authors: Alexander Heinlein
     year: "2026"
     month: ""
     detail: Invited talk. 4th International Conference on Recent Advances in Fluid Mechanics

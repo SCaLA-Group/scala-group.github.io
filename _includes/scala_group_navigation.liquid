@@ -18,9 +18,11 @@
           {%- when 'phd candidates' -%}
             PhD candidates
           {%- when 'master students' -%}
-            Master’s
+            Master’s students
           {%- when 'bachelor students' -%}
-            Bachelor’s
+            Bachelor’s students
+          {%- when 'internship students' -%}
+            Research interns
           {%- else -%}
             {{- group | capitalize -}}
         {%- endcase -%}

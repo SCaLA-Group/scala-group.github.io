@@ -7,6 +7,12 @@
 {% elsif publication_keywords contains 'submitted' %}
   {% assign publication_status = 'submitted' %}
 {% endif %}
+{% if page.permalink == '/talks/' and entry.talk_type %}
+  {% assign talk_type_label = site.data.talk_types[entry.talk_type] %}
+  {% if talk_type_label %}
+    <span class="scala-talk-type" data-talk-type="{{ entry.talk_type | escape }}">{{ talk_type_label | escape }}</span>
+  {% endif %}
+{% endif %}
 {% if publication_status %}
   <div class="scala-publication-status scala-publication-status--{{ publication_status }}">
     {% if entry.status_label %}{{ entry.status_label | escape }}{% else %}{{ publication_status | capitalize }}{% endif %}

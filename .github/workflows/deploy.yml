@@ -13,6 +13,8 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "_data/publication_citations.json"
+      - "bin/update-publication-citations.rb"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -40,6 +42,8 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "_data/publication_citations.json"
+      - "bin/update-publication-citations.rb"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -56,6 +60,8 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  schedule:
+    - cron: "15 5 * * 1" # Refresh citation counts and rebuild every Monday.
 
 permissions:
   contents: write
@@ -91,6 +97,9 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Refresh publication citation counts
+        continue-on-error: true # A temporary API failure must not prevent publishing the cached counts.
+        run: bundle exec ruby bin/update-publication-citations.rb
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick

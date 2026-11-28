@@ -1,0 +1,20 @@
+- name: 4TU+.AMI SciML SRI
+  url: https://www.4tu.nl/ami/Research/sri-bridgingNAML/
+  description: Co-organization of workshops bridging numerical analysis and machine learning.
+  activity_source: https://www.computationalsciencenl.nl/en/events/recap-scientific-machine-learning-in-academia-and-beyond/
+- name: ELLIS Unit Delft
+  url: https://www.tudelft.nl/en/ellis-delft-unit
+  description: Co-organization of the 2026 Delft Machine Learning Symposium.
+  activity_source: /blog/2026/ellis-delft-symposium/
+- name: EMS TAG SciML
+  url: https://ems-tag-sciml.github.io/
+  description: Co-organization of COMinDS 2024, the TAG’s first activity.
+  activity_source: /blog/2024/cominds-workshop-2024/
+- name: DCSE
+  url: https://www.tudelft.nl/en/tu-delft-institute-for-computational-science-and-engineering
+  description: Presentation at the 2026 DCSE conference.
+  activity_source: https://www.tudelft.nl/en/tu-delft-institute-for-computational-science-and-engineering/news-archive/annual-dcse-conference-2026
+- name: Computational Science NL
+  url: https://www.computationalsciencenl.nl/en/
+  description: Co-organization of the 2025 SciML workshop in Utrecht.
+  activity_source: https://www.computationalsciencenl.nl/en/events/recap-scientific-machine-learning-in-academia-and-beyond/

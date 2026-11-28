@@ -1,4 +1,5 @@
 {% assign scala_display_page_title = site.data.tag_labels[page.title] | default: page.title %}
+{% if page.type == 'year' %}{% assign scala_display_page_title = page.date | date: '%Y' %}{% endif %}
 {% assign scala_section_id = null %}
 {% assign scala_category_url = null %}
 {% assign scala_category_label = null %}

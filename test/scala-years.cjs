@@ -8,10 +8,30 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     for (const section of ["talks", "publications"]) {
       await page.goto(`${base}/${section}/`);
       await page.waitForSelector(".scala-year-group");
+      assert.equal(await page.locator(".publications .bibliography .title:not(h3)").count(), 0, "Entry titles belong to the heading outline");
       const groups = page.locator(".scala-year-group");
       assert.ok((await groups.count()) > 2);
       assert.equal(await page.locator(".scala-year-group[open]").count(), 1);
       assert.equal(await groups.first().getAttribute("open"), "");
+      if (section === "talks") {
+        const eventBadges = await page.locator(".scala-talks .abbr .badge").allTextContents();
+        assert.equal(eventBadges.length, 178);
+        assert.ok(eventBadges.every((label) => !/^(Seminar|Workshop|Colloq\.|HPC school|DD school)$/.test(label.trim())));
+        assert.equal((await page.locator('[id="Heinlein:2017:DD24:ACS"]').locator("xpath=..").locator(".abbr .badge").textContent()).trim(), "DD24");
+        assert.match(await page.locator("#bibsearch").getAttribute("placeholder"), /type/);
+        assert.equal(await page.locator(".scala-talk-type").count(), 177);
+        assert.equal(await page.locator('.scala-talk-type[data-talk-type="keynote"]').count(), 1);
+        assert.equal(await page.locator('.scala-talk-type[data-talk-type="plenary"]').count(), 7);
+        assert.equal(await page.locator('.scala-talk-type[data-talk-type="minisymposium"]').count(), 5);
+        for (const badge of await page.locator(".scala-talk-type").all()) {
+          assert.equal(await badge.evaluate((element) => element.parentElement.classList.contains("links")), true);
+        }
+        await page.locator("#bibsearch").fill("minisymposium");
+        await page.waitForTimeout(400);
+        assert.equal(await page.locator(".scala-year-group:visible ol > li:visible").count(), 5);
+        await page.locator("#bibsearch").fill("");
+        await page.waitForTimeout(400);
+      }
       if (section === "publications") {
         const poster = page.locator('[id="Pelzer:2025:FLE"]');
         assert.equal((await poster.locator(".scala-publication-status").textContent()).trim(), "Accepted poster");
@@ -35,6 +55,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       assert.equal(await page.locator("#bibsearch").inputValue(), "", "Year navigation is distinct from filtering");
       await page.goto(`${base}/${section}/`);
       await page.waitForSelector(".scala-year-group");
+      assert.equal(await page.locator(".publications .bibliography .title:not(h3)").count(), 0, "Entry titles belong to the heading outline");
       const older = groups.nth(1);
       await older.locator("summary").focus();
       await page.keyboard.press("Enter");

@@ -36,7 +36,7 @@ alexander-heinlein:
       with machine learning.
   research_interests:
     - Domain decomposition, preconditioning, and scalable linear and nonlinear solvers
-    - Multiscale discretisations for heterogeneous problems
+    - Multiscale discretizations for heterogeneous problems
     - High-performance computing on CPU and GPU architectures
     - Scientific machine learning
     - Multiphysics problems and fluid–structure interaction
@@ -90,9 +90,9 @@ alexander-heinlein:
       url: https://www.tudelft.nl/ellis-delft-unit/people
     - label: Member, EMS Topical Activity Group Scientific Machine Learning
       url: https://ems-tag-sciml.github.io/
-    - label: Organiser, COMinDS Workshop 2024
+    - label: Organizer, COMinDS Workshop 2024
       url: "/blog/2024/cominds-workshop-2024/"
-    - label: Co-organiser, EuroTUG 2023
+    - label: Co-organizer, EuroTUG 2023
       url: "/blog/2023/eurotug2023/"
   show_research_highlights: true
 filipe-antonio-cumaru-silva-alves:
@@ -206,10 +206,10 @@ tomas-medricky:
       url: https://www.researchgate.net/profile/Tomas-Medricky-2
   biography:
     - Tomáš works on numerical methods for mechanics. His published research includes
-      FETI-based domain decomposition methods for topology optimisation.
+      FETI-based domain decomposition methods for topology optimization.
   research_interests:
     - Domain decomposition and FETI methods
-    - Topology optimisation
+    - Topology optimization
     - Computational mechanics
   checked: "2026-11-01"
 arturo-de-marinis:

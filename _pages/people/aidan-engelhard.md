@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Aidan Engelhard
-description: Master’s thesis · completed
+description: "Master’s thesis project. Physics Informed Neural Networks for Infrared Atomic Force Microscopy"
 permalink: /people/aidan-engelhard/
 nav: false
 member_id: aidan-engelhard

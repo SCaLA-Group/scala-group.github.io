@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Mirko Kemna
-description: Former member
+description: "Master’s thesis project. Reduced Order Models for Fluid Flow With Generative Adversarial Networks (GANs)"
 permalink: /people/mirko-kemna/
 nav: false
 member_id: mirko-kemna

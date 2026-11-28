@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Uzay Eskiköy
-description: Bachelor’s thesis · completed
+description: "Bachelor’s thesis project. Sparse Model Discovery and Inverse Recovery for Heterogeneous Diffusion-Type Problems"
 permalink: /people/uzay-eskikoy/
 nav: false
 member_id: uzay-eskikoy

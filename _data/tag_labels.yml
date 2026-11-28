@@ -5,6 +5,7 @@ trilinos: Trilinos
 4tu: 4TU
 docker: Docker
 community: Community
+photos: Photos
 numerical-solvers: Numerical solvers
 frosch: FROSch
 tudelft: TU Delft
@@ -12,3 +13,9 @@ scientific-machine-learning: Scientific machine learning
 sciml: SciML
 domain-decomposition: Domain decomposition
 gamm: GAMM
+ellis: ELLIS
+geoscience: Geoscience
+benchmarks: Benchmarks
+parallel-computing: Parallel computing
+hpsf: HPSF
+aim: AIM

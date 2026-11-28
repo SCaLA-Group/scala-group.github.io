@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Ezra Cerpac
-description: Master’s student
+description: "Master’s thesis project. Machine Learning-Accelerated Solvers for Computational Fluid Dynamics Simulations"
 permalink: /people/ezra-cerpac/
 nav: false
 member_id: ezra-cerpac

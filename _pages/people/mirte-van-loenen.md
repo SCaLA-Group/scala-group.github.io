@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Mirte van Loenen
-description: Former member
+description: "Master’s thesis project. Parameter Optimization for Quantum Annealing"
 permalink: /people/mirte-van-loenen/
 nav: false
 member_id: mirte-van-loenen

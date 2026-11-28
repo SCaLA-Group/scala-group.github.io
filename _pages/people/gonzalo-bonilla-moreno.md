@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Gonzalo Bonilla Moreno
-description: Former member
+description: "Master’s thesis project. AI-driven turbulence modeling of two-phase flows in nuclear reactors"
 permalink: /people/gonzalo-bonilla-moreno/
 nav: false
 member_id: gonzalo-bonilla-moreno

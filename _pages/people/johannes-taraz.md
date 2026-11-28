@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Johannes Taraz
-description: Former member
+description: "Master’s thesis project. Mode-Decomposition in DeepONets — Generalization and Coupling Analysis"
 permalink: /people/johannes-taraz/
 nav: false
 member_id: johannes-taraz

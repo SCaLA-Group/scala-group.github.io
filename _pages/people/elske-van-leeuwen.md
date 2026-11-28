@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Elske van Leeuwen
-description: Former member
+description: "Master’s thesis project. Machine Learning for Turbulent Flows"
 permalink: /people/elske-van-leeuwen/
 nav: false
 member_id: elske-van-leeuwen

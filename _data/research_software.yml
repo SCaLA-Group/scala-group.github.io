@@ -20,15 +20,28 @@
   name: Trilinos
   image: /assets/img/software/trilinos-logo.png
   alt: Trilinos navy symbol and wordmark.
-  description: An open-source framework for large-scale scientific and engineering computation. Its libraries bring together linear algebra, solvers and discretisation tools for high-performance computing.
+  description: An open-source collection of linear algebra, solver, and discretization libraries for large-scale scientific and engineering computation.
   links:
     - label: Project website
       url: https://trilinos.github.io/
 - id: ngsolve
   name: NGSolve
   image: /assets/img/software/ngsolve-logo.png
-  alt: NGSolve logo showing a coloured finite element mesh.
-  description: An open-source finite element package for multiphysics problems. Its Python interface supports the development of discretisations and solution algorithms.
+  alt: NGSolve logo showing a colored finite element mesh.
+  description: An open-source finite element package for multiphysics problems. Its Python interface supports the development of discretizations and solution algorithms.
   links:
     - label: Website and documentation
       url: https://ngsolve.org/
+
+- id: finite-basis-networks
+  name: FBPINNs and FBKANs
+  description: Finite basis physics-informed neural networks (FBPINNs) and finite basis Kolmogorov–Arnold networks (FBKANs) use overlapping domain decomposition to combine local neural networks into a global approximation. FBPINNs use local neural networks, while FBKANs use local KANs with trainable activation functions.
+  links:
+    - label: FBPINNs code
+      url: https://github.com/benmoseley/FBPINNs
+    - label: Multilevel FBPINNs paper
+      url: /publications/#Dolean:2024:MDD
+    - label: FBKANs code
+      url: https://github.com/pnnl/neuromancer/tree/feature/fbkans/examples/KANs
+    - label: FBKANs paper
+      url: /publications/#Howard:2025:FBK

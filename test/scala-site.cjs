@@ -64,7 +64,11 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     assert.equal(await authors.getAttribute("aria-expanded"), "true");
     assert.equal(await authors.locator("[data-authors-expanded]").isVisible(), true);
     assert.equal(await page.locator("h2.bibliography").filter({ hasText: /^$/ }).count(), 0);
-    assert.equal(await page.locator(".scala-publication-status").count(), 98);
+    assert.equal(
+      await page.locator(".scala-publication-status").count(),
+      await page.locator(".publications .bibliography > li").count(),
+      "Every publication has a status badge"
+    );
 
     await page.setViewportSize({ width: 1440, height: 1000 });
     await page.waitForFunction(() => document.querySelector("ninja-keys")?.data?.length > 100);
@@ -83,6 +87,23 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     }
     await page.keyboard.press("Escape");
     await page.goto(`${base}/`);
+    assert.equal(await page.locator("a.scala-home-paper-arrow").count(), 2);
+    for (let index = 0; index < 2; index++) {
+      const card = page.locator(".scala-home-paper").nth(index);
+      const arrow = card.locator("a.scala-home-paper-arrow");
+      const href = await arrow.getAttribute("href");
+      assert.equal(href, await card.locator("h3 a").getAttribute("href"));
+      assert.match(await arrow.getAttribute("aria-label"), /^View publication: /);
+      if (index === 0) await arrow.click();
+      else {
+        await arrow.focus();
+        await page.keyboard.press("Enter");
+      }
+      const key = decodeURIComponent(href.split("#")[1]);
+      await page.waitForFunction((key) => document.getElementById(key)?.closest("details")?.open, key);
+      assert.ok(await page.locator(`[id="${key}"]`).isVisible());
+      await page.goto(`${base}/`);
+    }
     const highlights = await page.locator(".scala-work-item h3 a").evaluateAll((links) => links.map((link) => link.href));
     assert.equal(highlights.length, 3);
     for (const href of highlights) {

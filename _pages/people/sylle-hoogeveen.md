@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Sylle Hoogeveen
-description: Former member
+description: "Master’s thesis project. Convolutional Neural Networks for Time-Dependent Fluid Flow"
 permalink: /people/sylle-hoogeveen/
 nav: false
 member_id: sylle-hoogeveen

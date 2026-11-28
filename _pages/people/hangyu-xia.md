@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Hangyu Xia
-description: Former member
+description: "Master’s thesis project. Operator Learning Using Wavelet Representations"
 permalink: /people/hangyu-xia/
 nav: false
 member_id: hangyu-xia

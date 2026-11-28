@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Tyren Koning
-description: Master’s thesis · completed
+description: "Master’s thesis project. Discrete PINNs for hysteresis-aware prediction"
 permalink: /people/tyren-koning/
 nav: false
 member_id: tyren-koning

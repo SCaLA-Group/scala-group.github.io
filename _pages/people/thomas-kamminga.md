@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Thomas Kamminga
-description: Former member
+description: "Master’s thesis project. Creating a machine learning based outlier removal algorithm that incorporates a priori knowledge of the physics"
 permalink: /people/thomas-kamminga/
 nav: false
 member_id: thomas-kamminga

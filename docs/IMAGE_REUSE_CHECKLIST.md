@@ -1,17 +1,20 @@
-# Remaining image reuse evidence
+# Image source policy and remaining evidence
 
-This checklist supplements [the image-rights audit](IMAGE_RIGHTS_AUDIT.md). Public accessibility and publication on another website are not permission records. The user previously requested keeping the portraits and migrating the event photos; the uncertainty is recorded without changing that preference.
+On November 28, 2026, Alexander restricted photographs on this website to those sourced from official TU Delft websites. He explicitly confirmed that licensed research figures and official software logos should remain. This replaces the earlier preference to reuse supplied group photos and historical blog photos.
 
-| Assets                        | Present evidence                                                          | Needed to close the record                                                                     |
-| ----------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Alexander's supplied portrait | Supplied by Alexander for this site                                       | Photographer/rightsholder identity and permission or applicable licence                        |
-| Other member portraits        | Public institutional/personal profile sources, listed in the rights audit | Rightsholder reuse permission/licence and confirmation from the person pictured where required |
-| Eight COMinDS 2024 photos     | Reused from Alexander's existing blog at his request                      | Photographer/rightsholder confirmation and required credit                                     |
-| EuroTUG 2023 group photo      | Reused from Alexander's existing blog at his request                      | Photographer/rightsholder confirmation and required credit                                     |
-| FEDDLib artery illustration   | Unchanged image from the official project website                         | Underlying figure/publication and its applicable licence, or explicit reuse permission         |
+## Applied changes
 
-For each record, capture: asset filename, creator/rightsholder, permission/licence source, date, allowed website use, required attribution and any restrictions. Store written evidence privately where appropriate; only the credit/licence information needs to be public.
+- Removed the Politecnico di Milano, Google Scholar, and ResearchGate portraits. These member cards and profiles use the existing initials fallback.
+- Restored Alexander’s supplied cropped portrait at his explicit request on November 28, 2026. This is an owner-requested exception to the official TU Delft source restriction. No public license is claimed.
+- Arturo’s portrait retains the previous cropped version at Alexander’s request. It is served through the TU Delft website’s image proxy (`t.e7096c671.entry.domains`), with the original hosted on `filelist.tudelft.nl`. The other retained portraits originate from TU Delft’s official file server.
+- Removed uploaded group photos from the homepage gallery, Group page, and blog post. The blog retains the group-photo-session announcement without photographs.
+- Removed the historical COMinDS and EuroTUG photographs and thumbnails; the event reports remain.
+- Excluded the removed local photographs, including full-size group originals, from the Jekyll build. Unused source files are preserved locally and are not included in this release.
 
-The original FBKAN graphic is no longer displayed or included in the build. Its replacement is an original site-native SVG labelled as a conceptual schematic. Scientific figures already verified under CC BY retain their existing source/licence credits. Official software logos retain their documented identification/linking basis; no new blanket licence is asserted.
+The official-source restriction records the owner’s selection policy; it is not a claim of a blanket reuse license. Photographer/rightsholder permissions for the retained institutional portraits remain unverified. Historical findings are in [the image-rights audit](IMAGE_RIGHTS_AUDIT.md). Licensed scientific figures retain their existing attribution and license links; software logos retain their documented identification/linking basis. No messages have been sent to rights holders.
 
-No messages have been sent to photographers, members or project maintainers. This checklist is an evidence gap, not a claim that the existing use is prohibited or approved.
+## License display
+
+For every image with a documented applicable license, display its short license name as a link beside the existing source/credit. Keep it in the existing caption or metadata row, allow wrapping on narrow screens, and avoid extra panels, badges, or a separate paragraph. Preserve any attribution required by the license. Apply this wherever the image is reused, including homepage slides and research pages.
+
+Record the asset-specific license and evidence in its data/source notes. Do not infer an image license from a software repository’s code license or from publication on a TU Delft website. Where no image license has been established, do not invent one. The current scientific figures show linked CC BY 4.0 credits; no public image license has been established for the retained portraits or software logos.

@@ -64,7 +64,7 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    <h3 class="title">{{ entry.title }}</h3>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -245,6 +245,22 @@
       {% endif %}
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0">DOI</a>
+      {% endif %}
+      {% assign citation = site.data.publication_citations.papers[entry.key] %}
+      {% assign citation_doi = entry.doi | remove: 'https://doi.org/' | downcase | strip %}
+      {% if citation_doi == '' and entry.arxiv %}
+        {% assign citation_doi = entry.arxiv | downcase | strip | prepend: '10.48550/arxiv.' %}
+      {% endif %}
+      {% if citation and citation.doi == citation_doi %}
+        <a
+          class="btn btn-sm z-depth-0 scala-citation-count"
+          href="{{ citation.url | escape }}"
+          title="OpenAlex citation count, updated {{ citation.checked_at | date: '%B %-d, %Y' }}. Coverage differs from Google Scholar and other databases."
+          aria-label="{{ citation.count }} {% if citation.count == 1 %}citation{% else %}citations{% endif %} in OpenAlex, updated {{ citation.checked_at | date: '%B %-d, %Y' }}"
+        >
+          Cited by {{ citation.count }}
+          <span aria-hidden="true">·</span> OpenAlex
+        </a>
       {% endif %}
       {% if entry.arxiv %}
         <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0">arXiv</a>

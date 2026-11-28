@@ -17,9 +17,9 @@
   license_url: https://creativecommons.org/licenses/by/4.0/
   kind: research
 - title: "FROSch: scalable Schwarz solvers"
-  description: FROSch brings overlapping Schwarz preconditioners to parallel simulations.
-    Built within Trilinos, it provides reusable building blocks for solving large
-    systems arising from partial differential equations.
+  description: FROSch provides overlapping Schwarz preconditioners for parallel simulations.
+    It is part of Trilinos and is used to solve large systems arising from partial
+    differential equations.
   image: "/assets/img/software/frosch-logo.png"
   width: 2200
   height: 2200
@@ -36,7 +36,7 @@
 - title: Virtual cardiac cohorts
   description: Generative models create virtual cardiac anatomies for different demographic
     profiles. These synthetic cohorts support research into population variability
-    and personalised cardiovascular modelling.
+    and personalized cardiovascular modeling.
   image: "/assets/img/research/cardiac-virtual-cohorts.png"
   width: 780
   height: 383
@@ -50,28 +50,10 @@
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   kind: research
-- title: "FEDDLib: finite elements and beyond"
-  description: FEDDLib combines finite element modelling with parallel domain decomposition.
-    Based on Trilinos, it connects application problems with scalable solvers, including
-    FROSch.
-  image: "/assets/img/software/feddlib-artery.jpg"
-  width: 600
-  height: 600
-  alt: "FEDDLib arterial simulation: flow vectors inside a cutaway view of an artery
-    and its surrounding wall."
-  url: "/software/#feddlib"
-  link_label: Explore FEDDLib
-  credit: FEDDLib project · Arterial simulation
-  source: https://feddlib.github.io/
-  source_image: https://feddlib.github.io/assets/img/artery_fsci_realistic_square.jpg
-  image_url: https://feddlib.github.io/
-  visual_type: application
-  package_source: https://github.com/FEDDLib/FEDDLib
-  kind: software
 - title: Adaptive points for neural PDE solvers
-  description: Where should a physics-informed neural network sample its equation?
-    PACMANN moves collocation points toward regions with larger residuals to improve
-    the accuracy of neural PDE approximations.
+  description: PACMANN adapts the collocation points used to train physics-informed neural
+    networks. It moves points toward regions with larger PDE residuals to improve
+    solution accuracy.
   image: "/assets/img/research/pacmann-adaptive-points.jpg"
   width: 1503
   height: 1502
@@ -79,7 +61,7 @@
     larger squared PDE residuals.
   url: "/people/coen-visser/"
   link_label: Explore the project
-  credit: Visser, Heinlein and Giovanardi, Fig. 1
+  credit: Visser, Heinlein, and Giovanardi, Fig. 1
   source: https://doi.org/10.1016/j.cma.2025.118723
   source_image: https://ars.els-cdn.com/content/image/1-s2.0-S0045782525009958-gr1_lrg.jpg
   license: CC BY 4.0
@@ -87,9 +69,9 @@
   license_evidence: https://repository.tudelft.nl/file/File_e999b476-53be-4215-bcf8-752739b31312?preview=1
   kind: research
 - title: "Trilinos: scientific computing at scale"
-  description: Trilinos provides a shared foundation for large-scale scientific applications.
-    Its libraries connect linear algebra, solvers and discretisation tools across
-    modern computing architectures.
+  description: Trilinos is a collection of libraries for large-scale scientific computing.
+    It includes linear algebra, solvers, and discretization tools for modern computing
+    architectures.
   image: "/assets/img/software/trilinos-logo.png"
   width: 1920
   height: 849
@@ -103,30 +85,32 @@
   visual_type: logo
   package_source: https://trilinos.github.io/
   kind: software
-- title: Local networks, global solutions
-  description: Finite-basis Kolmogorov–Arnold networks combine smaller local networks
-    through domain decomposition. The approach tackles multiscale approximation and
-    physics-informed problems with a global model built from local contributions.
-  image: "/assets/img/research/local-networks-schematic.svg"
-  width: 960
-  height: 540
-  alt: Overlapping subdomains with local Kolmogorov-Arnold networks whose weighted
-    outputs combine into a global model.
-  url: "/publications/#Howard:2025:FBK"
-  link_label: Read the paper
-  credit: SCaLA · Original schematic
-  source: "/research/"
-  source_internal: true
-  original: true
+- title: FBPINNs and FBKANs
+  description: Finite basis physics-informed neural networks (FBPINNs) and finite basis
+    Kolmogorov–Arnold networks (FBKANs) build global models from smaller networks on
+    overlapping subdomains. Smooth window functions combine their local contributions
+    to help resolve high-frequency and multiscale problems.
+  image: "/assets/img/research/finite-basis-overlap-window-functions.jpeg"
+  width: 1382
+  height: 574
+  alt: Published schematic showing four overlapping subdomains and a smooth partition-of-unity
+    function used to localize the neural networks in FBPINNs and FBKANs.
+  url: "/software/#finite-basis-networks"
+  link_label: Explore the methods
+  credit: Howard et al., Fig. 3
+  source: https://doi.org/10.1007/s10444-026-10376-7
+  source_image: https://link.springer.com/content/pdf/10.1007/s10444-026-10376-7.pdf#page=8
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
   kind: research
 - title: "NGSolve: flexible finite elements"
-  description: NGSolve combines high-order finite elements with a flexible Python
-    interface. It supports the path from geometry and mesh generation to multiphysics
-    models and solution algorithms.
+  description: NGSolve combines high-order finite elements with a Python interface. Users
+    can define geometries, generate meshes, and set up solvers for multiphysics
+    problems.
   image: "/assets/img/software/ngsolve-logo.png"
   width: 318
   height: 270
-  alt: "NGSolve official logo: a coloured finite element mesh on a curved surface."
+  alt: "NGSolve official logo: a colored finite element mesh on a curved surface."
   url: "/software/#ngsolve"
   link_label: Explore NGSolve
   credit: NGSolve project · Official logo

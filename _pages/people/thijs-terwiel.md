@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Thijs Terwiel
-description: Master’s thesis · defense scheduled 3 November 2026
+description: "Master’s thesis project. Coarse Spaces for Schwarz Preconditioning of Diffusion and Convection–Diffusion Problems"
 permalink: /people/thijs-terwiel/
 nav: false
 member_id: thijs-terwiel

@@ -25,7 +25,7 @@ His software activities also include **[FEDDLib](https://github.com/FEDDLib/)**,
 
 ## Teaching and supervision
 
-Alexander teaches scientific computing and scientific machine learning and supervises student research in numerical methods and their applications. Course descriptions and material, thesis projects and opportunities are maintained on this website.
+Alexander teaches scientific computing and scientific machine learning and supervises student research in numerical methods and their applications. Course descriptions and material, thesis projects, and opportunities are maintained on this website.
 
 [Courses]({{ '/teaching/courses/' | relative_url }}) · [Student projects]({{ '/teaching/' | relative_url }}) · [Opportunities]({{ '/opportunities/' | relative_url }})
 

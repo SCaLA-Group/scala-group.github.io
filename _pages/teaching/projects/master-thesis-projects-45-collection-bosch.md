@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Several open projects"
+title: "Scientific computing and machine learning at Bosch"
 description: "Master’s thesis project"
 permalink: "/teaching/projects/master-thesis-projects-45-collection-bosch/"
 nav: false

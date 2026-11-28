@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Selma Husanović
-description: Former member
+description: "Master’s thesis project. The Application of Neural Networks to Predict Skin Evolution After Burn Trauma"
 permalink: /people/selma-husanovic/
 nav: false
 member_id: selma-husanovic

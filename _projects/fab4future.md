@@ -17,4 +17,4 @@ This project connects scientific computing and machine learning with biofabricat
 
 **People:** [Arturo De Marinis]({{ "/people/arturo-de-marinis/" | relative_url }}) and [Alexander Heinlein]({{ "/people/alexander-heinlein/" | relative_url }}), with the project consortium.
 
-**Programme duration:** Five years, following the 2023 award ([Maastricht University project announcement](https://www.maastrichtuniversity.nl/nl/nieuws/gekweekt-weefsel-voor-duurzaam-vlees-en-een-betere-gezondheid)).
+**Program duration:** Five years, following the 2023 award ([Maastricht University project announcement](https://www.maastrichtuniversity.nl/nl/nieuws/gekweekt-weefsel-voor-duurzaam-vlees-en-een-betere-gezondheid)).

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Philip Soliman
-description: Former member
+description: "Master’s thesis project. Investigation of the Convergence of Domain Decomposition Preconditioners for Heterogeneous Problems"
 permalink: /people/philip-soliman/
 nav: false
 member_id: philip-soliman

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Henry Page
-description: Former member
+description: "Master’s thesis project. Bayesian Inverse Generative Neural Operator — Latent-Space Posterior Formulation for PDE-Constrained Inverse Problems"
 permalink: /people/henry-page/
 nav: false
 member_id: henry-page

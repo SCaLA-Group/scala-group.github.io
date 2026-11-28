@@ -6,7 +6,7 @@ description: Open-source software and computational tools.
 nav: false
 ---
 
-<p class="scala-research-intro">Open-source tools for scalable solvers, finite elements and scientific computing.</p>
+<p class="scala-research-intro">Open-source tools for scalable solvers, finite elements, and scientific computing.</p>
 <div class="scala-software-grid" data-page-sections>
   {% for software in site.data.research_software %}
     <section class="scala-software-entry" id="{{ software.id }}" aria-labelledby="{{ software.id }}-title">

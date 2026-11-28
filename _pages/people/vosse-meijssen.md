@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Vosse Meijssen
-description: Former member
+description: "Master’s thesis project. Estimating congestion and traffic patterns when planning road work"
 permalink: /people/vosse-meijssen/
 nav: false
 member_id: vosse-meijssen

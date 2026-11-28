@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Zomer van Noord
-description: Former member
+description: "Master’s thesis project. Reduced Order Modeling for District Heating Network State Estimation"
 permalink: /people/zomer-van-noord/
 nav: false
 member_id: zomer-van-noord

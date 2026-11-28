@@ -19,7 +19,7 @@ layout: default
     {% if page.collection == 'projects' %}{% include research_project_context.liquid %}{% endif %}
     {{ content }}
     {% if page.collection == 'projects' %}
-      <nav class="scala-project-return-links" aria-label="More research">
+      <nav class="scala-related-links" aria-label="More research">
         <a href="{{ '/projects/' | relative_url }}">All research projects</a><a href="{{ '/research/' | relative_url }}">Research themes</a
         ><a href="{{ '/software/' | relative_url }}">Research software</a>
       </nav>
