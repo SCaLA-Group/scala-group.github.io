@@ -158,4 +158,4 @@ On the Group page, the two group photos are stacked in a right-hand column besid
 
 Keep the Research overview’s three themes as Scalable solvers, Scientific machine learning, and Applications. The final theme emphasizes application areas and collaborations, rather than introducing another methods category. Its existing anchor is retained for compatibility with earlier links.
 
-The [application coverage inventory](APPLICATION_COVERAGE.md) records the project/publication examples behind the public list and related topics grouped under them. Check it before shortening or replacing application examples.
+The [application coverage inventory](APPLICATION_COVERAGE.md) records the supporting published papers behind the compact public list. Include an application area once it has at least two distinct published bibliography entries, as requested by Alexander.
