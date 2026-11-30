@@ -11,8 +11,8 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       ["/teaching/", [], "/teaching/"],
       ["/people/alexander-heinlein/", ["Home", "Group", "Alexander Heinlein"], "/group/"],
       ["/research/", [], "/research/"],
-      ["/projects/", ["Home", "Research", "Projects"], "/research/"],
-      ["/projects/rapid-wind/", ["Home", "Research", "Projects", "RAPID-Wind"], "/research/"],
+      ["/projects/", ["Home", "Research", "Research projects"], "/research/"],
+      ["/projects/rapid-wind/", ["Home", "Research", "Research projects", "RAPID-Wind"], "/research/"],
       ["/software/", ["Home", "Research", "Software"], "/research/"],
       ["/teaching/courses/", ["Home", "Teaching", "Courses"], "/teaching/"],
       [
@@ -29,6 +29,9 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       ["/news/", ["Home", "Blog", "News"], "/blog/"],
       ["/blog/2025/", ["Home", "Blog", "2025"], "/blog/"],
     ];
+    await page.goto(`${base}/research/`);
+    assert.equal(await page.locator("h1").innerText(), "Research directions");
+    assert.deepEqual(await page.locator(".scala-context-nav a").allTextContents(), ["Research directions", "Software", "Research projects"]);
     const checked = new Set();
     for (const [path, crumbs, root] of samples) {
       const response = await page.goto(base + path);
@@ -101,6 +104,25 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
     await page.screenshot({ path: "/tmp/scala-navigation-mobile.png", fullPage: true });
     await page.addStyleTag({ content: "html {font-size:200% !important}" });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, "200% text");
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto(base + "/software/");
+    for (const scale of ["200%", "100%"]) {
+      await page.evaluate((size) => (document.documentElement.style.fontSize = size), scale);
+      await page.waitForFunction(() => {
+        const header = document.querySelector("#navbar").getBoundingClientRect().height;
+        return Math.abs(parseFloat(getComputedStyle(document.body).paddingTop) - header) < 1;
+      });
+      assert.ok(
+        await page.evaluate(
+          () =>
+            Math.abs(
+              document.querySelector(".scala-sticky-submenu").getBoundingClientRect().top -
+                document.querySelector("#navbar").getBoundingClientRect().bottom
+            ) < 2
+        ),
+        `Header spacing follows ${scale} text without a viewport resize`
+      );
+    }
     console.log("Navigation passed: hierarchy, active ancestors, sibling links, mobile wrapping and section jumps.");
   } finally {
     await browser.close();

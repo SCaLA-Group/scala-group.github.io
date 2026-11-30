@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Daan Gruntjes
-description: Master’s student
+description: "Domain decomposition and operator learning"
 permalink: /people/daan-gruntjes/
 nav: false
 member_id: daan-gruntjes

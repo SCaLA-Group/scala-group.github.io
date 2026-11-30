@@ -191,12 +191,12 @@
   role: Former member
   id: selma-husanovic
   profile_url: /people/selma-husanovic/
-- first_name: shreyas
-  last_name: kalvankar
+- first_name: Shreyas
+  last_name: Kalvankar
   email: S.D.Kalvankar@student.tudelft.nl
   category: alumni
-  name: shreyas kalvankar
-  initials: sk
+  name: Shreyas Kalvankar
+  initials: SK
   role: Former member
   id: shreyas-kalvankar
   profile_url: /people/shreyas-kalvankar/
@@ -284,7 +284,7 @@
 - first_name: Tomáš
   last_name: Medřický
   university: Czech Technical University in Prague
-  department: BioMechanical Engineering
+  department: Department of Mechanics, Faculty of Civil Engineering
   email: tomas.medricky@fsv.cvut.cz
   note: CTU supervisor Martin Doškář
   category: phd candidates

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Amelia Bartelink
-description: Master’s student
+description: "Physics-informed learning for PDEs"
 permalink: /people/amelia-bartelink/
 nav: false
 member_id: amelia-bartelink

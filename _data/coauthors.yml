@@ -1,455 +1,457 @@
-"Alheit":
+# Keys match lowercased, transliterated BibTeX surnames. First-name variants match exactly.
+# Prefer verified personal or institutional websites; leave uncertain identities unlinked.
+"alheit":
   - firstname: ["Benjamin", "B."]
     url: https://peirlincklab.com/people/
 
-"Alves":
+"alves":
   - firstname: ["Filipe A. C. S.", "Filipe", "F."]
     url:
 
-"Balzani":
+"balzani":
   - firstname: ["Daniel", "D."]
     url: https://www.sfb1683.ruhr-uni-bochum.de/mru/team/dbalzani.html.de
 
-"Bartlett":
+"bartlett":
   - firstname: ["Roscoe A.", "Roscoe", "R. A.", "R."]
     url: https://www.sandia.gov/ccr/staff/roscoe-bartlett/
 
-"Beecroft":
+"beecroft":
   - firstname: ["Damien", "D."]
     url: https://amath.washington.edu/people/damien-beecroft
 
-"Berger-Vergiat":
+"berger-vergiat":
   - firstname: ["Luc", "L."]
     url:
 
-"Budko":
+"budko":
   - firstname: ["Neil", "N."]
     url: https://repository.tudelft.nl/person/Person_7618a946-f00d-42b8-9edc-3e99367ded61
 
-"Chirinos":
+"chirinos":
   - firstname: ["Julio A.", "Julio", "J. A.", "J."]
     url: https://www.med.upenn.edu/apps/faculty/index.php/g323/p8164475
 
-"Cumaru":
+"cumaru":
   - firstname: ["Filipe", "Filipe A.", "F."]
     url: https://filipe-cumaru.github.io
 
-"Cyr":
+"cyr":
   - firstname: ["Eric C.", "E. C.", "Eric", "E."]
     url: https://www.sandia.gov/ccr/staff/eric-christopher-cyr/
 
-"Deparis":
+"deparis":
   - firstname: ["Simone", "S."]
     url: https://people.epfl.ch/Simone.Deparis?lang=en
 
-"Desmars":
+"desmars":
   - firstname: ["Nicolas", "N."]
     url: https://tore.tuhh.de/entities/person/24f90c1d-c51a-4c0f-aae9-dacac8c6c85c
 
-"Dolean":
+"dolean":
   - firstname: ["Victorita", "V."]
     url: https://www.victoritadolean.com/
 
-"Dwarka":
+"dwarka":
   - firstname: ["Vandana", "V."]
     url: https://research.tudelft.nl/en/persons/vnsr-dwarka/
 
-"Egberts":
+"egberts":
   - firstname: ["Ginger", "G."]
     url: https://www.uhasselt.be/nl/wie-is-wie/detail/ginger-egberts
 
-"Ehlers":
+"ehlers":
   - firstname: ["Svenja", "S."]
     url: https://tore.tuhh.de/entities/person/62bb1ce8-d63a-4d9d-814b-8f93643f285b
 
-"Frei":
+"frei":
   - firstname: ["Stefan", "S."]
     url: https://www.math.uni-konstanz.de/~frei/
 
-"Giammatteo":
+"giammatteo":
   - firstname: ["Elena", "E."]
     url:
 
-"Giovanardi":
+"giovanardi":
   - firstname: ["Bianca", "B."]
     url: https://sites.google.com/view/biancagiovanardi/home
 
-"Glas":
+"glas":
   - firstname: ["Silke", "S."]
     url: https://silkeglas.de/
 
-"Glusa":
+"glusa":
   - firstname: ["Christian A.", "Christian", "C."]
     url:
 
-"Gratton":
+"gratton":
   - firstname: ["Serge", "S."]
     url: https://www.irit.fr/~Serge.Gratton/
 
-"Grimm":
+"grimm":
   - firstname: ["Viktor", "V."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-v-grimm
 
-"Gruber":
+"gruber":
   - firstname: ["Anthony C.", "Anthony", "A. C.", "A."]
     url: https://www.sandia.gov/ccr/staff/anthony-gruber/
 
-"Heroux":
+"heroux":
   - firstname: ["Michael", "M."]
     url: https://maherou.github.io/Bio/
 
-"Herrmann":
+"herrmann":
   - firstname: ["Julien", "J."]
     url:
 
-"Hajibeygi":
+"hajibeygi":
   - firstname: ["Hadi", "H."]
     url: https://www.tudelft.nl/staff/h.hajibeygi/
 
-"Ho":
+"ho":
   - firstname: ["Kyrill", "K."]
     url:
 
-"Hochmuth":
+"hochmuth":
   - firstname: ["Christian", "C."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-c-hochmuth
 
-"Hoffmann":
+"hoffmann":
   - firstname: ["Norbert", "N."]
     url: https://cgi.tuhh.de/dyn/www/members/norbert-hoffmann
 
-"Howard":
+"howard":
   - firstname: ["Amanda A.", "Amanda", "A. A.", "A."]
     url: https://www.pnnl.gov/people/amanda-howard
 
-"Husanović":
+"husanovic":
   - firstname: ["Selma", "S."]
     url:
 
-"Jacob":
+"jacob":
   - firstname: ["Bruno", "B."]
     url:
 
-"Kapoor":
+"kapoor":
   - firstname: ["Taniya", "T."]
     url: https://taniyakapoor.github.io
 
-"Kelley":
+"kelley":
   - firstname: ["Brian", "B."]
     url:
 
-"Kevopoulos":
+"kevopoulos":
   - firstname: ["Konstantinos", "K."]
     url: https://research.tudelft.nl/en/persons/k-kevopoulos/
 
-"Kiefer":
+"kiefer":
   - firstname: ["Björn", "B."]
     url: https://tu-freiberg.de/en/node/2840/prof-bjorn-kiefer-phd
 
-"Kim":
+"kim":
   - firstname: ["Hyea Hyun", "Hyea H.", "Hyea", "H."]
     url: https://khu.elsevierpure.com/en/persons/hyea-hyun-kim/
 
-"Kinnewig":
+"kinnewig":
   - firstname: ["Sebastian", "S."]
     url:
 
-"Klawonn":
+"klawonn":
   - firstname: ["Axel", "A."]
     url: https://numerik.uni-koeln.de
 
-"Knepper":
+"knepper":
   - firstname: ["Jascha", "J."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-j-knepper
 
-"Kopaničáková":
+"kopanicakova":
   - firstname: ["Alena", "A."]
     url: https://kopanicakova.github.io/
 
-"Kuberry":
+"kuberry":
   - firstname: ["Paul", "P."]
     url: https://www.sandia.gov/ccr/staff/paul-allen-kuberry/
 
-"Kemna":
+"kemna":
   - firstname: ["Mirko", "M."]
     url:
 
-"Kühn":
-  - firstname: ["Martin", "M."]
+"kuhn":
+  - firstname: ["Martin J.", "Martin", "M."]
     url: https://www.martinkuehn.eu/research/
 
-"Langguth":
+"langguth":
   - firstname: ["Michael", "M."]
     url: https://www.fz-juelich.de/en/jsc/about-us/structure/divisions/large-scale-data-science/earth-system-data-exploration
 
-"Lederer":
+"lederer":
   - firstname: ["Philip L.", "Philip", "P. L.", "P."]
     url: https://philiplederer.com
 
-"Lanser":
+"lanser":
   - firstname: ["Martin", "M."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser
 
-"Liegeois":
+"liegeois":
   - firstname: ["Kim", "K."]
     url: https://orbi.uliege.be/profile?uid=p088269
 
-"Lin":
+"lin":
   - firstname: ["Guang", "G."]
     url: https://www.math.purdue.edu/~lin491/
 
-"Mache":
+"mache":
   - firstname: ["Ramiyou Karim", "R. K."]
     url: https://www.fz-juelich.de/en/jsc/about-us/structure/divisions/large-scale-data-science/earth-system-data-exploration
 
-"Mayr":
+"mayr":
   - firstname: ["Matthias", "M."]
     url: https://www.unibw.de/imcs-en/team/mayr
 
-"Meng":
+"meng":
   - firstname: ["Yuhuang", "Y."]
     url:
 
-"Mercier":
+"mercier":
   - firstname: ["Valentin", "V."]
     url:
 
-"Mishra":
+"mishra":
   - firstname: ["Siddhartha", "Sid", "S."]
     url: https://math.ethz.ch/sam/the-institute/people/siddhartha-mishra.html
 
-"Mollaali":
+"mollaali":
   - firstname: ["Amirhossein", "A."]
     url:
 
-"Monsuur":
+"monsuur":
   - firstname: ["Harald", "H."]
     url:
 
-"Moseley":
+"moseley":
   - firstname: ["Ben", "B."]
     url: https://benmoseley.blog/
 
-"Moscoloni":
+"moscoloni":
   - firstname: ["Beatrice", "B."]
     url: https://research.tudelft.nl/en/persons/b-moscoloni/
 
-"Mu":
+"mu":
   - firstname: ["Hongliang", "H."]
-    url: https://people.utwente.nl/h.l.mu
+    url: https://orcid.org/0009-0003-2365-2829
 
-"Murphy":
+"murphy":
   - firstname: ["Sarah H.", "Sarah", "S. H.", "S."]
     url:
 
-"Perego":
+"perego":
   - firstname: ["Mauro", "M."]
     url: https://www.sandia.gov/ccr/staff/mauro-perego/
 
-"Pelzer":
+"pelzer":
   - firstname: ["Julia", "J."]
     url:
 
-"Pearson":
+"pearson":
   - firstname: ["Carl", "C."]
     url: https://www.sandia.gov/ccr/staff/carl-pearson/
 
-"Peirlinck":
+"peirlinck":
   - firstname: ["Mathias", "M."]
     url: https://peirlincklab.com/people/
 
-"Propp":
+"propp":
   - firstname: ["Adrienne M.", "Adrienne", "A. M.", "A."]
     url: https://profiles.stanford.edu/adrienne-propp
 
-"Prüger":
+"pruger":
   - firstname: ["Stefan", "S."]
     url:
 
-"Quarteroni":
+"quarteroni":
   - firstname: ["Alfio", "A."]
     url: https://mox.polimi.it/people/alfio-quarteroni/
 
-"Ramesh":
+"ramesh":
   - firstname: ["Sharan Nurani", "S. N.", "Sharan", "S"]
     url:
 
-"Rajamanickam":
+"rajamanickam":
   - firstname: ["Sivasankaran", "Siva", "S."]
     url: https://www.sandia.gov/people/staff/sivasankaran-rajamanickam/
 
-"Rheinbach":
+"rheinbach":
   - firstname: ["Oliver", "O."]
     url: https://tu-freiberg.de/en/node/3768
 
-"Reisch":
+"reisch":
   - firstname: ["Cordula", "C."]
     url: https://creisch.github.io/
 
-"Richter":
+"richter":
   - firstname: ["Thomas", "T."]
     url: https://numerics.ovgu.de/people/richter/
 
-"Roberts":
+"roberts":
   - firstname: ["Nathan V.", "Nathan", "N. V.", "N."]
     url:
 
-"Röver":
+"rover":
   - firstname: ["Friederike", "F."]
     url: https://tu-freiberg.de/urz/service-portfolio/high-performance-computing-hpc/team
 
-"Sandfeld":
+"sandfeld":
   - firstname: ["Stefan", "S."]
     url: https://www.fz-juelich.de/profile/sandfeld_s
 
-"Saha":
+"saha":
   - firstname: ["Tirtho S.", "Tirtho", "T. S.", "T."]
     url:
 
-"Saßmannshausen":
+"sassmannshausen":
   - firstname: ["Lea", "L."]
-    url: https://numerik.uni-koeln.de/en/arbeitsgruppe/l-sassmannshausen-m-sc
+    url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-l-sassmannshausen
 
-"Schmidt":
+"schmidt":
   - firstname: ["Agatha", "A."]
     url: https://memilio.readthedocs.io/en/latest/team.html#agatha-schmidt
 
-"Schlottbom":
+"schlottbom":
   - firstname: ["Matthias", "M."]
     url: https://research.utwente.nl/en/persons/matthias-schlottbom/
 
-"Schröder":
+"schroder":
   - firstname: ["Jörg", "J."]
     url: https://www.uni-due.de/mechanika/index.php
 
-"Schultz":
+"schultz":
   - firstname: ["Martin G.", "Martin", "M."]
     url: https://www.fz-juelich.de/en/jsc/about-us/structure/research-groups/esde
 
-"Schulte":
+"schulte":
   - firstname: ["Miriam", "M."]
     url: https://www.ipvs.uni-stuttgart.de/de/institut/team/Schulte-00010/
 
-"Shang":
+"shang":
   - firstname: ["Yong", "Y."]
     url:
 
-"Sieburgh":
+"sieburgh":
   - firstname: ["Erik", "E."]
     url:
 
-"Smetana":
+"smetana":
   - firstname: ["Kathrin", "K."]
-    url: https://www.stevens.edu/profile/ksmetana
+    url: https://people.epfl.ch/440938?lang=en
 
-"Soliman":
+"soliman":
   - firstname: ["Philip", "P."]
     url:
 
-"Stadtler":
+"stadtler":
   - firstname: ["Scarlet", "S."]
     url:
 
-"Steinberger":
+"steinberger":
   - firstname: ["Dominik", "D."]
     url:
 
-"Stender":
+"stender":
   - firstname: ["Merten", "M."]
     url: https://www.tu.berlin/en/cpsme
 
-"Stinis":
+"stinis":
   - firstname: ["Panos", "P."]
     url: https://www.pnnl.gov/people/panos-stinis
 
-"Taraz":
+"taraz":
   - firstname: ["Johannes", "J."]
     url:
 
-"Tartakovsky":
+"tartakovsky":
   - firstname: ["Daniel", "D."]
     url: https://tartakovsky.stanford.edu/people/daniel-tartakovsky
 
-"Uhlmann":
+"uhlmann":
   - firstname: ["Klemens", "K."]
     url:
 
-"van Beek":
+"van beek":
   - firstname: ["Jan Willem", "Jan W.", "J. W.", "J."]
     url: https://research.tue.nl/en/persons/jan-willem-van-beek/
 
-"van Eeuwijk":
+"van eeuwijk":
   - firstname: ["Fred", "Fred A.", "F. A.", "F."]
     url: https://research.wur.nl/en/persons/fred-van-eeuwijk/
 
-"van Noorden":
+"van noorden":
   - firstname: ["Tycho", "T."]
     url:
 
-"Verburg":
+"verburg":
   - firstname: ["Corné", "Corne", "C."]
     url:
 
-"Vermolen":
+"vermolen":
   - firstname: ["Fred", "F."]
     url: https://www.uhasselt.be/nl/wie-is-wie/detail/fred-vermolen
 
-"Visser":
+"visser":
   - firstname: ["Coen", "C."]
     url: https://www.maths.ox.ac.uk/people/coen.visser
 
-"Vuik":
+"vuik":
   - firstname: ["Cornelis", "C.", "Kees", "K."]
-    url: https://homepage.tudelft.nl/d2b4e/
+    url: https://diamhomes.ewi.tudelft.nl/~kvuik/
 
-"Wang":
+"wang":
   - firstname: ["Fei", "F."]
     url:
 
-"Weber":
+"weber":
   - firstname: ["Janine", "J."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-j-weber-hamacher
 
-"Weber-Hamacher":
+"weber-hamacher":
   - firstname: ["Janine", "J."]
     url: https://numerik.uni-koeln.de/arbeitsgruppe/dr-j-weber-hamacher
 
-"Wedler":
+"wedler":
   - firstname: ["Mathies", "M."]
     url: https://tore.tuhh.de/entities/person/da3c5664-74fd-474b-86ec-f826b91198ed
 
-"Widlund":
+"widlund":
   - firstname: ["Olof B.", "O. B.", "Olof", "O."]
     url: https://cs.nyu.edu/~widlund/
 
-"Wick":
+"wick":
   - firstname: ["Thomas", "T."]
     url: https://www.ifam.uni-hannover.de/wick
 
-"Willenbring":
+"willenbring":
   - firstname: ["James M.", "James", "J. M.", "J."]
     url:
 
-"Wu":
+"wu":
   - firstname: ["Yuhan", "Y."]
-    url: https://www.kth.se/profile/yuhanwu
+    url:
 
-"Yamazaki":
+"yamazaki":
   - firstname: ["Ichitaro", "I."]
     url:
 
-"Yang":
+"yang":
   - firstname: ["Hee Jun", "Hee", "H. J.", "H."]
     url:
 
-"Zandbergen":
+"zandbergen":
   - firstname: ["Anouk", "A."]
     url:
 
-"Zhao":
+"zhao":
   - firstname: ["Jing", "J."]
     url:
 
-"Zunker":
+"zunker":
   - firstname: ["Henrik", "H."]
     url: https://memilio.readthedocs.io/en/latest/team.html#henrik-zunker

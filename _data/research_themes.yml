@@ -1,64 +1,89 @@
+---
 - id: scalable-solvers
   title: Scalable solvers
+  publication_topic: scalable-solvers
   visual:
-    image: /assets/img/research/multiscale-heterogeneity.png
-    width: 880
-    height: 730
-    alt: Published three-dimensional heterogeneous coefficient field with layered fine-scale variations and its original color scale.
-    caption: Resolving heterogeneity across scales
-    credit: Cumaru et al., Fig. 12(a)
-    source: https://arxiv.org/html/2610.16359v1#S5.F12
-    license: CC BY 4.0
-    license_url: https://creativecommons.org/licenses/by/4.0/
-  summary: We study domain decomposition and multilevel methods for linear and nonlinear systems arising from partial differential equations. Robust coarse spaces, preconditioning, and parallel algorithms connect numerical analysis with high-performance computing.
+    image: /assets/img/research/method-domain-decomposition.svg
+    width: 600
+    height: 320
+    alt: Method schematic showing overlapping mesh subdomains for local solves alongside a global coarse grid.
+    caption: Local subproblems and a global coarse correction
+    credit: Method schematic
+    source: /assets/img/research/method-domain-decomposition.svg
+    reference_url: https://arxiv.org/html/2610.16359v1#S3
+    reference_label: Reference
+    origin: original
+  summary: We study domain decomposition and multilevel methods for linear and nonlinear
+    systems arising from partial differential equations. Robust coarse spaces, preconditioning,
+    and parallel algorithms connect numerical analysis with high-performance computing.
   links:
-    - label: FROSch
-      url: /software/#frosch
-    - label: Multiscale research
-      url: /people/filipe-antonio-cumaru-silva-alves/#project
-    - label: Collaborative projects
-      url: /projects/#current-projects
+    - label: Domain decomposition
+      url: "/research/topics/domain-decomposition/"
+    - label: Preconditioning
+      url: "/research/topics/preconditioning/"
+    - label: Multiscale methods
+      url: "/research/topics/multiscale-methods/"
+    - label: Nonlinear solvers
+      url: "/research/topics/nonlinear-solvers/"
+    - label: Parallel computing
+      url: "/research/topics/parallel-computing/"
 - id: scientific-machine-learning
   title: Scientific machine learning
+  publication_topic: scientific-machine-learning
   visual:
-    image: /assets/img/research/finite-basis-overlap-window-functions.jpeg
-    width: 1382
-    height: 574
-    alt: Published schematic of overlapping subdomains and a smooth window function that localizes finite basis neural networks.
-    caption: Local networks, global approximations
-    credit: Howard et al., Fig. 3
-    source: https://doi.org/10.1007/s10444-026-10376-7
-    license: CC BY 4.0
-    license_url: https://creativecommons.org/licenses/by/4.0/
-  summary: We combine mathematical structure and physical knowledge with machine learning. Our work includes neural approaches to differential equations, hybrid iterative solvers, scalable optimization, graph learning, and surrogate models.
+    image: /assets/img/research/method-neural-operator.svg
+    width: 600
+    height: 320
+    alt: Method schematic of a learned operator connecting an illustrative input coefficient field and a solution field.
+    caption: Learning maps between fields
+    credit: Method schematic
+    source: /assets/img/research/method-neural-operator.svg
+    reference_url: https://arxiv.org/html/2305.11913v2#S3
+    reference_label: Reference
+    origin: original
+  summary: We combine mathematical structure and physical knowledge with machine learning
+    to solve forward and inverse problems. Our work includes neural operators, surrogate
+    models, domain-decomposed learning, and efficient training methods.
   links:
-    - label: Adaptive sampling
-      url: /publications/#Visser:2026:PAC
+    - label: Physics-informed learning
+      url: "/research/topics/physics-informed-learning/"
+    - label: Neural operators
+      url: "/research/topics/neural-operators/"
+    - label: Surrogate modeling
+      url: "/research/topics/surrogate-modeling/"
     - label: Hybrid iterative solvers
-      url: /publications/#Meng:2026:OML
+      url: "/research/topics/hybrid-iterative-solvers/"
     - label: Domain-decomposed learning
-      url: /publications/#Howard:2025:FBK
+      url: "/research/topics/domain-decomposed-learning/"
+    - label: Training and optimization
+      url: "/research/topics/training-optimization/"
+    - label: Inverse problems and model discovery
+      url: "/research/topics/inverse-problems/"
 - id: multiphysics-and-multiscale-models
   title: Applications
+  publication_topic: applications
   visual:
-    image: /assets/img/research/arterial-wall-balzani-fig3.png
+    image: "/assets/img/research/arterial-wall-balzani-fig3.png"
     width: 969
     height: 337
-    alt: Published arterial-wall simulation showing von Mises stresses across a curved vessel, with the original color scale in kilopascals.
+    alt: Published arterial-wall simulation showing von Mises stresses across a curved
+      vessel, with the original color scale in kilopascals.
     caption: Mechanics of the arterial wall
     credit: Balzani et al., Fig. 3
     source: https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3
     license: CC BY 4.0
     license_url: https://creativecommons.org/licenses/by/4.0/
-  summary: Our applications include biomedical modeling, computational fluid dynamics, materials mechanics, epidemiology, and wave propagation. We work with collaborators on simulation, prediction, and inverse problems in engineering and the life sciences.
+  summary: Our applications include biomedical modeling, computational fluid dynamics,
+    materials mechanics, epidemiology, and wave propagation. We work with collaborators
+    on simulation, prediction, and inverse problems in engineering and the life sciences.
   links:
     - label: Biomedical modeling
-      url: /publications/#Balzani:2023:CAW
+      url: "/research/topics/biomedical-modeling/"
     - label: Computational fluid dynamics
-      url: /publications/#Grimm:2025:LSO
+      url: "/research/topics/computational-fluid-dynamics/"
     - label: Materials mechanics
-      url: /publications/#Heinlein:2023:CDS
+      url: "/research/topics/materials-mechanics/"
     - label: Epidemiology
-      url: /publications/#Schmidt:2026:TGNN
+      url: "/research/topics/epidemiology/"
     - label: Wave propagation
-      url: /publications/#Giammatteo:2025:HDA
+      url: "/research/topics/wave-propagation/"

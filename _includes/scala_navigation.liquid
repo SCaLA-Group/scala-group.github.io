@@ -11,7 +11,7 @@
             <a href="{{ scala_section.url | relative_url }}">{{ scala_section.label }}</a>
           </li>
         {% endif %}
-        {% if scala_category_label and scala_category_url != page.url %}
+        {% if scala_category_label and scala_category_url != page.url and scala_category_url != scala_section.url %}
           <li>
             <a href="{{ scala_category_url | relative_url }}">{{ scala_category_label }}</a>
           </li>

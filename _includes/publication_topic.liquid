@@ -1,0 +1,27 @@
+{% assign publication_topic = site.data.publication_topics[page.publication_topic] %}
+<section class="scala-topic-publications" aria-labelledby="related-publications">
+  <div class="scala-header-row">
+    <h2 id="related-publications">Related publications</h2>
+    {% if site.bib_search %}
+      <div class="scala-header-controls">
+        <div class="scala-bib-search">
+          {% assign search_hint = 'Search by title, name, venue, year, or status' %}
+          <label for="bibsearch" class="scala-search-label">{{ search_hint }}</label>
+          {% capture topic_search %}{% include bib_search.liquid %}{% endcapture %}
+          {{ topic_search | replace: 'Type to filter', search_hint }}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+  {% capture publication_topic_query %}@*[{% for publication_key in publication_topic.publications %}key={{ publication_key }}{% unless forloop.last %} || {% endunless %}{% endfor %}]{% endcapture %}
+  <div id="bibliography-list" class="publications" data-collapse-years data-open-all-years>
+    {% bibliography --query {{ publication_topic_query }} %}
+  </div>
+</section>
+<nav class="scala-related-links" aria-label="Related research and publications">
+  <a href="{{ '/research/' | relative_url }}#{{ publication_topic.research_anchor }}">Research directions</a>
+  {% if publication_topic.context_url -%}
+    <a href="{{ publication_topic.context_url | relative_url }}">{{ publication_topic.context_label | escape }}</a>
+  {%- endif %}
+  <a href="{{ '/publications/' | relative_url }}">All publications</a>
+</nav>

@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Data and model architecture for energy-load forecasting"
+title: "Machine learning for energy-load forecasting"
 description: "Master’s thesis project"
 permalink: "/teaching/projects/member-ruben-dortland/"
 nav: false

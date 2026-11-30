@@ -576,6 +576,7 @@ footer a {
   text-underline-offset: 0.15em;
 }
 .publications [data-bib-panel][hidden],
+.publications [data-author-toggle][hidden],
 .publications [data-author-toggle] [hidden] {
   display: none !important;
 }
@@ -887,6 +888,10 @@ html[data-theme="dark"] .scala-home {
   font-size: 0.8rem;
   line-height: 1.4;
   margin: 0;
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
   span {
     margin: 0 0.4rem;
   }
@@ -1162,6 +1167,25 @@ html[data-theme="dark"] .scala-home {
     aspect-ratio: 4 / 5;
   }
 }
+.scala-profile-hero--alumni {
+  grid-template-columns: 104px minmax(0, 1fr);
+  margin-bottom: 1.5rem;
+  .scala-portrait-profile {
+    width: 104px;
+    height: 130px;
+  }
+}
+.scala-profile-hero--initials {
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+  .scala-avatar-profile {
+    width: 72px;
+    height: 72px;
+    aspect-ratio: 1;
+    font-size: 1.5rem;
+  }
+}
 .scala-profile-introduction {
   min-width: 0;
   overflow-wrap: anywhere;
@@ -1253,6 +1277,15 @@ html[data-theme="dark"] .scala-home {
   .scala-profile-hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+  .scala-profile-hero--initials {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 0.8rem;
+    .scala-avatar-profile {
+      width: 56px;
+      height: 56px;
+      font-size: 1.2rem;
+    }
   }
 }
 
@@ -1564,6 +1597,32 @@ html[data-theme="dark"] .post .scala-year-group .scala-year-count {
   font-size: 0.9rem;
 }
 
+.scala-research-themes .scala-topic-links,
+.scala-software-entry .scala-topic-links {
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  a {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    line-height: 1.5;
+    text-decoration: none;
+    &:hover,
+    &:focus-visible {
+      background: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      color: var(--global-bg-color);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 2px;
+    }
+  }
+}
+
 /* A shared reading rhythm, while grids and tables retain the full page width. */
 .post > .post-header {
   margin-bottom: 1.5rem;
@@ -1787,7 +1846,68 @@ html[data-theme="dark"] .scala-header-meta {
   white-space: nowrap;
   border: 0;
 }
-.scala-bibliography-list > .publications {
+.scala-topic-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: start;
+  gap: 1rem 2rem;
+  .scala-topic-intro-text {
+    min-width: 0;
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+  figure {
+    min-width: 0;
+    margin: 0;
+  }
+  .scala-topic-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    padding: 0.4rem;
+    background: #fff;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.35rem;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+  figcaption {
+    margin-top: 0.35rem;
+    font-size: 0.7rem;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 767px) {
+  .scala-topic-intro {
+    grid-template-columns: minmax(0, 1fr);
+    figure {
+      width: 280px;
+      max-width: 100%;
+      justify-self: center;
+    }
+  }
+}
+.scala-topic-publications {
+  margin-top: 1rem;
+  > .scala-header-row {
+    margin-bottom: 0.85rem;
+    > h2 {
+      min-width: 0;
+      max-width: 100%;
+      margin: 0;
+      font-size: 1.4rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+.scala-bibliography-list > .publications,
+.scala-topic-publications > .publications {
   margin-top: 0;
   > .scala-year-group:first-child {
     margin-top: 0;
@@ -2192,8 +2312,6 @@ html[data-theme="dark"] .scala-catalogue-count {
   }
   .scala-topic-links {
     margin: 0;
-    gap: 0.35rem 1rem;
-    font-size: 0.85rem;
   }
 }
 .scala-research-initiatives {
@@ -2319,8 +2437,6 @@ html[data-theme="dark"] .scala-catalogue-count {
   }
   .scala-topic-links {
     margin: auto 0 0;
-    font-size: 0.85rem;
-    gap: 0.35rem 1rem;
   }
 }
 .scala-software-header {
@@ -2391,6 +2507,9 @@ html[data-theme="dark"] .scala-catalogue-count {
   .scala-previous-projects,
   .scala-software-grid {
     grid-template-columns: 1fr;
+  }
+  .scala-software-header--text {
+    min-height: 0;
   }
   .scala-research-themes .scala-research-theme {
     grid-template-columns: minmax(0, 1fr);

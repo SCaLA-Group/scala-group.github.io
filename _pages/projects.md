@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Projects
+title: Research projects
 permalink: /projects/
 description: Collaborative projects connecting algorithms and applications.
 nav: false

@@ -1,4 +1,4 @@
-{% assign scala_display_page_title = site.data.tag_labels[page.title] | default: page.title %}
+{% assign scala_display_page_title = page.display_title | default: site.data.tag_labels[page.title] | default: page.title %}
 {% if page.type == 'year' %}{% assign scala_display_page_title = page.date | date: '%Y' %}{% endif %}
 {% assign scala_section_id = null %}
 {% assign scala_category_url = null %}
@@ -13,6 +13,10 @@
   {% elsif page.url != '/teaching/courses/' and page.url contains '/teaching/courses/' %}
     {% assign scala_category_url = '/teaching/courses/' %}
   {% endif %}
+{% elsif page.publication_topic %}
+  {% assign scala_section_id = 'research' %}
+  {% assign scala_category_url = '/research/' %}
+  {% if page.url contains '/software/' %}{% assign scala_category_url = '/software/' %}{% endif %}
 {% elsif page.collection == 'projects' or page.url == '/research/' or page.url == '/projects/' or page.url == '/software/' %}
   {% assign scala_section_id = 'research' %}
   {% if page.collection == 'projects' %}{% assign scala_category_url = '/projects/' %}{% endif %}

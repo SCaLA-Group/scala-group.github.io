@@ -871,6 +871,13 @@ projects:
     url: "/teaching/projects/master-thesis-projects-28-machine-learning-for-monopile-hydrodynamics-part3/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/28-machine-learning-for-monopile-hydrodynamics-part3.markdown
     student: Felix Daxecker
+    summary: The thesis investigates machine-learning surrogate models for predicting
+      time-averaged turbulent kinetic energy and hydrodynamic forces around perforated
+      monopiles, supporting preliminary design of offshore wind turbine foundations.
+    summary_source: Final thesis, July 2024, abstract on page iii.
+    summary_source_type: Locally verified final thesis abstract
+    summary_source_note: The completed-thesis archive and Downloads copies are byte-identical. Summary limited to the abstract's broad scope; the PDF is not added as a public download.
+    summary_reviewed_on: "2026-11-29"
     collaboration: Offshore and Dredging Engineering, TU Delft
     supervisors: Alexander Heinlein
     co_supervisors: Oriol Colomés (TU Delft, Offshore Engineering), Jan Modderman (TU
@@ -1167,7 +1174,7 @@ projects:
     co_supervisors: Uwe Iben (Bosch)
   - id: master-thesis-projects-46-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation
     category: master-thesis-projects
-    title: Discrete PINNs for hysteresis-aware prediction
+    title: Neural-network surrogates for nonlinear wafer deformation
     institution: TU Delft
     status: archive
     order: 46
@@ -1175,14 +1182,16 @@ projects:
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/46-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation.md
     student: Tyren Koning
     member_id: tyren-koning
-    summary: The project investigates neural-network surrogate models for solving nonlinear
-      wafer-deformation problems in collaboration with ASML.
+    summary: The project investigates neural-network surrogate models for nonlinear wafer deformation, in collaboration with ASML.
+    summary_source_note: Description limited to the public project proposal; no unreleased implementation details or findings are included.
+
+    summary_reviewed_on: "2026-11-29"
     collaboration: ASML
     collaboration_type: industry
     supervisors: Alexander Heinlein
     co_supervisors: Ozan Celik (ASML)
     links:
-      - label: Project description
+      - label: Original project proposal
         url: "/assets/pdf/thesis_projects/2025/2025-heinlein_celik-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation/2025-heinlein_celik-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation-project-description.pdf"
   - id: master-thesis-projects-47-training-generalization-overparameterized-neural-networks
     category: master-thesis-projects
@@ -1192,9 +1201,15 @@ projects:
     order: 47
     url: "/teaching/projects/master-thesis-projects-47-training-generalization-overparameterized-neural-networks/"
     source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/47-training-generalization-overparameterized-neural-networks.md
-    student: shreyas kalvankar
+    student: Shreyas Kalvankar
     member_id: shreyas-kalvankar
-    summary: The project studies the training dynamics of overparameterized neural networks.
+    summary: >-
+      The thesis studies spectral bias in neural-network training: why lower-frequency
+      components of a target are often learned before higher-frequency ones. It investigates
+      how finite network width and changes in the neural tangent kernel affect these dynamics.
+    summary_source: https://repository.tudelft.nl/person/Person_5a23903d-5340-4fbf-86d4-41818c0db44d
+    summary_source_note: Concise version of the final thesis abstract; no specific numerical results are added.
+    summary_reviewed_on: "2026-11-29"
     supervisors: Alexander Heinlein
     co_supervisors: Francesca Bartolucci and David Tax
   - id: master-thesis-projects-48-frosch-race
@@ -1407,9 +1422,9 @@ projects:
     collaboration: ASML
     collaboration_type: industry
     supervisors: Alexander Heinlein
-    links:
-      - label: Project description
-        url: https://mare.ewi.tudelft.nl/project/3769
+    source_note: The original MARE project brief at https://mare.ewi.tudelft.nl/project/3769
+      repeatedly timed out on November 29, 2026. The local project overview remains
+      available; the unavailable external document link is not displayed.
   - id: master-thesis-projects-6-machine-learning-for-monopile-hydrodynamics-part1
     category: master-thesis-projects
     title: Surrogate models for the characterization of hydrodynamic loads on perforated
@@ -1689,28 +1704,21 @@ projects:
     url: "/teaching/projects/member-thai-ha-bui/"
     member_id: thai-ha-bui
     student: Thai Ha Bui
-    summary: The thesis studies how training samples influence reinforcement-learning
-      models. It investigates influence estimators based on proximal Bregman response
-      functions and compares different choices of preconditioning.
-    source_note: Source-checked topic summary; see _data/member_projects.yml for the
-      review source. The title is descriptive.
+    summary: The thesis studies how training data influence reinforcement-learning models.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
     review_needed: false
     reviewed_on: "2026-11-01"
   - id: member-ruben-dortland
     category: master-thesis-projects
-    title: Data and model architecture for energy-load forecasting
+    title: Machine learning for energy-load forecasting
     institution: Delft University of Technology
     status: archive
     order: 100
     url: "/teaching/projects/member-ruben-dortland/"
     member_id: ruben-dortland
     student: Ruben Dortland
-    summary: The thesis studies how input data and model architecture interact in short-term
-      probabilistic net-load forecasting. It compares linear models, multilayer perceptrons
-      and Mamba models, with attention to weather and calendar covariates, uncertainty
-      and generalization.
-    source_note: Source-checked topic summary; see _data/member_projects.yml for the
-      review source. The title is descriptive.
+    summary: The thesis concerns machine-learning methods for energy-load forecasting.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
     review_needed: false
     reviewed_on: "2026-11-01"
   - id: member-uzay-eskikoy
@@ -1736,11 +1744,9 @@ projects:
     url: "/teaching/projects/member-sieds-lykles/"
     member_id: sieds-lykles
     student: Sieds Lykles
-    summary: The thesis studies learned models for sampling molecular configurations.
-      It examines sampling corrections, replica exchange, and the ability of trained
-      models to generalize across state-space regions and molecular systems.
+    summary: The thesis concerns learned models for molecular sampling.
     co_supervisors: Othonas A. Moultos
-    source_note: Final thesis title page, October 2026.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
   - id: member-mirte-van-loenen
     category: master-thesis-projects
     title: Parameter Optimization for Quantum Annealing
@@ -1760,7 +1766,7 @@ projects:
     supervisors: Matthias Möller
   - id: member-amelia-bartelink
     category: master-thesis-projects
-    title: Physics-informed learning on perforated domains
+    title: Physics-informed learning for PDEs
     institution: Delft University of Technology
     status: ongoing
     status_checked_on: "2026-11-28"
@@ -1768,13 +1774,13 @@ projects:
     url: /teaching/projects/member-amelia-bartelink/
     member_id: amelia-bartelink
     student: Amelia Bartelink
-    summary: The project investigates physics-informed formulations for differential equations on perforated domains, motivated by offshore-wind flow simulations. It explores how geometry, boundary conditions, and solution regularity affect the choice of loss formulation.
+    summary: The project concerns physics-informed learning for partial differential equations.
     supervisors: Alexander Heinlein
-    source_note: Descriptive topic title; see _data/member_projects.yml for the review source.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
     reviewed_on: "2026-11-28"
   - id: member-kaylee-directo
     category: master-thesis-projects
-    title: Robust solvers for variable-coefficient Poisson problems
+    title: Numerical methods for computational fluid dynamics
     institution: Delft University of Technology
     status: ongoing
     status_checked_on: "2026-11-28"
@@ -1782,11 +1788,11 @@ projects:
     url: /teaching/projects/member-kaylee-directo/
     member_id: kaylee-directo
     student: Kaylee Directo
-    summary: The project studies efficient iterative solvers for variable-coefficient Poisson equations arising in two-phase computational fluid dynamics. It focuses on robustness to coefficient variation and the use of multigrid and preconditioning.
+    summary: The project concerns numerical methods for computational fluid dynamics, in collaboration with NRG.
     supervisors: Alexander Heinlein
     collaboration: NRG
     co_supervisors: Edo Frederix (NRG)
-    source_note: Descriptive topic title from supervision notes; NRG collaboration and co-supervisor Edo Frederix confirmed by Alexander on November 28, 2026.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
     reviewed_on: "2026-11-28"
   - id: member-giovanni-matarazzo
     category: master-thesis-projects
@@ -1827,7 +1833,7 @@ projects:
     url: /teaching/projects/member-daan-gruntjes/
     member_id: daan-gruntjes
     student: Daan Gruntjes
-    summary: The project investigates how operator learning can be combined with domain decomposition to develop scalable iterative solvers. It explores learned local solvers and their coupling with global coarse corrections.
+    summary: The project concerns domain decomposition and operator learning.
     supervisors: Alexander Heinlein
-    source_note: Descriptive topic title and summary from the November 18, 2026 supervision meeting; proposed directions, without unpublished results or a fixed final scope.
+    source_note: Public overview limited to the broad project area; unreleased methods, data, results, and plans are omitted.
     reviewed_on: "2026-11-28"

@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Neural networks-based surrogate for solving non-linear wafer deformation"
+title: "Neural-network surrogates for nonlinear wafer deformation"
 description: "Master’s thesis project"
 permalink: "/teaching/projects/master-thesis-projects-46-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation/"
 nav: false

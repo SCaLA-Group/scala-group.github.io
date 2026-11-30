@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Tyren Koning
-description: "Master’s thesis project. Discrete PINNs for hysteresis-aware prediction"
+description: "Neural-network surrogates for nonlinear wafer deformation"
 permalink: /people/tyren-koning/
 nav: false
 member_id: tyren-koning

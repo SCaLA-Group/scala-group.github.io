@@ -2,16 +2,7 @@
 
 ## Project-description review
 
-Six descriptions previously flagged for wording review have been checked against their sources. Their `review_needed` flags are now false, with `reviewed_on` and `review_source` recorded in `_data/member_projects.yml`. Shared teaching records were updated where applicable.
-
-- Thai Ha Bui: retained the influence-estimation topic, shortened the description and omitted unpublished results and assessment.
-- Ruben Dortland: checked the later 22 October note and clarified probabilistic net-load forecasting, covariates and architecture comparisons. No results, dataset details or defence planning are published.
-- Uzay Eskiköy: retained only Darcy-flow implementation, the scope established by the available note. The title remains descriptive; a registered thesis title is not known.
-- Shivang Sachar: checked the broad solver/power-systems topic against the public personal-site announcement. Confidential technical meeting material was not used.
-- Amirreza (Pouyan) Sadat Madani: checked the 27 October note and clarified geometry-aware surrogate modelling for perforated monopile design. Internal agreement, evaluation and preliminary experiment details were omitted.
-- Ksenia Slepova: tightened the description to PDE-based denoising and segmentation, supported by the published image-processing paper. The broader earlier MRI/learned-model wording was not carried forward without stronger public evidence.
-
-This is a source-based editorial review. It does not certify unknown formal thesis titles or imply that the students approved the wording.
+This historical editorial review is superseded by the confidentiality review of November 29, 2026. Public-facing descriptions now use public sources or broad owner-provided project information. Private discussion references and unreleased technical specifics are omitted from repository data and documentation. The public project proposals and publisher/institutional records remain the sources for fuller descriptions.
 
 ## Member information
 

@@ -1,7 +1,12 @@
 {% assign member = site.data.people | where: 'id', page.member_id | first %}
 {% assign profile = site.data.member_profiles[page.member_id] %}
 {% assign profile_urls = profile.links | map: 'url' %}
-<section class="scala-profile-hero" aria-label="Member profile">
+{% assign contact_email = null %}
+{% if member.category != 'alumni' %}{% assign contact_email = member.email %}{% endif %}
+<section
+  class="scala-profile-hero{% if member.category == 'alumni' %} scala-profile-hero--alumni{% endif %}{% unless member.photo %} scala-profile-hero--initials{% endunless %}"
+  aria-label="Member profile"
+>
   {% if member.photo %}
     <img
       class="scala-portrait scala-portrait-profile"
@@ -17,24 +22,28 @@
   <div class="scala-profile-introduction">
     {% if member.category == 'alumni' %}
       {% assign alumni_project = site.data.member_projects[member.id] %}
-      <p class="scala-role">{{ alumni_project.kind | default: member.role | escape }}</p>
+      <p class="scala-role">Former member · {{ alumni_project.kind | default: member.role | remove: ' project' | escape }}</p>
+    {% else %}
+      <p class="scala-role">{{ member.role | escape }}</p>
     {% endif %}
-    {% if member.department or member.university %}
-      <p class="scala-profile-affiliation">
-        {% if member.department -%}
-          {{- member.department | escape -}}
-          <br>
-        {% endif -%}
-        {{- member.university | escape }}
-      </p>
+    {% if member.category != 'alumni' %}
+      {% if member.department or member.university %}
+        <p class="scala-profile-affiliation">
+          {% if member.department -%}
+            {{- member.department | escape -}}
+            <br>
+          {% endif -%}
+          {{- member.university | escape }}
+        </p>
+      {% endif %}
     {% endif %}
-    {% if member.note %}
+    {% if member.note and member.category != 'alumni' %}
       <p>{{ member.note | escape }}</p>
     {% endif %}
-    {% if member.email or profile.links.size > 0 or member.website %}
+    {% if contact_email or profile.links.size > 0 or member.website %}
       <nav class="scala-profile-links" aria-label="Contact and academic profiles">
-        {% if member.email -%}
-          <a href="mailto:{{ member.email }}">Email</a>
+        {% if contact_email -%}
+          <a href="mailto:{{ contact_email }}">Email</a>
         {%- endif %}
         {% for link in profile.links -%}
           <a href="{{ link.url }}">{{ link.label | escape }}</a>

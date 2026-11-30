@@ -89,7 +89,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
       <p class="scala-eyebrow" id="home-talks"><a href="{{ '/talks/' | relative_url }}">Talks &amp; seminars</a></p>
       {% for item in site.data.homepage.talks limit:1 %}
         <article class="scala-work-item scala-home-talk">
-          <p class="scala-home-meta">{{ item.venue | escape }} <span aria-hidden="true">/</span> {{ item.date_label | escape }}</p>
+          <p class="scala-home-meta">{% if item.venue_url %}<a href="{{ item.venue_url | escape }}">{{ item.venue | escape }}</a>{% else %}{{ item.venue | escape }}{% endif %} <span aria-hidden="true">/</span> {{ item.date_label | escape }}</p>
           <h3><a href="{{ '/talks/' | relative_url }}#{{ item.key | uri_escape }}">{{ item.title }}</a></h3>
           <p class="scala-home-authors">{{ item.authors }}</p>
         </article>

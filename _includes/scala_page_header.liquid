@@ -1,9 +1,9 @@
 {% include scala_navigation_context.liquid %}
 {% capture header_controls %}
-  {% if page.bibliography_page and site.bib_search %}
+  {% if page.bibliography_page and site.bib_search and page.research_topic != true %}
     <div class="scala-bib-search">
       {% assign search_hint = 'Search by title, name, venue, or year' %}
-      {% if page.permalink == '/publications/' %}{% assign search_hint = 'Search by title, name, venue, year, or status' %}{% endif %}
+      {% if page.permalink == '/publications/' or page.publication_topic %}{% assign search_hint = 'Search by title, name, venue, year, or status' %}{% endif %}
       {% if page.permalink == '/talks/' %}{% assign search_hint = 'Search by title, name, venue, year, or type' %}{% endif %}
       <label for="bibsearch" class="scala-search-label">{{ search_hint }}</label>
       {% capture bibliography_search %}{% include bib_search.liquid %}{% endcapture %}

@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
       const group = document.createElement("details");
       group.className = "scala-year-group";
-      group.open = index === 0;
+      group.open = list.hasAttribute("data-open-all-years") || index === 0;
       group.dataset.defaultOpen = String(group.open);
       const summary = document.createElement("summary");
       const count = document.createElement("span");

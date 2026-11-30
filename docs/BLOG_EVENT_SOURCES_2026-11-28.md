@@ -12,7 +12,7 @@ Prepared November 28, 2026. The three reports use the event's final day as their
 
 ## ELLIS Delft symposium, November 19
 
-[TU Delft's official event program](https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026) confirms the date, Aula venue, keynote, scientific talks, thesis-prize session, poster fair, and panel theme. The internal organizing note `ellis-symposium.md` confirms Alexander and Julia as co-organizers on behalf of ELLIS Unit Delft. Julia's display spelling, **Olkhovskaya**, follows [ELLIS Delft's people page](https://www.tudelft.nl/en/ellis-delft-unit/people). Only that broad organizing role was used from the private planning record; no correspondence, candidate invitations, or internal logistics were published.
+[TU Delft's official event program](https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026) confirms the date, Aula venue, keynote, scientific talks, thesis-prize session, poster fair, and panel theme. The co-organizer role follows the owner-provided event information. Julia's display spelling, **Olkhovskaya**, follows [ELLIS Delft's people page](https://www.tudelft.nl/en/ellis-delft-unit/people). Only that broad organizing role was used from the private planning record; no correspondence, candidate invitations, or internal logistics were published.
 
 Giacomo Bottacini's and Arturo De Marinis's poster topics follow the [public poster list](https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026). The post describes their listings rather than inventing attendance numbers, prize winners, or a thesis-award outcome.
 

@@ -219,6 +219,26 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - .private-audit/
+  # Retired image drafts and unused third-party assets are kept out of public output.
+  - assets/img/research/coarse-space-interface-cumaru-fig2a.svg
+  - assets/img/research/coarse-space-interface-cumaru-fig2b.svg
+  - assets/img/research/epidemic-surrogate-training-schmidt-fig7.jpg
+  - assets/img/research/local-networks-schematic.svg
+  - assets/img/research/multiphysics-editorial-v2.jpg
+  - assets/img/research/multiphysics-illustration.svg
+  - assets/img/research/multiscale-heterogeneity.png
+  - assets/img/research/neural-operator-ehlers-fig5.svg
+  - assets/img/research/scalable-solvers-editorial-v2.jpg
+  - assets/img/research/scalable-solvers-illustration.svg
+  - assets/img/research/scientific-machine-learning-editorial-v2.jpg
+  - assets/img/research/scientific-machine-learning-illustration.svg
+  - assets/img/research/software-feddlib.svg
+  - assets/img/research/software-frosch.svg
+  - assets/img/research/software-ngsolve.svg
+  - assets/img/research/software-overview.svg
+  - assets/img/research/software-trilinos.svg
+  - assets/img/software/feddlib-artery.jpg
   - assets/img/research/fbkan-architecture.png
   - test/
   - "IMG_5609 2.jpg"
@@ -448,6 +468,7 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    url_label,
     talk_type,
     video,
     website,

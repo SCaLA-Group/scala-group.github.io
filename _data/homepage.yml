@@ -16,6 +16,7 @@ publications:
     month: Nov
 talks:
   - venue: BIRS workshop
+    venue_url: https://www.birs.ca/events/2026/5-day-workshops/26w5643
     date_label: Nov 10, 2026
     key: Heinlein:2026:BIRS:ALN
     title: Adaptivity and Localization in Neural Network-Based Discretizations of Space-Time

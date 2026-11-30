@@ -3,23 +3,21 @@
   description: Multiscale coarse spaces help solvers handle strongly heterogeneous
     materials. We develop algebraic constructions that capture fine-scale structure
     while keeping the coarse problem small.
-  image: "/assets/img/research/multiscale-heterogeneity.png"
-  width: 880
-  height: 730
-  alt: A three-dimensional coefficient field with layered heterogeneity, used to test
-    multiscale Schwarz solvers.
+  image: /assets/img/research/method-domain-decomposition.svg
+  width: 600
+  height: 320
+  alt: Method schematic of overlapping local subproblems and a global coarse correction.
   url: "/people/filipe-antonio-cumaru-silva-alves/"
   link_label: Explore the project
-  credit: Cumaru et al., Fig. 12a
-  source: https://arxiv.org/html/2610.16359v1#S5.F12
-  source_image: https://arxiv.org/html/2610.16359v1/figures/geostatistical-layered.png
-  license: CC BY 4.0
-  license_url: https://creativecommons.org/licenses/by/4.0/
+  credit: Method schematic
+  source: /assets/img/research/method-domain-decomposition.svg
+  source_internal: true
+  origin: original
   kind: research
 - title: "FROSch: scalable Schwarz solvers"
   description: FROSch provides overlapping Schwarz preconditioners for parallel simulations.
-    It is part of Trilinos and is used to solve large systems arising from partial
-    differential equations.
+    We make major contributions to its development within Trilinos, supporting the
+    solution of large systems arising from partial differential equations.
   image: "/assets/img/software/frosch-logo.png"
   width: 2200
   height: 2200
@@ -82,8 +80,8 @@
   kind: research
 - title: "Trilinos: scientific computing at scale"
   description: Trilinos is a collection of libraries for large-scale scientific computing.
-    It includes linear algebra, solvers, and discretization tools for modern computing
-    architectures.
+    We are closely involved in its software development and community, including
+    through FROSch.
   image: "/assets/img/software/trilinos-logo.png"
   width: 1920
   height: 849
@@ -107,7 +105,7 @@
   height: 574
   alt: Published schematic showing four overlapping subdomains and a smooth partition-of-unity
     function used to localize the neural networks in FBPINNs and FBKANs.
-  url: "/software/#finite-basis-networks"
+  url: "/research/topics/domain-decomposed-learning/"
   link_label: Explore the methods
   credit: Howard et al., Fig. 3
   source: https://doi.org/10.1007/s10444-026-10376-7
@@ -117,8 +115,8 @@
   kind: research
 - title: "NGSolve: flexible finite elements"
   description: NGSolve combines high-order finite elements with a Python interface. Users
-    can define geometries, generate meshes, and set up solvers for multiphysics
-    problems.
+    can define geometries and implement solution algorithms. We use it in research
+    and teaching and have made smaller software contributions.
   image: "/assets/img/software/ngsolve-logo.png"
   width: 318
   height: 270

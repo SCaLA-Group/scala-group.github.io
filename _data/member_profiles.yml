@@ -18,7 +18,7 @@ alexander-heinlein:
     - label: Google Scholar
       url: https://scholar.google.com/citations?user=Pb5ZhSIAAAAJ
     - label: ResearchGate
-      url: https://www.researchgate.net/profile/Alexander_Heinlein/
+      url: https://www.researchgate.net/profile/Alexander-Heinlein
     - label: GitHub
       url: https://github.com/searhein
     - label: LinkedIn
@@ -187,9 +187,8 @@ giacomo-bottacini:
     - label: MOX profile
       url: https://mox.polimi.it/people/people-details/?id_staff=100124
   biography:
-    - Giacomo is a visiting PhD researcher from Politecnico di Milano. His research
-      connects computational learning with numerical methods, including Bayesian inversion
-      using normalizing flows and variational autoencoders.
+    - Giacomo is a visiting PhD researcher from Politecnico di Milano. His research includes
+      Bayesian inversion using normalizing flows and variational autoencoders.
   research_interests:
     - Bayesian inverse problems
     - Normalizing flows and generative models
@@ -198,6 +197,7 @@ giacomo-bottacini:
 tomas-medricky:
   sources:
     - https://openmechanics.fsv.cvut.cz/people/Tomas-Medricky
+    - https://bilakniha.cvut.cz/en/katedra11132.html
     - https://pub.orcid.org/v3.0/0000-0002-5834-3626/person
   links:
     - label: CTU profile
@@ -225,7 +225,7 @@ arturo-de-marinis:
       url: https://orcid.org/0009-0004-4250-1054
   biography:
     - Arturo’s published work studies neural ordinary differential equations, including
-      their approximation properties, stability and contractivity. His SCaLA research
+      their approximation properties, stability, and contractivity. His SCaLA research
       project is part of FAB4FUTURE.
   research_interests:
     - Neural ordinary differential equations
@@ -234,19 +234,22 @@ arturo-de-marinis:
   checked: "2026-11-01"
 ksenia-slepova:
   sources:
+    - https://research.tudelft.nl/en/persons/k-slepova
     - https://doi.org/10.1007/978-3-032-22221-3_57
   links:
+    - label: TU Delft research profile
+      url: https://research.tudelft.nl/en/persons/k-slepova
     - label: ORCID
       url: https://orcid.org/0009-0009-8843-202X
   biography:
     - Ksenia studies numerical methods for image processing. Her published research
-      combines image formation, nonlinear-diffusion filtering and segmentation in a
+      combines image formation, nonlinear-diffusion filtering, and segmentation in a
       multistage PDE-based approach.
   research_interests:
     - PDE-based image processing
     - Denoising and segmentation
     - Numerical methods for imaging
-  checked: "2026-11-01"
+  checked: "2026-11-29"
 sahir-sujahudeen:
   sources:
     - https://pub.orcid.org/v3.0/0009-0001-6429-1797/person
@@ -267,3 +270,13 @@ thai-ha-bui:
     - label: LinkedIn
       url: https://www.linkedin.com/in/thai-ha-bui
   checked: "2026-11-01"
+shreyas-kalvankar:
+  checked: "2026-11-29"
+  sources:
+    - https://obi-wan-shinobi.github.io/
+    - https://repository.tudelft.nl/person/Person_5a23903d-5340-4fbf-86d4-41818c0db44d
+  links:
+    - label: Personal website
+      url: https://obi-wan-shinobi.github.io/
+  publication_keys:
+    - Kalvankar:2026:SBE

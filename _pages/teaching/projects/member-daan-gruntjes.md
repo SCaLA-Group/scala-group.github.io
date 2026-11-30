@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Domain decomposition and operator learning
+title: "Domain decomposition and operator learning"
 description: Master’s thesis project
 permalink: /teaching/projects/member-daan-gruntjes/
 nav: false

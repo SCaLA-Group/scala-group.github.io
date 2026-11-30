@@ -4,16 +4,23 @@ Reviewed on November 28, 2026. Added 22 concise summaries to the 26 records iden
 
 The Bosch topic list had already been recovered from its original Markdown body during the preceding audit. No availability was newly confirmed with any partner.
 
+## Felix Daxecker: online recheck, November 29, 2026
+
+Reopened Alexander’s public [project listing](https://searhein.github.io/master_thesis_projects/) and its [original Markdown record](https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/28-machine-learning-for-monopile-hydrodynamics-part3.markdown). These confirm the title, student, and supervisors, but the project-description and thesis fields are empty and the Markdown body contains no description. The JavaScript-enabled TU Delft Repository name search for `Daxecker` returned no records. Broader searches for perforated monopiles and turbulent-flow surrogates did not establish a matching thesis by Felix. A potentially related 2026 record, _Neural Operators for Three-Dimensional Turbulent Flows_, belongs to J.J. Platenburg and was rejected as a source for Felix’s project. The summary remains empty; no thesis results or methods were inferred from another student’s work.
+
+## Felix Daxecker: resolved from the local final thesis
+
+Following Alexander’s clarification to search this computer, located the final thesis in Downloads and the completed-thesis archive. Both copies are byte-identical. Verified the title, author, July 2024 date, supervisors, and abstract on page iii. Added a concise summary about surrogate predictions of time-averaged turbulent kinetic energy and hydrodynamic forces around perforated monopiles for preliminary offshore wind turbine foundation design. No confidentiality or embargo notice was found in the text scan. The thesis PDF itself has not been added as a public download. The preceding online-only search result is historical; this record no longer has a summary gap.
+
 ## Still without summaries
 
-These four records remain empty. No fuller matching description was found in the available project pages, targeted public searches, or Tolaria searches. The Sioux link now lists general Mathware internships and does not provide the optical-calibration assignment. Titles alone were not expanded into invented project descriptions.
+These three records remain empty. No fuller matching description was found in the available project pages, targeted public searches, or Tolaria searches. The Sioux link now lists general Mathware internships and does not provide the optical-calibration assignment. Titles alone were not expanded into invented project descriptions.
 
-| Project                                                                                                                                                                                                  | Student        | Reason                                                           |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------------------------------------------------------------- |
-| [Machine-Learning Surrogate Models for CFD - Predicting Turbulence in the Wake of Perforated Monopiles](/teaching/projects/master-thesis-projects-28-machine-learning-for-monopile-hydrodynamics-part3/) | Felix Daxecker | No matching thesis abstract or project-description text located. |
-| [Physics-Informed Machine Learning for Optical System Calibration](/teaching/projects/master-thesis-projects-57-physics-informed-ml-optical-system-calibration/)                                         | —              | The linked Sioux page has no assignment-specific description.    |
-| [Dimensionsreduktion mit Autoencodern basierend auf Convolutional Neuronal Networks und Principal Component Analysis](/teaching/projects/bachelor-thesis-projects-1-dimension-reduction-autoencoder/)    | Daniel Sperber | No matching thesis abstract or project-description text located. |
-| [Physics-Informed Machine Learning for Optical System Calibration](/teaching/projects/internships-3-physics-informed-ml-optical-system-calibration/)                                                     | —              | The linked Sioux page has no assignment-specific description.    |
+| Project                                                                                                                                                                                               | Student        | Reason                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------------------------------------------------------------- |
+| [Physics-Informed Machine Learning for Optical System Calibration](/teaching/projects/master-thesis-projects-57-physics-informed-ml-optical-system-calibration/)                                      | —              | The linked Sioux page has no assignment-specific description.    |
+| [Dimensionsreduktion mit Autoencodern basierend auf Convolutional Neuronal Networks und Principal Component Analysis](/teaching/projects/bachelor-thesis-projects-1-dimension-reduction-autoencoder/) | Daniel Sperber | No matching thesis abstract or project-description text located. |
+| [Physics-Informed Machine Learning for Optical System Calibration](/teaching/projects/internships-3-physics-informed-ml-optical-system-calibration/)                                                  | —              | The linked Sioux page has no assignment-specific description.    |
 
 ## Summaries added
 

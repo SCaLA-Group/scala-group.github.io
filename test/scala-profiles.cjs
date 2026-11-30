@@ -35,6 +35,16 @@ const data = JSON.parse(
       const response = await page.goto(`${base}/people/${member.id}/`);
       assert.equal(response.status(), 200, member.id);
       assert.equal(await page.locator(".scala-profile-hero").count(), 1);
+      const role = await page.locator(".scala-profile-introduction .scala-role").innerText();
+      assert.ok(role.includes(member.category === "alumni" ? "Former member" : member.role), `Profile role: ${member.id}`);
+      if (member.category === "alumni") {
+        assert.equal(await page.locator(".scala-profile-affiliation").count(), 0);
+        assert.equal(await page.locator('.scala-profile-links a[href^="mailto:"]').count(), 0, "No unmaintained alumni email");
+      }
+      if (!member.photo) {
+        const avatar = await page.locator(".scala-avatar-profile").boundingBox();
+        assert.ok(avatar.height <= 72 && avatar.width <= 72, `Compact initials: ${member.id}`);
+      }
       if (member.photo) {
         const portrait = page.locator(".scala-profile-hero img[data-portrait-initials]");
         assert.equal(await portrait.count(), 1, `Portrait present: ${member.id}`);
@@ -52,7 +62,7 @@ const data = JSON.parse(
       const schema = await page.locator('script[type="application/ld+json"]').evaluateAll((nodes) => nodes.map((n) => JSON.parse(n.textContent)));
       const profile = schema.find((s) => s["@type"] === "ProfilePage");
       assert.equal(profile.mainEntity.name, member.name);
-      if (!member.university) assert.equal(profile.mainEntity.affiliation, undefined, member.id);
+      if (!member.university || member.category === "alumni") assert.equal(profile.mainEntity.affiliation, undefined, member.id);
       for (const link of data.profiles[member.id]?.links || []) {
         assert.equal(
           await page

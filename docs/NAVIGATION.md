@@ -37,3 +37,13 @@ The bar is sticky below `#navbar`. A ResizeObserver maintains CSS variables for 
 ## Capitalization
 
 Site-authored page titles, section headings and navigation labels use sentence case, with an initial capital. Personal names, official course/project names and original publication, thesis and talk titles retain their source spelling. Blog tag display names live in `_data/tag_labels.yml`, preserving names such as GAMM, SciML and FROSch without changing tag keys or archive URLs.
+
+## Research structure and publication topics, November 29, 2026
+
+Research uses **Research directions → Software → Research projects**, preserving `/research/`, `/software/`, and `/projects/`. The directions page keeps `title: Research` for the short main-menu label and sets `display_title: Research directions` for its heading. Display titles are resolved by the shared navigation context; other pages keep their normal title. Project detail breadcrumbs and related links use the Research projects label consistently.
+
+Research topics and applications have dedicated pages within Research, with introductions and complete Related publications lists. Their search stays within that topic, and all matching years open initially. The main Publications and Talks listings retain year navigation and their latest-year default. FROSch has a dedicated Software page.
+
+### Research-topic pages
+
+Research-topic pages live under `/research/topics/<id>/`, with Research active and the Research directions submenu selected. Their breadcrumb is Home → Research → Topic. The dedicated FROSch page is `/software/frosch/`, with Home → Research → Software → FROSch and Software selected. Short topic text precedes a Related publications section with a search field; the sticky submenu keeps Research navigation rather than switching to bibliography years. Existing `/publications/topics/<id>/` URLs redirect to the canonical topic URLs. The main Publications and Talks pages keep their year submenus.

@@ -23,7 +23,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
       .filter({ has: page.getByRole("heading", { name: "FBPINNs and FBKANs", exact: true, includeHidden: true }) });
     assert.equal(await finiteBasis.count(), 1);
     assert.match(await finiteBasis.locator("img").getAttribute("src"), /finite-basis-overlap-window-functions\.jpeg$/);
-    assert.equal(await finiteBasis.locator(".scala-gallery-action").getAttribute("href"), "/al-folio/software/#finite-basis-networks");
+    assert.equal(await finiteBasis.locator(".scala-gallery-action").getAttribute("href"), "/al-folio/research/topics/domain-decomposed-learning/");
     assert.equal(await gallery.locator('[data-gallery-kind="event"]').count(), 0);
     const slides = gallery.locator('[data-gallery-kind="software"]');
     for (const [index, name] of ["FROSch", "Trilinos", "NGSolve"].entries()) {

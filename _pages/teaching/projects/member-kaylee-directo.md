@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Robust solvers for variable-coefficient Poisson problems
+title: "Numerical methods for computational fluid dynamics"
 description: Master’s thesis project
 permalink: /teaching/projects/member-kaylee-directo/
 nav: false

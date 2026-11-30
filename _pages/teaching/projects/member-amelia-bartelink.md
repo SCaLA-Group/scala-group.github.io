@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Physics-informed learning on perforated domains
+title: "Physics-informed learning for PDEs"
 description: Master’s thesis project
 permalink: /teaching/projects/member-amelia-bartelink/
 nav: false

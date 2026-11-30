@@ -1,0 +1,34 @@
+{%- assign linked_author = include.author -%}
+{%- assign author_last_name = linked_author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+{%- assign author_last_html = linked_author.last | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
+{%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+{%- assign coauthor_url = null -%}
+{%- for coauthor in site.data.coauthors[clean_last_name] -%}
+  {%- if coauthor.firstname contains linked_author.first -%}
+    {%- assign coauthor_url = coauthor.url -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- capture author_full_name -%}{{ linked_author.first }} {{ author_last_name }}{%- endcapture -%}
+{%- assign member_author = site.data.people | where: 'name', author_full_name | first -%}
+{%- unless member_author -%}
+  {%- for profile_pair in site.data.member_profiles -%}
+    {%- if profile_pair[1].publication_names contains author_full_name -%}
+      {%- assign member_author = site.data.people | where: 'id', profile_pair[0] | first -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- if member_author -%}
+  {%- assign coauthor_url = member_author.profile_url | relative_url -%}
+{%- endif -%}
+{%- assign author_is_self = false -%}
+{%- if site.scholar.last_name contains author_last_name and site.scholar.first_name contains linked_author.first -%}
+  {%- assign author_is_self = true -%}
+{%- endif -%}
+{%- if author_is_self -%}<em>{%- endif -%}
+{%- if coauthor_url and coauthor_url != '' -%}<a href="{{ coauthor_url | escape }}">{%- endif -%}
+{{- linked_author.first | escape }}
+{{ author_last_html -}}
+{%- if coauthor_url and coauthor_url != '' -%}</a>{%- endif -%}
+{%- if author_is_self -%}</em>{%- endif -%}

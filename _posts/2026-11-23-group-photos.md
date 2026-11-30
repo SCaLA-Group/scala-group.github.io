@@ -6,7 +6,7 @@ last_modified_at: 2026-11-28
 permalink: /blog/2026/group-photos/
 description: We met for a group photo session on the TU Delft campus on November 23, 2026.
 thumbnail: /assets/img/group/scala-group-tu-delft-2026-11-23.jpg
-photo_reuse_basis: Photos supplied by Alexander Heinlein for this post; photographer and public license unconfirmed
+photo_reuse_basis: Use on the group website confirmed by Alexander Heinlein on November 29, 2026; no public license asserted
 categories: Community
 tags: community tudelft photos
 author: Alexander Heinlein

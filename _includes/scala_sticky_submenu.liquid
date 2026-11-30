@@ -1,6 +1,6 @@
 <div class="scala-sticky-submenu">
   <div class="container scala-submenu-inner">
-    {% if page.bibliography_page %}
+    {% if page.bibliography_page and page.research_topic != true %}
       <nav class="scala-section-nav scala-year-nav" aria-label="{{ page.title | capitalize }} years" data-bibliography-year-nav>
         <a href="#bibliography-list">Browse by year</a>
       </nav>

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Thai Ha Bui
-description: "Master’s thesis project. Influence estimation in reinforcement learning"
+description: "Influence estimation in reinforcement learning"
 permalink: /people/thai-ha-bui/
 nav: false
 member_id: thai-ha-bui

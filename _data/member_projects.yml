@@ -34,27 +34,26 @@ gonzalo-bonilla-moreno:
   link_label: Thesis project
 giacomo-bottacini:
   kind: Visiting research project
-  title: Bayesian inversion and generative modeling
-  summary: Giacomo’s research includes Bayesian inverse problems and generative modeling
-    with normalizing flows and variational autoencoders. His work with Andrea Manzoni
-    and Matteo Torzoni includes neural Markov chain Monte Carlo methods for Bayesian
-    inversion.
+  title: Research visit at TU Delft
+  summary: Giacomo is visiting from Politecnico di Milano. His research interests include surrogate modeling and inverse problems.
   title_is_descriptive: true
   source_url: https://mox.polimi.it/people/people-details/?id_staff=100124
+
+  reviewed_on: "2026-11-29"
+  source_note: Public background and visit information only; unreleased visiting-project directions are omitted.
   links:
-    - label: Related research
-      url: https://arxiv.org/abs/2602.19597
+    - label: Related research area
+      url: /research/topics/surrogate-modeling/
   link_label: Research project
 thai-ha-bui:
   teaching_project_id: member-thai-ha-bui
   kind: Master’s thesis project
   title_is_descriptive: true
   review_needed: false
-  source_note: Reviewed against supervision notes; topic only, without numerical results
-    or assessment.
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
   link_label: Thesis project
   reviewed_on: "2026-11-01"
-  review_source: 2026-09-28-meeting-with-thai-ha-bui-and-terry-zhang.md
+
 ezra-cerpac:
   teaching_project_id: master-thesis-projects-25-nn-convergence-acceleration
   kind: Master’s thesis project
@@ -104,11 +103,10 @@ ruben-dortland:
   kind: Master’s thesis project
   title_is_descriptive: true
   review_needed: false
-  source_note: Reviewed against the later supervision note; topic only, without results
-    or defence planning.
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
   link_label: Thesis project
   reviewed_on: "2026-11-01"
-  review_source: 2026-10-22-meeting-with-ruben-dortland-and-sander-schrijver.md
+
 aidan-engelhard:
   teaching_project_id: master-thesis-projects-54-ice-sheet-surrogate-modeling-copy
   kind: Master’s thesis project
@@ -127,9 +125,6 @@ elena-gijon-ruiz:
   kind: Master’s thesis project
   source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/59-machine-learning-wafer-alignment.md
   collaboration: ASML
-  links:
-    - label: Project description
-      url: https://mare.ewi.tudelft.nl/project/3769
   link_label: Thesis project
 karel-gimbergh:
   teaching_project_id: bachelor-thesis-projects-5-kokkos-one-level-schwarz
@@ -226,10 +221,13 @@ tyren-koning:
   teaching_project_id: master-thesis-projects-46-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation
   kind: Master’s thesis project
   source_url: https://github.com/searhein/searhein.github.io/blob/master/_teaching/msc-theses/46-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation.md
+  reviewed_on: "2026-11-29"
+
+  source_note: The description follows the public project proposal, not unpublished defense material.
   collaboration: ASML
   co_supervisors: Ozan Celik (ASML)
   links:
-    - label: Project description
+    - label: Original project proposal
       url: "/assets/pdf/thesis_projects/2025/2025-heinlein_celik-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation/2025-heinlein_celik-neural-networks-based-surrogate-solving-nonlinear-wafer-deformation-project-description.pdf"
   link_label: Thesis project
 sieds-lykles:
@@ -335,19 +333,18 @@ amirreza-pouyan-sadat-madani:
   title: Geometry-aware surrogate modeling for offshore wind
   summary: Part of RAPID-Wind, this PhD project develops geometry-aware surrogate
     models for fluid–structure problems in perforated monopile design. The research
-    connects high-fidelity numerical simulation, scientific machine learning and efficient
+    connects high-fidelity numerical simulation, scientific machine learning, and efficient
     evaluation of changing geometries.
   title_is_descriptive: true
   co_supervisors: Oriol Colomés
   review_needed: false
-  source_note: Reviewed high-level research scope against the later note; no preliminary
-    results, agreement details or internal plans included.
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
   links:
     - label: RAPID-Wind
       url: "/projects/rapid-wind/"
   link_label: Research project
   reviewed_on: "2026-11-01"
-  review_source: 2026-10-27-rapid-wind-pre-phd-agreement-meeting.md
+
 erik-sieburgh:
   teaching_project_id: master-thesis-projects-8-ddm-helmholtz-part1
   kind: Master’s thesis project
@@ -494,8 +491,8 @@ amelia-bartelink:
   teaching_project_id: member-amelia-bartelink
   kind: Master’s thesis project
   title_is_descriptive: true
-  source_note: Topic-level summary from supervision notes; descriptive title, without unpublished results.
-  review_source: 2026-11-20-meeting-with-amelia-bartelink.md
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
+
   reviewed_on: "2026-11-28"
   link_label: Thesis project
 kaylee-directo:
@@ -503,8 +500,8 @@ kaylee-directo:
   co_supervisors: Edo Frederix (NRG)
   kind: Master’s thesis project
   title_is_descriptive: true
-  source_note: Topic-level summary from supervision notes; NRG collaboration and co-supervisor Edo Frederix confirmed by Alexander on November 28, 2026.
-  review_source: 2026-11-18-meeting-with-kaylee-directo.md
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
+
   reviewed_on: "2026-11-28"
   link_label: Thesis project
 giovanni-matarazzo:
@@ -530,7 +527,7 @@ daan-gruntjes:
   teaching_project_id: member-daan-gruntjes
   kind: Master’s thesis project
   title_is_descriptive: true
-  source_note: Topic-level summary from supervision notes; descriptive title, with the research question still being refined.
-  review_source: 2026-11-18-meeting-with-daan-gruntjes.md
+  source_note: Public overview restricted to the broad project area and previously announced collaboration details.
+
   reviewed_on: "2026-11-28"
   link_label: Thesis project

@@ -1,0 +1,104 @@
+multiscale:
+  theme: scalable-solvers
+networks:
+  gallery_title: FBPINNs and FBKANs
+arterial:
+  theme: multiphysics-and-multiscale-models
+adaptive:
+  gallery_title: Adaptive points for neural PDE solvers
+frosch:
+  gallery_title: "FROSch: scalable Schwarz solvers"
+fluid-flow:
+  image: /assets/img/research/cfd-zandbergen-fig8.jpeg
+  width: 1561
+  height: 736
+  alt: Published backward-facing-step velocity fields and local CFL numbers over successive nonlinear iterations.
+  credit: Zandbergen et al., Fig. 8
+  source: https://doi.org/10.1016/j.camwa.2025.07.006
+  source_image: https://repository.tudelft.nl/file/File_dc4c88cb-9c46-49bb-89af-3d3866457953?preview=1
+  extraction: Original embedded JPEG, PDF page 13, image object 3259; unchanged pixels.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+convergence:
+  image: /assets/img/research/nonlinear-convergence-zandbergen-fig7.jpeg
+  width: 898
+  height: 745
+  alt: Published nonlinear residual curves comparing neural-network and conventional pseudo-time-step strategies.
+  credit: Zandbergen et al., Fig. 7
+  source: https://doi.org/10.1016/j.camwa.2025.07.006
+  source_image: https://repository.tudelft.nl/file/File_dc4c88cb-9c46-49bb-89af-3d3866457953?preview=1
+  extraction: Original embedded JPEG, PDF page 13, image object 3260; unchanged pixels.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+ocean-waves:
+  image: /assets/img/research/ocean-wave-reconstruction-ehlers-fig1.svg
+  width: 614
+  height: 154
+  alt: Published illustration of reconstructing ocean-wave surface elevations from sparse radar measurements.
+  credit: Ehlers et al., Fig. 1
+  source: https://arxiv.org/html/2305.11913v2#S1.F1
+  source_image: https://arxiv.org/html/2305.11913v2/graphical_abstract.svg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+epidemiology:
+  image: /assets/img/research/epidemic-compartments-schmidt-fig2.jpg
+  width: 654
+  height: 417
+  alt: Published epidemic model showing progression from susceptibility and exposure to infectious states, recovery, or death.
+  credit: Schmidt et al., Fig. 2
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12904856/#Fig2
+  source_image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6893/12904856/21f984041656/41598_2026_39431_Fig2_HTML.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+heterogeneous-materials:
+  image: /assets/img/research/multiscale-heterogeneity.png
+  width: 880
+  height: 730
+  alt: Published three-dimensional heterogeneous coefficient field with layered fine-scale variations and its original color scale.
+  credit: Cumaru et al., Fig. 12(a)
+  source: https://arxiv.org/html/2610.16359v1#S5.F12
+  source_image: https://arxiv.org/html/2610.16359v1/figures/geostatistical-layered.png
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+neural-operator:
+  theme: scientific-machine-learning
+optimization:
+  image: /assets/img/research/method-optimization.svg
+  width: 600
+  height: 320
+  alt: Method schematic of parameter updates approaching a minimum on a curved loss landscape.
+  credit: Method schematic
+  source: /assets/img/research/method-optimization.svg
+  reference_url: /publications/#Heinlein:2025:DDA
+  reference_label: Related work
+  origin: original
+preconditioning:
+  image: /assets/img/research/method-preconditioning.svg
+  width: 600
+  height: 320
+  alt: Illustrative eigenvalue spectra before and after preconditioning, shown on a shared logarithmic scale.
+  credit: Method schematic
+  source: /assets/img/research/method-preconditioning.svg
+  reference_url: /publications/#Cumaru:2026:AMF
+  reference_label: Related work
+  origin: original
+parallel:
+  image: /assets/img/research/method-parallel-computing.svg
+  width: 600
+  height: 320
+  alt: Four distributed mesh partitions assigned to separate MPI ranks, with arrows indicating neighbor communication.
+  credit: Method schematic
+  source: /assets/img/research/method-parallel-computing.svg
+  reference_url: /software/frosch/
+  reference_label: Related work
+  origin: original
+physics-informed:
+  image: /assets/img/research/method-physics-informed.svg
+  width: 600
+  height: 320
+  alt: A neural field with interior equation-residual samples and boundary-data constraints.
+  credit: Method schematic
+  source: /assets/img/research/method-physics-informed.svg
+  reference_url: /publications/#Visser:2026:PAC
+  reference_label: Related work
+  origin: original

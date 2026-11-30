@@ -1,5 +1,7 @@
 # Website image-rights audit — 25 October 2026
 
+For the current clearance findings and complete file inventory, see the [November 29 image-rights review](IMAGE_RIGHTS_REVIEW_2026-11-29.md). Earlier selections and permissions discussions below are historical provenance.
+
 Current selection policy: the official TU Delft source restriction applies only to individual profile portraits, with Alexander’s supplied portrait as an explicit exception. Following his clarification, event photographs and supplied group photos are restored. See [the current checklist](IMAGE_REUSE_CHECKLIST.md). Research figures and official software logos are retained.
 
 ## Scope and conclusion

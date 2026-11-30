@@ -4,7 +4,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const submenu = document.querySelector(".scala-sticky-submenu");
   if (navbar) {
     const updateOffsets = () => {
-      document.documentElement.style.setProperty("--scala-nav-height", `${navbar.getBoundingClientRect().height}px`);
+      const navbarHeight = `${navbar.getBoundingClientRect().height}px`;
+      document.documentElement.style.setProperty("--scala-nav-height", navbarHeight);
+      // Text resizing can change the header without firing a window resize event.
+      if (navbar.classList.contains("fixed-top")) document.body.style.paddingTop = navbarHeight;
       document.documentElement.style.setProperty("--scala-submenu-height", `${submenu?.getBoundingClientRect().height || 0}px`);
     };
     updateOffsets();
@@ -145,9 +148,16 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.querySelectorAll("[data-author-toggle]").forEach((button) => {
+    const authors = document.getElementById(button.getAttribute("aria-controls"));
+    if (!authors) return;
+    authors.hidden = true;
+    button.hidden = false;
+    button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", () => {
       const expanded = button.getAttribute("aria-expanded") !== "true";
       button.setAttribute("aria-expanded", String(expanded));
+      authors.hidden = !expanded;
+      button.setAttribute("aria-label", expanded ? "Show fewer authors" : "Show remaining authors");
       button.querySelector("[data-authors-collapsed]").hidden = expanded;
       button.querySelector("[data-authors-expanded]").hidden = !expanded;
     });

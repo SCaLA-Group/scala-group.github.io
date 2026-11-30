@@ -89,3 +89,7 @@ All seven `test/integration_*.sh` scripts are gated by `unit-tests.yml`; run the
 - `.agents/skills/al-folio-bootstrap/SKILL.md` — new-site setup workflow.
 - `.agents/skills/al-folio-v1-migration/SKILL.md` — customized-fork migration and override drift auditing.
 - `.codex/skills` and `.claude/skills` are symlinks to `.agents/skills` for agent-specific discovery.
+
+## Confidentiality for the SCaLA site
+
+Use public sources or explicitly approved public information for website descriptions. Do not publish private discussion references, partner-sensitive methods/data/results, assessments, or unreleased documents merely because they are available locally. Keep local review material in the Git-ignored `.private-audit/` directory, never in public assets or repository documentation. See [the confidentiality review](docs/CONFIDENTIALITY_REVIEW_2026-11-29.md), and run `python3 bin/check-public-content.py` before publishing content changes. Website exclusions do not protect files committed to a public GitHub repository.

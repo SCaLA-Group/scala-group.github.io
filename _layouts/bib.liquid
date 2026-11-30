@@ -75,60 +75,13 @@
       {% endif %}
 
       {%- for author in entry.author_array limit: author_array_limit -%}
-        {% assign author_is_self = false %}
-        {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
-        {%- assign author_last_html = author.last | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
-        {% if site.scholar.last_name contains author_last_name %}
-          {% if site.scholar.first_name contains author.first %}
-            {% assign author_is_self = true %}
-          {% endif %}
-        {%- endif -%}
-        {% assign coauthor_url = null %}
-        {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
-        {% if site.data.coauthors[clean_last_name] %}
-          {%- for coauthor in site.data.coauthors[clean_last_name] -%}
-            {% if coauthor.firstname contains author.first %}
-              {%- assign coauthor_url = coauthor.url -%}
-              {% break %}
-            {%- endif -%}
-          {% endfor %}
-        {%- endif -%}
-
-        {% capture author_full_name %}{{ author.first }} {{ author_last_name }}{% endcapture %}
-        {% assign author_full_name = author_full_name | strip %}
-        {% assign member_author = site.data.people | where: 'name', author_full_name | first %}
-        {% unless member_author %}
-          {% for profile_pair in site.data.member_profiles %}
-            {% if profile_pair[1].publication_names contains author_full_name %}
-              {% assign member_author = site.data.people | where: 'id', profile_pair[0] | first %}
-              {% break %}
-            {% endif %}
-          {% endfor %}
-        {% endunless %}
-        {% if member_author %}{% assign coauthor_url = member_author.profile_url | relative_url %}{% endif %}
-
         {%- if forloop.length > 1 -%}
           {% if forloop.first == false -%}
             {%- if forloop.length > 2 %}, {% elsif forloop.length == 2 %}  {% endif %}
           {%- endif %}
           {%- if forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {% endif %}
-        {%- if author_is_self -%}
-          <em>
-            {{- author.first }}
-            {{ author_last_html -}}
-          </em>
-        {%- else -%}
-          {%- if coauthor_url -%}
-            <a href="{{ coauthor_url }}">
-              {{- author.first }}
-              {{ author_last_html -}}
-            </a>
-          {%- else -%}
-            {{- author.first }}
-            {{ author_last_html -}}
-          {% endif %}
-        {%- endif -%}
+        {%- include bibliography_author.liquid author=author -%}
       {% endfor %}
       {%- assign more_authors = author_array_size | minus: author_array_limit -%}
 
@@ -137,24 +90,24 @@
         {%- if more_authors > 1 -%}
           {% assign more_authors_hide = more_authors_hide | append: 's' %}
         {%- endif -%}
-        {% assign more_authors_show = '' %}
-        {%- for author in entry.author_array offset: author_array_limit -%}
-          {% assign more_authors_show = more_authors_show | append: author.first | append: ' ' | append: author.last %}
-          {% unless forloop.last %}
-            {% assign more_authors_show = more_authors_show | append: ', ' %}
-          {% endunless %}
-        {%- endfor -%}
-        {%- assign more_authors_show = more_authors_show | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
-        , and
+        <span id="authors-{{ entry.key | escape }}" data-authors-extra>
+          {%- for author in entry.author_array offset: author_array_limit -%}
+            , {% if forloop.last %}and {% endif %}
+            {%- include bibliography_author.liquid author=author -%}
+          {%- endfor -%}
+        </span>
+        {%- comment -%}Keep the collapsed comma attached to the preceding author.{%- endcomment -%}
         <button
           type="button"
           class="more-authors"
+          hidden
           data-author-toggle
+          aria-controls="authors-{{ entry.key | escape }}"
           aria-expanded="false"
           aria-label="Show remaining authors for {{ entry.title | strip_html | escape }}"
         >
-          <span data-authors-collapsed>{{ more_authors_hide }}</span>
-          <span data-authors-expanded hidden>{{ more_authors_show }}</span>
+          <span data-authors-collapsed>, and {{ more_authors_hide }}</span>
+          <span data-authors-expanded hidden> (Show fewer)</span>
         </button>
       {% endif %}
       {% if entry.annotation %}
@@ -269,7 +222,7 @@
         <a href="{{ entry.preprint }}" class="btn btn-sm z-depth-0">Preprint</a>
       {% endif %}
       {% if entry.url and entry.url != blank %}
-        <a href="{{ entry.url }}" class="btn btn-sm z-depth-0">URL</a>
+        <a href="{{ entry.url }}" class="btn btn-sm z-depth-0">{{ entry.url_label | default: 'URL' | escape }}</a>
       {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0">HAL</a>

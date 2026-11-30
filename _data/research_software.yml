@@ -1,16 +1,20 @@
 - id: frosch
   name: FROSch
+  involvement: Major development contributions
   image: /assets/img/software/frosch-logo.png
   alt: FROSch logo with overlapping blue and red frogs.
-  description: Fast and Robust Overlapping Schwarz preconditioners for parallel simulations. FROSch provides domain decomposition solvers within Trilinos.
+  description: Fast and Robust Overlapping Schwarz preconditioners for parallel simulations. We make major contributions to its development within Trilinos.
   links:
     - label: Project website
       url: https://shylu-frosch.github.io/
+    - label: Related publications
+      url: /software/frosch/
     - label: About Trilinos
       url: /software/#trilinos
 - id: feddlib
   name: FEDDLib
-  description: A parallel finite element and domain decomposition library based on Trilinos. It connects application models with scalable solvers and serves as a testbed for FROSch.
+  involvement: Contributions
+  description: A parallel finite element and domain decomposition library based on Trilinos. Most development takes place at the University of Cologne; we have contributed to the library and its use with FROSch.
   links:
     - label: Project website
       url: https://feddlib.github.io/
@@ -18,30 +22,30 @@
       url: https://github.com/FEDDLib/FEDDLib
 - id: trilinos
   name: Trilinos
+  involvement: Software development and community
   image: /assets/img/software/trilinos-logo.png
   alt: Trilinos navy symbol and wordmark.
-  description: An open-source collection of linear algebra, solver, and discretization libraries for large-scale scientific and engineering computation.
+  description: An open-source collection of libraries for large-scale scientific computing. We are closely involved in its software development and community, including through FROSch.
   links:
     - label: Project website
       url: https://trilinos.github.io/
 - id: ngsolve
   name: NGSolve
+  involvement: Research, teaching, and smaller contributions
   image: /assets/img/software/ngsolve-logo.png
   alt: NGSolve logo showing a colored finite element mesh.
-  description: An open-source finite element package for multiphysics problems. Its Python interface supports the development of discretizations and solution algorithms.
+  description: An open-source finite element package for multiphysics problems. We use it in research and teaching and have made smaller software contributions.
   links:
     - label: Website and documentation
       url: https://ngsolve.org/
-
-- id: finite-basis-networks
-  name: FBPINNs and FBKANs
-  description: Finite basis physics-informed neural networks (FBPINNs) and finite basis Kolmogorov–Arnold networks (FBKANs) use overlapping domain decomposition to combine local neural networks into a global approximation. FBPINNs use local neural networks, while FBKANs use local KANs with trainable activation functions.
+    - label: Example application
+      url: /publications/#Giammatteo:2025:HDA
+- id: dealii
+  name: deal.II
+  involvement: Collaborative research
+  description: An open-source finite element library. With Thomas Wick, we have worked on coupling deal.II to FROSch for scalable iterative solvers.
   links:
-    - label: FBPINNs code
-      url: https://github.com/benmoseley/FBPINNs
-    - label: Multilevel FBPINNs paper
-      url: /publications/#Dolean:2024:MDD
-    - label: FBKANs code
-      url: https://github.com/pnnl/neuromancer/tree/feature/fbkans/examples/KANs
-    - label: FBKANs paper
-      url: /publications/#Howard:2025:FBK
+    - label: Website and documentation
+      url: https://www.dealii.org/
+    - label: FROSch–deal.II interface
+      url: /publications/#Heinlein:2025:CDF

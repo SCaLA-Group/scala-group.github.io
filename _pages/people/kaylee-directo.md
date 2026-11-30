@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Kaylee Directo
-description: Master’s student
+description: "Numerical methods for computational fluid dynamics"
 permalink: /people/kaylee-directo/
 nav: false
 member_id: kaylee-directo
