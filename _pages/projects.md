@@ -1,65 +1,34 @@
 ---
 layout: page
-title: projects
+title: Research projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: true
-nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+description: Collaborative projects connecting algorithms and applications.
+nav: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
+{% assign current_projects = site.projects | where: 'status', 'current' | sort: 'importance' %}
+{% assign previous_projects = site.projects | where: 'status', 'previous' | sort: 'importance' %}
+<div class="scala-project-list" data-page-sections>
+<section aria-labelledby="current-projects">
+  <div class="scala-research-section-heading"><h2 id="current-projects">Current projects</h2><span>{{ current_projects.size }} projects</span></div>
+  <div class="scala-grid scala-current-projects">
+    {% for project in current_projects %}
+      <article class="scala-card">
+        <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+        <p>{{ project.description | escape }}</p>
+        {% assign programme = project.project_programme %}
+        {% if programme == project.title %}{% assign programme = null %}{% endif %}
+        {% if programme or project.project_period %}<p class="scala-research-project-meta">{{ programme | escape }}{% if programme and project.project_period %} · {% endif %}{{ project.project_period | escape }}</p>{% endif %}
+      </article>
     {% endfor %}
   </div>
-  {% endif %}
-  {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
+</section>
+<section aria-labelledby="previous-projects">
+  <div class="scala-research-section-heading"><h2 id="previous-projects">Previous projects</h2><span>{{ previous_projects.size }} projects</span></div>
+  <ul class="scala-previous-projects">
+    {% for project in previous_projects %}
+      <li><h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3><p>{{ project.description | escape }}</p></li>
     {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+  </ul>
+</section>
 </div>

@@ -1,8 +1,10 @@
 {% capture footer_contents %}
-  &copy; Copyright {{ site.time | date: '%Y' }}
-  {{ site.first_name }}
-  {{ site.middle_name }}
-  {{ site.last_name }}. {{ site.footer_text }}
+  &copy; {{ site.time | date: '%Y' }} {{ site.footer_text }}
+  <nav class="scala-footer-links" aria-label="Footer">
+    <a href="{{ "/contact/" | relative_url }}">Contact</a>
+    <a href="{{ "/software/" | relative_url }}">Software</a>
+    <a href="{{ "/projects/" | relative_url }}">Projects</a>
+  </nav>
   {% if site.impressum_path %}
     <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
   {% endif %}
@@ -20,7 +22,11 @@
 {% else %}
   <footer class="sticky-bottom mt-5" role="contentinfo">
     {% if site.newsletter.enabled %}
-      {% include newsletter.liquid %}
+      {% if site.plugins contains 'al_newsletter' %}
+        {% include plugins/al_newsletter_form_center.liquid %}
+      {% else %}
+        {% include newsletter.liquid %}
+      {% endif %}
     {% endif %}
 
     <div class="container">

@@ -1,0 +1,17 @@
+# Colours follow the thesis blocks on searhein.github.io, with dark-theme adjustments.
+- id: tu-delft
+  names: [TU Delft, Delft University of Technology]
+  color: "#2596be"
+  dark_color: "#2596be"
+- id: tu-braunschweig
+  names: [TU Braunschweig]
+  color: "#be1e3c"
+  dark_color: "#f06a84"
+- id: usi
+  names: [Università della Svizzera italiana]
+  color: "#000000"
+  dark_color: "#cbd5e1"
+- id: stuttgart
+  names: [University of Stuttgart]
+  color: "#24b6fc"
+  dark_color: "#24b6fc"

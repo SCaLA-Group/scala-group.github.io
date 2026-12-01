@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Parallel computing. Scalable algorithms.</title>
+  <desc id="desc">Original illustrative event cover. SIAM PP26 · 2026. MARCH 3–6 · BERLIN.</desc>
+  <rect width="1200" height="675" fill="#0c2340" />
+  <rect width="1200" height="8" fill="#00a6d6" />
+  <circle cx="1130" cy="330" r="345" fill="#102e47" />
+  <rect x="805" y="176" width="86" height="86" rx="12" fill="#1b506a" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="918" y="176" width="86" height="86" rx="12" fill="#176780" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="1031" y="176" width="86" height="86" rx="12" fill="#2596be" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="805" y="289" width="86" height="86" rx="12" fill="#176780" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="918" y="289" width="86" height="86" rx="12" fill="#2596be" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="1031" y="289" width="86" height="86" rx="12" fill="#1b506a" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="805" y="402" width="86" height="86" rx="12" fill="#2596be" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="918" y="402" width="86" height="86" rx="12" fill="#1b506a" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <rect x="1031" y="402" width="86" height="86" rx="12" fill="#176780" stroke="#9ae3ef" stroke-opacity=".45" stroke-width="2" />
+  <path d="M848 219H1074M848 332H1074M848 445H1074M848 219V445M961 219V445M1074 219V445" fill="none" stroke="#c1eff6" stroke-width="3" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="93" fill="#7bd6eb" font-size="22" letter-spacing="2">SIAM PP26 · 2026</text>
+    <text x="60" y="292" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Parallel computing.</text>
+    <text x="60" y="376" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Scalable algorithms.</text>
+    <path d="M60 498H710" stroke="#45627b" />
+    <text x="60" y="552" fill="#c6d9e6" font-size="24" letter-spacing="1">MARCH 3–6 · BERLIN</text>
+  </g>
+</svg>

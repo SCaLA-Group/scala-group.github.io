@@ -1,0 +1,89 @@
+---
+- id: scalable-solvers
+  title: Scalable solvers
+  publication_topic: scalable-solvers
+  visual:
+    image: /assets/img/research/method-domain-decomposition.svg
+    width: 600
+    height: 320
+    alt: Method schematic showing overlapping mesh subdomains for local solves alongside a global coarse grid.
+    caption: Local subproblems and a global coarse correction
+    credit: Method schematic
+    source: /assets/img/research/method-domain-decomposition.svg
+    reference_url: https://arxiv.org/html/2610.16359v1#S3
+    reference_label: Reference
+    origin: original
+  summary: We study domain decomposition and multilevel methods for linear and nonlinear
+    systems arising from partial differential equations. Robust coarse spaces, preconditioning,
+    and parallel algorithms connect numerical analysis with high-performance computing.
+  links:
+    - label: Domain decomposition
+      url: "/research/topics/domain-decomposition/"
+    - label: Preconditioning
+      url: "/research/topics/preconditioning/"
+    - label: Multiscale methods
+      url: "/research/topics/multiscale-methods/"
+    - label: Nonlinear solvers
+      url: "/research/topics/nonlinear-solvers/"
+    - label: Parallel computing
+      url: "/research/topics/parallel-computing/"
+- id: scientific-machine-learning
+  title: Scientific machine learning
+  publication_topic: scientific-machine-learning
+  visual:
+    image: /assets/img/research/method-neural-operator.svg
+    width: 600
+    height: 320
+    alt: Method schematic of a learned operator connecting an illustrative input coefficient field and a solution field.
+    caption: Learning maps between fields
+    credit: Method schematic
+    source: /assets/img/research/method-neural-operator.svg
+    reference_url: https://arxiv.org/html/2305.11913v2#S3
+    reference_label: Reference
+    origin: original
+  summary: We combine mathematical structure and physical knowledge with machine learning
+    to solve forward and inverse problems. Our work includes neural operators, surrogate
+    models, domain-decomposed learning, and efficient training methods.
+  links:
+    - label: Physics-informed learning
+      url: "/research/topics/physics-informed-learning/"
+    - label: Neural operators
+      url: "/research/topics/neural-operators/"
+    - label: Surrogate modeling
+      url: "/research/topics/surrogate-modeling/"
+    - label: Hybrid iterative solvers
+      url: "/research/topics/hybrid-iterative-solvers/"
+    - label: Domain-decomposed learning
+      url: "/research/topics/domain-decomposed-learning/"
+    - label: Training and optimization
+      url: "/research/topics/training-optimization/"
+    - label: Inverse problems and model discovery
+      url: "/research/topics/inverse-problems/"
+- id: multiphysics-and-multiscale-models
+  title: Applications
+  publication_topic: applications
+  visual:
+    image: "/assets/img/research/arterial-wall-balzani-fig3.png"
+    width: 969
+    height: 337
+    alt: Published arterial-wall simulation showing von Mises stresses across a curved
+      vessel, with the original color scale in kilopascals.
+    caption: Mechanics of the arterial wall
+    credit: Balzani et al., Fig. 3
+    source: https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary: Our applications include biomedical modeling, computational fluid dynamics,
+    materials mechanics, epidemiology, and wave propagation. We work with collaborators
+    on simulation, prediction, and inverse problems in engineering and the life sciences.
+  links:
+    - label: Biomedical modeling
+      url: "/research/topics/biomedical-modeling/"
+    - label: Computational fluid dynamics
+      url: "/research/topics/computational-fluid-dynamics/"
+    - label: Materials mechanics
+      url: "/research/topics/materials-mechanics/"
+    - label: Epidemiology
+      url: "/research/topics/epidemiology/"
+    - label: Wave propagation
+      url: "/research/topics/wave-propagation/"

@@ -1,0 +1,55 @@
+{
+  "approved_by": "Alexander Heinlein",
+  "approved_on": "2026-11-29",
+  "basis": "Explicit instruction to put all twelve listed interim reports and presentations on the group website.",
+  "files": [
+    {
+      "path": "assets/pdf/thesis_projects/2022/2022-heinlein_cyr-dd_ml/2022-heinlein_cyr-dd-ml-interim-thesis.pdf",
+      "sha256": "58dbd0428ab6d9e385b1555078b5c8e3b2d37001406b5483164c574203b7433c"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2022/2022-heinlein_cyr-dd_ml/2022-heinlein_cyr-dd-ml-interim-presentation.pdf",
+      "sha256": "5ee9f50b5f70baa5f6451255abd3bc9614a83dfd40764836f84cd7782faa88da"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2022/2022-comsol_heinlein-ml-solver_parameters/2022-comsol_heinlein-ml-solver-parameters-interim-thesis.pdf",
+      "sha256": "1b9e8cf47a28608687d7e968efa456aa6a82d26d33f8d4ec738019e5d8702597"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2022/2022-comsol_heinlein-ml-solver_parameters/2022-comsol_heinlein-ml-solver-parameters-interim-presentation.pdf",
+      "sha256": "301c6229f781598d7bfbc61ceb4bad326f696b082540119b7a520df4bbb9d082"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2023/2023-portengen_heinlein-traffic_modelling-ml/2023-portengen_heinlein-traffic-modelling-ml-interim-presentation.pdf",
+      "sha256": "77ef72ee027f5667fe6be98ee7522c052506062e11a53ec99aa67f9ff6ac7677"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2023/2023-portengen_heinlein-traffic_modelling-ml/2023-portengen_heinlein-traffic-modelling-ml-interim-thesis.pdf",
+      "sha256": "27d5d1302ce07e5fb6d13b1fbe270f805f62a9d8ecb020833b85547ce23f25b6"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-sioux_heinlein-turbulence_ml/2021-sioux_heinlein-turbulence-ml-interim-presentation.pdf",
+      "sha256": "5f3e54514ecb1600b2c925859d31af3d94211d87d8c77e139275bc86f14e0068"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-sioux_heinlein-turbulence_ml/2021-sioux_heinlein-turbulence-ml-interim-thesis.pdf",
+      "sha256": "a15c4475c1ee67d2a4fc71aef4762a8ed4f420ad25f567d675a2a18a5843e35c"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-heinlein_vermolen-neural_networks_burn_injuries/2021-heinlein_vermolen-neural-networks-burn-injuries-interim-thesis.pdf",
+      "sha256": "6b430e18983899fd965e3d85c24b45d510226e9b29ff53ea8b7a53479ad221ce"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-heinlein_vermolen-neural_networks_burn_injuries/2021-heinlein_vermolen-neural-networks-burn-injuries-interim-presentation.pdf",
+      "sha256": "d2e426b9bcf12bc5ff73113166978f490e51051fc0154a979be25fd17e5d63c2"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-dwarka_heinlein-ddm_helmholtz/2021-dwarka_heinlein-ddm-helmholtz-interim-thesis.pdf",
+      "sha256": "5de39b096e27ded74e8ae965beffdfce930301432a95426f892907962e673fcb"
+    },
+    {
+      "path": "assets/pdf/thesis_projects/2021/2021-dwarka_heinlein-ddm_helmholtz/2021-dwarka_heinlein-ddm-helmholtz-interim-presentation.pdf",
+      "sha256": "229c6f549831e5d0527ac63bac69ff559934e729677c911c95a57c08cefae82e"
+    }
+  ]
+}

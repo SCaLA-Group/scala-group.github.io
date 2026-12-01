@@ -1,0 +1,2543 @@
+{
+  "checked_on": "2026-11-28",
+  "method": "HEAD; HTTP errors and network failures do not alone establish a broken browser destination",
+  "results": [
+    {
+      "url": "http://congress.cimne.com/eccm_ecfd2018/frontal/introduction.asp",
+      "status": 200,
+      "destination": "http://congress.cimne.com/eccm_ecfd2018/frontal/introduction.asp"
+    },
+    {
+      "url": "http://kups.ub.uni-koeln.de/id/eprint/20708",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/20708"
+    },
+    {
+      "url": "http://kups.ub.uni-koeln.de/id/eprint/55586",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/55586"
+    },
+    {
+      "url": "http://kups.ub.uni-koeln.de/id/eprint/64227",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/64227"
+    },
+    {
+      "url": "http://resolver.tudelft.nl/uuid:25663ba2-3cdb-4581-be68-d4fd0a7a4dca",
+      "status": 503
+    },
+    {
+      "url": "http://resolver.tudelft.nl/uuid:31084250-25ee-4901-a3f0-258a6436be29",
+      "status": 503
+    },
+    {
+      "url": "http://resolver.tudelft.nl/uuid:32f4b716-6f83-4a95-b8b5-c3d35a32349f",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:32f4b716-6f83-4a95-b8b5-c3d35a32349f"
+    },
+    {
+      "url": "http://resolver.tudelft.nl/uuid:45bffaf0-5ae0-48a2-9fe7-5ebfe2594cb5",
+      "status": 503
+    },
+    {
+      "url": "http://resolver.tudelft.nl/uuid:b3343bea-1270-4280-8192-7f08d162fbb0",
+      "status": 503
+    },
+    {
+      "url": "http://ta.twi.tudelft.nl/users/vuik/",
+      "status": "unverified",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "url": "http://tu-freiberg.de/sites/default/files/media/fakultaet-fuer-mathematik-und-informatik-fakultaet-1-9277/prep/2015-03_fertig.pdf",
+      "status": 308
+    },
+    {
+      "url": "http://tu-freiberg.de/sites/default/files/media/fakultaet-fuer-mathematik-und-informatik-fakultaet-1-9277/prep/2015-15_fertig_0.pdf",
+      "status": 308
+    },
+    {
+      "url": "http://tu-freiberg.de/sites/default/files/media/fakultaet-fuer-mathematik-und-informatik-fakultaet-1-9277/prep/2016-03_fertig.pdf",
+      "status": 308
+    },
+    {
+      "url": "http://tu-freiberg.de/sites/default/files/media/fakultaet-fuer-mathematik-und-informatik-fakultaet-1-9277/prep/2016-04_fertig.pdf",
+      "status": 308
+    },
+    {
+      "url": "http://tu-freiberg.de/sites/default/files/media/fakultaet-fuer-mathematik-und-informatik-fakultaet-1-9277/prep/2016-09_fertig.pdf",
+      "status": 308
+    },
+    {
+      "url": "http://www.ddm.org/dd24/home.html",
+      "status": 200,
+      "destination": "https://www.ddm.org/dd24/home.html"
+    },
+    {
+      "url": "http://www.sciencedirect.com/science/article/pii/S0377042715001405",
+      "status": 403
+    },
+    {
+      "url": "http://www.tudelft.nl/en/",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/"
+    },
+    {
+      "url": "http://www.victoritadolean.com/",
+      "status": 200,
+      "destination": "https://www.victoritadolean.com/"
+    },
+    {
+      "url": "https://aimath.nl/",
+      "status": 200,
+      "destination": "https://aimath.nl/"
+    },
+    {
+      "url": "https://aimath.nl/index.php/2025/08/27/5th-aim-workshop/",
+      "status": 200,
+      "destination": "https://aimath.nl/index.php/2025/08/27/5th-aim-workshop/"
+    },
+    {
+      "url": "https://aimsconference.org/AIMS-Conference/conf-reg2026new/ss/Schedule.php?ssid=154",
+      "status": 200,
+      "destination": "https://aimsconference.org/AIMS-Conference/conf-reg2026new/ss/Schedule.php?ssid=154"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.09394",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2106.09394"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.02081",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2207.02081"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.05559",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2207.05559"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.05560",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2211.05560"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.06671",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2303.06671"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.04876",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2304.04876"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.11913",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2305.11913"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.05486",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2306.05486"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.02972",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2307.02972"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.02137",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2308.02137"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06717",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2310.06717"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.12659",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2310.12659"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.07888",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2401.07888"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.19662",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2406.19662"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.21266",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2407.21266"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.03571",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2408.03571"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.08187",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2408.08187"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.12198",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2408.12198"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.01599",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2410.01599"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.07723",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2410.07723"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.22871",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2410.22871"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.24138",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2410.24138"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.06500",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2411.06500"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.14555",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2411.14555"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.19632",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2411.19632"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.19207",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2412.19207"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08126",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2503.08126"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.09086",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2503.09086"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.16179",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2506.16179"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.06062",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2507.06062"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.27018",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2510.27018"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.12726",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2511.12726"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.01706",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2512.01706"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.01888",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2512.01888"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.08709",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2601.08709"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.06842",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2602.06842"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.19597",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2602.19597"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21910",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2602.21910"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.09460",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2608.09460"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.22575",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2608.22575"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.30788",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2608.30788"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07211",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2610.07211"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.16359",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2610.16359"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.18920",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2610.18920"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.09460v1",
+      "status": 200,
+      "destination": "https://arxiv.org/html/2608.09460v1"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.16359v1",
+      "status": 200,
+      "destination": "https://arxiv.org/html/2610.16359v1"
+    },
+    {
+      "url": "https://cage.ugent.be/acomen2025/",
+      "status": 200,
+      "destination": "https://cage.ugent.be/acomen2025/"
+    },
+    {
+      "url": "https://cam.fst.um.edu.mo/international-workshop-on-scientific-computing-and-biomedical-engineering",
+      "status": 503
+    },
+    {
+      "url": "https://cam.fst.um.edu.mo/workshop-on-scientific-computing-and-learning/",
+      "status": 503
+    },
+    {
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Numerical-Analysis-2628-CD/1373298757/",
+      "status": 200,
+      "destination": "https://careers.tudelft.nl/job/Delft-PhD-Position-Numerical-Analysis-2628-CD/1373298757/"
+    },
+    {
+      "url": "https://casa.win.tue.nl/home/event/colloquium-alexander-heinlein-tu-delft",
+      "status": 200,
+      "destination": "https://casa.win.tue.nl/home/event/colloquium-alexander-heinlein-tu-delft/"
+    },
+    {
+      "url": "https://casml.iisc.ac.in/",
+      "status": "unverified",
+      "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://cds.uni-koeln.de/en/labs/hpc/hpc-seminar-series/talk20230118",
+      "status": 200,
+      "destination": "https://cds.uni-koeln.de/labs/hpc/hpc-seminar-series/talk20230118"
+    },
+    {
+      "url": "https://cds.uni-koeln.de/workshops/past-workshops/cominds-2023",
+      "status": 200,
+      "destination": "https://cds.uni-koeln.de/workshops/past-workshops/cominds-2023"
+    },
+    {
+      "url": "https://cds.uni-koeln.de/workshops/past-workshops/international-workshop-on-scientific-machine-learning-2020",
+      "status": 200,
+      "destination": "https://cds.uni-koeln.de/workshops/past-workshops/international-workshop-on-scientific-machine-learning-2020"
+    },
+    {
+      "url": "https://cfc2023.iacm.info/about_cfc_2023",
+      "status": 200,
+      "destination": "https://cfc2023.iacm.info/about_cfc_2023"
+    },
+    {
+      "url": "https://cmg.cds.iisc.ac.in/igcm/",
+      "status": "unverified",
+      "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://colloquia.gacm.de/2022/organisation",
+      "status": 200,
+      "destination": "https://colloquia.gacm.de/2022/organisation"
+    },
+    {
+      "url": "https://conan.iwr.uni-heidelberg.de/events/hasc_workshop2024/",
+      "status": 200,
+      "destination": "https://conan.iwr.uni-heidelberg.de/events/hasc_workshop2024/"
+    },
+    {
+      "url": "https://conference.iisertvm.ac.in/lacam-25/",
+      "status": 200,
+      "destination": "https://conference.iisertvm.ac.in/lacam-25/"
+    },
+    {
+      "url": "https://conference.math.muni.cz/equadiff15/",
+      "status": 200,
+      "destination": "https://archive.math.muni.cz/conference/equadiff/equadiff15/"
+    },
+    {
+      "url": "https://congress.cimne.com/coupled2021",
+      "status": 200,
+      "destination": "https://congress.cimne.com/coupled2021/frontal/default.asp"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "status": 200,
+      "destination": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "url": "https://dd23.kaist.ac.kr/",
+      "status": 200,
+      "destination": "https://dd23.kaist.ac.kr/"
+    },
+    {
+      "url": "https://dd28.kaust.edu.sa/",
+      "status": 200,
+      "destination": "https://dd28.kaust.edu.sa/"
+    },
+    {
+      "url": "https://diamhomes.ewi.tudelft.nl/mathemedics/",
+      "status": 200,
+      "destination": "https://diamhomes.ewi.tudelft.nl/mathemedics/"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3766906",
+      "status": 403
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3802822",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/cnm.2756",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/gamm.202100001",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/gamm.202370002",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/nme.6258",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201510037",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201710063",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201800312",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201900337",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201900398",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.201900401",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.202100055",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.202200133",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1002/pamm.202200241",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-14244-5_10",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-14244-5_10?error=cookies_not_supported&code=818420a1-1108-478f-9cac-5edc238fbc39"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-55874-1_52",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-55874-1_52?error=cookies_not_supported&code=f75a19b3-e2d3-4bc3-836a-6e7b529f4085"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-55874-1_53",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-55874-1_53?error=cookies_not_supported&code=f9a053a4-8934-4a11-9e1d-cda7c1683c3a"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-55874-1_58",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-55874-1_58?error=cookies_not_supported&code=007b4720-4f2e-4131-9cb6-2c8ca5f49de0"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-56750-7_18",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_18?error=cookies_not_supported&code=ba803f96-75e6-4adc-a4c7-14df67694744"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-56750-7_19",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_19?error=cookies_not_supported&code=77ce1f36-74cb-4210-b986-e45b4cf335e3"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-56750-7_20",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_20?error=cookies_not_supported&code=c7a44b7b-f398-4a67-a803-abac68377132"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-56750-7_24",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_24?error=cookies_not_supported&code=b716977f-861c-437c-bc3d-471b9ef45254"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-56750-7_30",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_30?error=cookies_not_supported&code=2272dec8-352d-421a-8bb4-211a021fcdb1"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-95025-5_32",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_32?error=cookies_not_supported&code=8bb8b854-d27a-4253-b6eb-423f95cc99e2"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-95025-5_54",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_54?error=cookies_not_supported&code=8473d830-5d8c-457a-9972-ad8a8861d05f"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-031-50769-4_1",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_1?error=cookies_not_supported&code=9ab0d989-5a9b-4160-af49-5b44045c6e2c"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-031-50769-4_19",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_19?error=cookies_not_supported&code=9cf75991-4750-4308-bdd7-bf54c4f1b9eb"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-032-22221-3_57",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-032-22221-3_57?error=cookies_not_supported&code=27585c73-f709-4ce6-b743-ea40af384f78"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-319-39929-4_50",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-39929-4_50?error=cookies_not_supported&code=ac4fac88-ab89-4566-a67a-3c4ab7883cab"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-319-52389-7_36",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-52389-7_36?error=cookies_not_supported&code=1b8b3e07-c728-4e08-a575-0b93c99c5df9"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-319-93873-8_35",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-93873-8_35?error=cookies_not_supported&code=2f0eefcc-104b-449a-be32-d579d9c205f7"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-319-93873-8_36",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-93873-8_36?error=cookies_not_supported&code=7602892a-8afc-4645-b810-943faca9cae5"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00466-023-02321-y",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s00466-023-02321-y?error=cookies_not_supported&code=782e958f-2b5e-4e6b-9967-8ff33c4e52da"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10444-026-10376-7",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s10444-026-10376-7?error=cookies_not_supported&code=93ad7d9a-533d-4582-951b-af9f66f99601"
+    },
+    {
+      "url": "https://doi.org/10.1007/s44379-026-00068-w",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s44379-026-00068-w?error=cookies_not_supported&code=5b7a97df-5df6-46a7-b35f-856b7fa3088d"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cam.2015.02.053",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0377042715001405"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.camwa.2025.07.006",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0898122125002871"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.clinbiomech.2025.106558",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0268003325001317"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cma.2024.117116",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0045782524003724"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cma.2025.118011",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S004578252500283X"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cma.2025.118723",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0045782525009958"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ifacol.2025.03.008",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S2405896325002253"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jcp.2023.112347",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0021999123004424"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.oceaneng.2023.116059",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0029801823024435"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-026-39431-5",
+      "status": 200,
+      "destination": "https://www.nature.com/articles/s41598-026-39431-5?error=cookies_not_supported&code=9e5492ec-91d2-4ff9-acba-1a20d9d2eb36"
+    },
+    {
+      "url": "https://doi.org/10.1088/2632-2153/ae7495",
+      "status": 200,
+      "destination": "https://iopscience.iop.org/article/10.1088/2632-2153/ae7495"
+    },
+    {
+      "url": "https://doi.org/10.1093/imanum/drae076",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1109/ACCESS.2025.3561033",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/10965628/"
+    },
+    {
+      "url": "https://doi.org/10.1109/IPDPS54959.2023.00073",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/10177474/"
+    },
+    {
+      "url": "https://doi.org/10.1109/MCSE.2026.3696587",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/11534640/"
+    },
+    {
+      "url": "https://doi.org/10.1137/16M1062843",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/18M1184047",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/18M1205364",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/18M1220613",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/19M1276972",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/20M1344913",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/20M1364540",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/21M1395260",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/21M1431205",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/21M1433605",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1137/23M1618193",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1145/3766906",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.1145/3802822",
+      "status": 403
+    },
+    {
+      "url": "https://doi.org/10.14311/app.2022.34.0043",
+      "status": 200,
+      "destination": "https://ojs.cvut.cz/ojs/index.php/APP/article/view/8107"
+    },
+    {
+      "url": "https://doi.org/10.1515/9783111376776-006",
+      "status": 202,
+      "destination": "https://www.degruyterbrill.com/document/doi/10.1515/9783111376776-006/html"
+    },
+    {
+      "url": "https://doi.org/10.1515/cmam-2022-0168",
+      "status": 202,
+      "destination": "https://www.degruyterbrill.com:443/document/doi/10.1515/cmam-2022-0168/html"
+    },
+    {
+      "url": "https://doi.org/10.1553/etna_vol48s156",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x0038c0cb"
+    },
+    {
+      "url": "https://doi.org/10.1553/etna_vol53s562",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003c1ad0"
+    },
+    {
+      "url": "https://doi.org/10.1553/etna_vol56s1",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003cfd4a"
+    },
+    {
+      "url": "https://doi.org/10.1553/etna_vol56s235",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003d4c21"
+    },
+    {
+      "url": "https://doi.org/10.1553/etna_vol65s156",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x00419afa"
+    },
+    {
+      "url": "https://doi.org/10.1557/s43580-022-00321-3",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1557/s43580-022-00321-3?error=cookies_not_supported&code=72d3be9a-52d8-4ba7-9047-d30e94e38dd9"
+    },
+    {
+      "url": "https://doi.org/10.23967/c.coupled.2023.008",
+      "status": 200,
+      "destination": "https://www.scipedia.com/public/2023i"
+    },
+    {
+      "url": "https://doi.org/10.23967/eccomas.2022.015",
+      "status": 200,
+      "destination": "https://www.scipedia.com/public/Frei_et_al_2022a"
+    },
+    {
+      "url": "https://doi.org/https://doi.org/10.1016/j.camwa.2025.08.013",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0898122125003396"
+    },
+    {
+      "url": "https://doi.org/https://doi.org/10.1016/j.cma.2025.118723",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0045782525009958"
+    },
+    {
+      "url": "https://doi.org/https://doi.org/10.1016/j.jcp.2025.114027",
+      "status": 200,
+      "destination": "https://linkinghub.elsevier.com/retrieve/pii/S0021999125003109"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1J25FL21A89zcWy-ZQF0rssHqJOcTv6LN/view",
+      "status": 200,
+      "destination": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/file/d/1J25FL21A89zcWy-ZQF0rssHqJOcTv6LN/view&followup=https://drive.google.com/file/d/1J25FL21A89zcWy-ZQF0rssHqJOcTv6LN/view&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1592160912:1795881462599409"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1_cTipqycwK9YiXP5K7urXcomKVRh8ECJ/view?usp=sharing",
+      "status": 200,
+      "destination": "https://drive.google.com/file/d/1_cTipqycwK9YiXP5K7urXcomKVRh8ECJ/view?usp=sharing"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1cugT822xUH6f8ru-olNOKDJ_fzmvy75m/view",
+      "status": 200,
+      "destination": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/file/d/1cugT822xUH6f8ru-olNOKDJ_fzmvy75m/view&followup=https://drive.google.com/file/d/1cugT822xUH6f8ru-olNOKDJ_fzmvy75m/view&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1142406422:1795881462748475"
+    },
+    {
+      "url": "https://dte_aicomas_2025.iacm.info/",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is n"
+    },
+    {
+      "url": "https://dte_aicomas_2025.iacm.info/event/contribution/7f6dfb29-8f36-11ef-b344-000c29ddfc0c",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is n"
+    },
+    {
+      "url": "https://eccomas.org/2022/03/02/eccomas-2022-a-fully-in-person-congress/",
+      "status": 200,
+      "destination": "https://eccomas.org/2022/03/02/eccomas-2022-a-fully-in-person-congress/"
+    },
+    {
+      "url": "https://eccomas2024.org/",
+      "status": 200,
+      "destination": "https://eccomas2024.org/"
+    },
+    {
+      "url": "https://eesm.science.energy.gov/technical-highlights/mpas-albany-land-ice-mali-variable-resolution-ice-sheet-model-earth-system",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:112"
+    },
+    {
+      "url": "https://ems-tag-sciml.github.io/",
+      "status": 200,
+      "destination": "https://ems-tag-sciml.github.io/"
+    },
+    {
+      "url": "https://engineeringmechanics.nl/",
+      "status": 200,
+      "destination": "https://engineeringmechanics.nl/"
+    },
+    {
+      "url": "https://epub.oeaw.ac.at/?arp=0x0038c0cb",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x0038c0cb"
+    },
+    {
+      "url": "https://epub.oeaw.ac.at/?arp=0x003c1ad0",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003c1ad0"
+    },
+    {
+      "url": "https://epub.oeaw.ac.at/?arp=0x003cfd4a",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003cfd4a"
+    },
+    {
+      "url": "https://epub.oeaw.ac.at/?arp=0x003d4c21",
+      "status": 200,
+      "destination": "https://epub.oeaw.ac.at/?arp=0x003d4c21"
+    },
+    {
+      "url": "https://epubs.siam.org/doi/10.1137/16M1062843",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/18M1184047",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/18M1205364?journalCode=sjoce3",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/18M1220613",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/19M1276972",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/pdf/10.1137/21M1431205",
+      "status": 403
+    },
+    {
+      "url": "https://epubs.siam.org/doi/pdf/10.1137/21M1433605",
+      "status": 403
+    },
+    {
+      "url": "https://esco2026.fel.zcu.cz/",
+      "status": 200,
+      "destination": "https://esco2026.fel.zcu.cz/"
+    },
+    {
+      "url": "https://eurodyn2023.dryfta.com/",
+      "status": 200,
+      "destination": "https://eurodyn2023.dryfta.com/"
+    },
+    {
+      "url": "https://eurotug.github.io/",
+      "status": 200,
+      "destination": "https://eurotug.github.io/"
+    },
+    {
+      "url": "https://eurotug.github.io/2023_delft.html",
+      "status": 200,
+      "destination": "https://eurotug.github.io/2023_delft.html"
+    },
+    {
+      "url": "https://fastmath-scidac.llnl.gov/",
+      "status": 200,
+      "destination": "https://scidac-fastmath.lbl.gov/"
+    },
+    {
+      "url": "https://feddlib.github.io/",
+      "status": 200,
+      "destination": "https://feddlib.github.io/"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2020_2021/EWI/MSc_AM_Master_AM_2020_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2020_2021/EWI/MSc_AM_Master_AM_2020_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2020_2021/LR/BSc_LR_LR_Bachelor_2020_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2020_2021/LR/BSc_LR_LR_Bachelor_2020_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2021_2022/EWI/BSc_TW_Bachelor_TW_2021_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2021_2022/EWI/BSc_TW_Bachelor_TW_2021_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2021_2022/EWI/MSc_AM_Master_AM_2021_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2021_2022/EWI/MSc_AM_Master_AM_2021_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2022_2023/EWI/BSc_TW_Bachelor_TW_2022_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2022_2023/EWI/BSc_TW_Bachelor_TW_2022_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2022_2023/EWI/MSc_AM_Master_AM_2022_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2022_2023/EWI/MSc_AM_Master_AM_2022_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2023_2024/EWI/BSc_TW_Bachelor_TW_2023_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2023_2024/EWI/BSc_TW_Bachelor_TW_2023_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2023_2024/EWI/MSc_AM_Master_AM_2023_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2023_2024/EWI/MSc_AM_Master_AM_2023_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/CITG/MSc_AES_AES_Master_2024_(New_Master_Programme)_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/CITG/MSc_AES_AES_Master_2024_(New_Master_Programme)_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/EWI/BSc_TW_Bachelor_TW_2024_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/EWI/BSc_TW_Bachelor_TW_2024_en.pdf"
+    },
+    {
+      "url": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/EWI/MSc_AM_Master_AM_2024_en.pdf",
+      "status": 200,
+      "destination": "https://filelist.tudelft.nl/Websections/Studyguides/2024_2025/EWI/MSc_AM_Master_AM_2024_en.pdf"
+    },
+    {
+      "url": "https://filipe-cumaru.github.io/",
+      "status": 200,
+      "destination": "https://filipe-cumaru.github.io/"
+    },
+    {
+      "url": "https://gciara.wordpress.com/summer-school-on-dd-methods/",
+      "status": 200,
+      "destination": "https://gciara.wordpress.com/summer-school-on-dd-methods/"
+    },
+    {
+      "url": "https://gepris.dfg.de/gepris/projekt/214421492/ergebnisse",
+      "status": 200,
+      "destination": "https://gepris.dfg.de/project/214421492"
+    },
+    {
+      "url": "https://gepris.dfg.de/institution/163781547",
+      "status": 200,
+      "destination": "https://gepris.dfg.de/institution/163781547"
+    },
+    {
+      "url": "https://gepris.dfg.de/project/465228106",
+      "status": 200,
+      "destination": "https://gepris.dfg.de/project/465228106"
+    },
+    {
+      "url": "https://github.com/CoenVisser",
+      "status": 200,
+      "destination": "https://github.com/CoenVisser"
+    },
+    {
+      "url": "https://github.com/FEDDLib/",
+      "status": 200,
+      "destination": "https://github.com/FEDDLib/"
+    },
+    {
+      "url": "https://github.com/FEDDLib/FEDDLib",
+      "status": 200,
+      "destination": "https://github.com/FEDDLib/FEDDLib"
+    },
+    {
+      "url": "https://github.com/Filipe-Cumaru",
+      "status": 200,
+      "destination": "https://github.com/Filipe-Cumaru"
+    },
+    {
+      "url": "https://github.com/SCaLA-Group/SciML-GeoBench/",
+      "status": 200,
+      "destination": "https://github.com/SCaLA-Group/SciML-GeoBench/"
+    },
+    {
+      "url": "https://github.com/alshedivat/al-folio",
+      "status": 200,
+      "destination": "https://github.com/alshedivat/al-folio"
+    },
+    {
+      "url": "https://github.com/benmoseley/FBPINNs",
+      "status": 200,
+      "destination": "https://github.com/benmoseley/FBPINNs"
+    },
+    {
+      "url": "https://github.com/corne00",
+      "status": 200,
+      "destination": "https://github.com/corne00"
+    },
+    {
+      "url": "https://github.com/pnnl/neuromancer/tree/feature/fbkans/examples/KANs",
+      "status": 200,
+      "destination": "https://github.com/pnnl/neuromancer/tree/feature/fbkans/examples/KANs"
+    },
+    {
+      "url": "https://github.com/searhein",
+      "status": 200,
+      "destination": "https://github.com/searhein"
+    },
+    {
+      "url": "https://grandmaster.colorado.edu/copper/2021/",
+      "status": 200,
+      "destination": "https://grandmaster.colorado.edu/copper/2021/"
+    },
+    {
+      "url": "https://grandmaster.colorado.edu/copper/2022/",
+      "status": 200,
+      "destination": "https://grandmaster.colorado.edu/copper/2022/"
+    },
+    {
+      "url": "https://hpcse.it4i.cz/HPCSE24/",
+      "status": 200,
+      "destination": "https://hpcse.it4i.cz/HPCSE24/"
+    },
+    {
+      "url": "https://hpsf.io/",
+      "status": 200,
+      "destination": "https://hpsf.io/"
+    },
+    {
+      "url": "https://iciam2023.org/",
+      "status": 200,
+      "destination": "https://iciam2023.org/"
+    },
+    {
+      "url": "https://icropm2026.org/wp-content/uploads/2025/12/Detailed-Scientific-con-copertina_REV02.pdf",
+      "status": 200,
+      "destination": "https://icropm2026.org/wp-content/uploads/2025/12/Detailed-Scientific-con-copertina_REV02.pdf"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/10177474",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/10177474"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/10965628",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/10965628"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/11534640",
+      "status": 202,
+      "destination": "https://ieeexplore.ieee.org/document/11534640"
+    },
+    {
+      "url": "https://irma.math.unistra.fr/%7Emicheldansac/SciML2024/participants.html",
+      "status": 200,
+      "destination": "https://irma.math.unistra.fr/%7Emicheldansac/SciML2024/participants.html"
+    },
+    {
+      "url": "https://jahrestagung.gamm-ev.de/index.php/2020/2020-annual-meeting",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/annual-meeting-2015/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/annual-meeting-2016/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/annual-meeting-2022/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/annual-meeting-2025/95th-annual-meeting-2/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/year-2017/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/year-2018/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://jahrestagung.gamm.org/year-2019/annual-meeting/",
+      "status": 403
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/11285/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/11285/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/29760/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/29760/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/36257",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/36257"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/6841",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/6841"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/8355/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/8355/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/8645/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/8645/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/8756/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/8756/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9015/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9015/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9016/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9016/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9017/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9017/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9018/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9018/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9019/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9019/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9675/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9675/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/9692/",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/9692/"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/10363",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/10363"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/10439",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/10439"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/10440",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/10440"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/10441",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/10441"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/12113",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/12113"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/12159",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/12159"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/30668",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/30668"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/52537",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/52537"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/9670",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/9670"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/9671",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/9671"
+    },
+    {
+      "url": "https://kups.ub.uni-koeln.de/id/eprint/9845",
+      "status": 200,
+      "destination": "https://kups.ub.uni-koeln.de/.within.website/?redir=https://kups.ub.uni-koeln.de/id/eprint/9845"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00466-023-02321-y",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s00466-023-02321-y?error=cookies_not_supported&code=4de38ce6-db52-488c-9505-75a24803569b"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s00466-023-02321-y/figures/3?error=cookies_not_supported&code=02f19394-668a-46f4-9f0c-93ecf231c71f"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s44379-026-00068-w",
+      "status": 200,
+      "destination": "https://link.springer.com/article/10.1007/s44379-026-00068-w?error=cookies_not_supported&code=74b14d44-f640-4bd0-b56f-d1067292ad63"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-14244-5_10",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-14244-5_10?error=cookies_not_supported&code=9699fc8f-34ea-4859-bb6a-ce9d3a6ed4b7"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-52389-7_36",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-52389-7_36?error=cookies_not_supported&code=45b621ee-4a30-49de-8725-507424a345c0"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-93873-8_36",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-93873-8_36?error=cookies_not_supported&code=0ab58a47-3919-4b4a-87aa-288148bcda34"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_18",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_18?error=cookies_not_supported&code=306e0460-fab6-4acb-acfd-568436a3e51e"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_19",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_19?error=cookies_not_supported&code=b317f142-4766-4e0d-aab2-417453e81faa"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_20",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_20?error=cookies_not_supported&code=da29cf82-32ec-4ead-8106-bb050da61b28"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_24",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_24?error=cookies_not_supported&code=f44d700a-ce57-4a6d-a954-2e34568fb698"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_30",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-56750-7_30?error=cookies_not_supported&code=0aaa53a1-2c95-48e5-976b-ec9a65bab50d"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_32",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_32?error=cookies_not_supported&code=359b5b24-8073-4491-afc7-7335517658a7"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_54",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-030-95025-5_54?error=cookies_not_supported&code=4747903a-0433-4880-a393-0fd587460379"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_1",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_1?error=cookies_not_supported&code=21acbef0-e728-4803-be7c-9e54aa022b78"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_19",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-031-50769-4_19?error=cookies_not_supported&code=b8aeeae8-4293-48f4-871a-83f3420f4316"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-39929-4_50",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-39929-4_50?error=cookies_not_supported&code=d52c48f6-531f-449a-9390-e827e7126eb9"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-93873-8_35",
+      "status": 200,
+      "destination": "https://link.springer.com/chapter/10.1007/978-3-319-93873-8_35?error=cookies_not_supported&code=5bf0c5f1-757c-48d8-9c9a-76c563ff9778"
+    },
+    {
+      "url": "https://map.tudelftcampus.nl/",
+      "status": 200,
+      "destination": "https://www.tudelftcampus.nl/map"
+    },
+    {
+      "url": "https://mare.ewi.tudelft.nl/project/3769",
+      "status": "unverified",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mathplus.de/topic-development-lab/tes-summer-2023/workshop-optimization/",
+      "status": 200,
+      "destination": "https://mathplus.de/topic-development-lab/tes-summer-2023/workshop-optimization/"
+    },
+    {
+      "url": "https://mech.fsv.cvut.cz/nmm2021/program.pdf",
+      "status": 200,
+      "destination": "https://mech.fsv.cvut.cz/nmm2021/program.pdf"
+    },
+    {
+      "url": "https://meetings.siam.org/sess/dsp_talk.cfm?p=151655",
+      "status": 200,
+      "destination": "https://meetings.siam.org/sess/dsp_talk.cfm?p=151655"
+    },
+    {
+      "url": "https://meetings.siam.org/sess/dsp_talk.cfm?p=153487",
+      "status": 200,
+      "destination": "https://meetings.siam.org/sess/dsp_talk.cfm?p=153487"
+    },
+    {
+      "url": "https://mox.polimi.it/people/people-details/?id_staff=100124",
+      "status": 200,
+      "destination": "https://mox.polimi.it/people/people-details/?id_staff=100124"
+    },
+    {
+      "url": "https://ngsolve.org/",
+      "status": 200,
+      "destination": "https://ngsolve.org/"
+    },
+    {
+      "url": "https://nl.linkedin.com/in/yuhuang-meng-938b002a4",
+      "status": 405
+    },
+    {
+      "url": "https://numerics.ovgu.de/",
+      "status": 200,
+      "destination": "https://numerics.ovgu.de/"
+    },
+    {
+      "url": "https://omula.gitlab.io/",
+      "status": 200,
+      "destination": "https://omula.gitlab.io/"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/gamm.202100001",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pamm.202100055",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pamm.202200133",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pamm.202200241",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cnm.2756",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/gamm.202370002",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.6258",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201510037",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201710063",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201800312",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201900337",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201900398",
+      "status": 403
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pamm.201900401",
+      "status": 403
+    },
+    {
+      "url": "https://openalex.org/W1990238571",
+      "status": 200,
+      "destination": "https://openalex.org/works/W1990238571"
+    },
+    {
+      "url": "https://openalex.org/W2178142829",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2178142829"
+    },
+    {
+      "url": "https://openalex.org/W2196074581",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2196074581"
+    },
+    {
+      "url": "https://openalex.org/W2556933549",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2556933549"
+    },
+    {
+      "url": "https://openalex.org/W2560511457",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2560511457"
+    },
+    {
+      "url": "https://openalex.org/W2597186880",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2597186880"
+    },
+    {
+      "url": "https://openalex.org/W2803433539",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2803433539"
+    },
+    {
+      "url": "https://openalex.org/W2887786209",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2887786209"
+    },
+    {
+      "url": "https://openalex.org/W2898509107",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2898509107"
+    },
+    {
+      "url": "https://openalex.org/W2902154408",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2902154408"
+    },
+    {
+      "url": "https://openalex.org/W2902178317",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2902178317"
+    },
+    {
+      "url": "https://openalex.org/W2902498229",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2902498229"
+    },
+    {
+      "url": "https://openalex.org/W2902851268",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2902851268"
+    },
+    {
+      "url": "https://openalex.org/W2903210610",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2903210610"
+    },
+    {
+      "url": "https://openalex.org/W2904048988",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2904048988"
+    },
+    {
+      "url": "https://openalex.org/W2904430601",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2904430601"
+    },
+    {
+      "url": "https://openalex.org/W2907155326",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2907155326"
+    },
+    {
+      "url": "https://openalex.org/W2907222620",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2907222620"
+    },
+    {
+      "url": "https://openalex.org/W2951613362",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2951613362"
+    },
+    {
+      "url": "https://openalex.org/W2953869902",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2953869902"
+    },
+    {
+      "url": "https://openalex.org/W2954030125",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2954030125"
+    },
+    {
+      "url": "https://openalex.org/W2954335307",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2954335307"
+    },
+    {
+      "url": "https://openalex.org/W2964258683",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2964258683"
+    },
+    {
+      "url": "https://openalex.org/W2964995739",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2964995739"
+    },
+    {
+      "url": "https://openalex.org/W2991451110",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2991451110"
+    },
+    {
+      "url": "https://openalex.org/W2994835364",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2994835364"
+    },
+    {
+      "url": "https://openalex.org/W2996446917",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2996446917"
+    },
+    {
+      "url": "https://openalex.org/W2997248815",
+      "status": 200,
+      "destination": "https://openalex.org/works/W2997248815"
+    },
+    {
+      "url": "https://openalex.org/W3037002849",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3037002849"
+    },
+    {
+      "url": "https://openalex.org/W3086852974",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3086852974"
+    },
+    {
+      "url": "https://openalex.org/W3090437582",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3090437582"
+    },
+    {
+      "url": "https://openalex.org/W3138259231",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3138259231"
+    },
+    {
+      "url": "https://openalex.org/W3164867305",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3164867305"
+    },
+    {
+      "url": "https://openalex.org/W3169160727",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3169160727"
+    },
+    {
+      "url": "https://openalex.org/W3172731133",
+      "status": 200,
+      "destination": "https://openalex.org/works/W3172731133"
+    },
+    {
+      "url": "https://openalex.org/W4221001739",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4221001739"
+    },
+    {
+      "url": "https://openalex.org/W4221166003",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4221166003"
+    },
+    {
+      "url": "https://openalex.org/W4246036476",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4246036476"
+    },
+    {
+      "url": "https://openalex.org/W4287265806",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4287265806"
+    },
+    {
+      "url": "https://openalex.org/W4289654201",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4289654201"
+    },
+    {
+      "url": "https://openalex.org/W4292059901",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4292059901"
+    },
+    {
+      "url": "https://openalex.org/W4292756350",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4292756350"
+    },
+    {
+      "url": "https://openalex.org/W4327511324",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4327511324"
+    },
+    {
+      "url": "https://openalex.org/W4360877315",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4360877315"
+    },
+    {
+      "url": "https://openalex.org/W4367692876",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4367692876"
+    },
+    {
+      "url": "https://openalex.org/W4378908610",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4378908610"
+    },
+    {
+      "url": "https://openalex.org/W4383879224",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4383879224"
+    },
+    {
+      "url": "https://openalex.org/W4384705445",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4384705445"
+    },
+    {
+      "url": "https://openalex.org/W4387721539",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4387721539"
+    },
+    {
+      "url": "https://openalex.org/W4388531107",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4388531107"
+    },
+    {
+      "url": "https://openalex.org/W4390781395",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4390781395"
+    },
+    {
+      "url": "https://openalex.org/W4391108157",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4391108157"
+    },
+    {
+      "url": "https://openalex.org/W4391111753",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4391111753"
+    },
+    {
+      "url": "https://openalex.org/W4399840403",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4399840403"
+    },
+    {
+      "url": "https://openalex.org/W4403755539",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4403755539"
+    },
+    {
+      "url": "https://openalex.org/W4408885654",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4408885654"
+    },
+    {
+      "url": "https://openalex.org/W4409327597",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4409327597"
+    },
+    {
+      "url": "https://openalex.org/W4409473954",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4409473954"
+    },
+    {
+      "url": "https://openalex.org/W4409705219",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4409725122",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4409782642",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4410487818",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4410499122",
+      "status": 200,
+      "destination": "https://openalex.org/works/W4410499122"
+    },
+    {
+      "url": "https://openalex.org/W4412481648",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4413776747",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4414091842",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4415101721",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W4417537882",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W7124142655",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W7128806577",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W7143475725",
+      "status": 429
+    },
+    {
+      "url": "https://openalex.org/W7162338158",
+      "status": 429
+    },
+    {
+      "url": "https://openmechanics.fsv.cvut.cz/people/Tomas-Medricky",
+      "status": 200,
+      "destination": "https://openmechanics.fsv.cvut.cz/people/Tomas-Medricky"
+    },
+    {
+      "url": "https://openreview.net/forum?id=ADBBQA7oyU",
+      "status": 200,
+      "destination": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DADBBQA7oyU"
+    },
+    {
+      "url": "https://orcid.org/0000-0002-5834-3626",
+      "status": 200,
+      "destination": "https://orcid.org/0000-0002-5834-3626"
+    },
+    {
+      "url": "https://orcid.org/0000-0003-1578-8104",
+      "status": 200,
+      "destination": "https://orcid.org/0000-0003-1578-8104"
+    },
+    {
+      "url": "https://orcid.org/0009-0001-6343-6990",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0001-6343-6990"
+    },
+    {
+      "url": "https://orcid.org/0009-0001-6429-1797",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0001-6429-1797"
+    },
+    {
+      "url": "https://orcid.org/0009-0001-9436-5398",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0001-9436-5398"
+    },
+    {
+      "url": "https://orcid.org/0009-0003-9516-4226",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0003-9516-4226"
+    },
+    {
+      "url": "https://orcid.org/0009-0004-4250-1054",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0004-4250-1054"
+    },
+    {
+      "url": "https://orcid.org/0009-0008-2160-1362",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0008-2160-1362"
+    },
+    {
+      "url": "https://orcid.org/0009-0009-8843-202X",
+      "status": 200,
+      "destination": "https://orcid.org/0009-0009-8843-202X"
+    },
+    {
+      "url": "https://pasc17.pasc-conference.org/",
+      "status": 200,
+      "destination": "https://pasc17.pasc-conference.org/"
+    },
+    {
+      "url": "https://pde-levico21.fbk.eu",
+      "status": 200,
+      "destination": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/fbk.eu/pde-levico21&followup=https://sites.google.com/fbk.eu/pde-levico21&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1510034632:1795881476222218"
+    },
+    {
+      "url": "https://people.brunel.ac.uk/%7Eicsrsss/bicom/mafelap/",
+      "status": 200,
+      "destination": "https://people.brunel.ac.uk/%7Eicsrsss/bicom/mafelap/"
+    },
+    {
+      "url": "https://people.utwente.nl/c.brune",
+      "status": 200,
+      "destination": "https://people.utwente.nl/c.brune"
+    },
+    {
+      "url": "https://project.inria.fr/ariaworkshop2025/",
+      "status": 200,
+      "destination": "https://project.inria.fr/ariaworkshop2025/"
+    },
+    {
+      "url": "https://projectbanana.github.io/lecture/2021/05/19/Trilinos.html",
+      "status": 200,
+      "destination": "https://projectbanana.github.io/lecture/2021/05/19/Trilinos.html"
+    },
+    {
+      "url": "https://psu.mediaspace.kaltura.com/media/ISCL+Seminar+Series/1_jzthzsww",
+      "status": 200,
+      "destination": "https://psu.mediaspace.kaltura.com/media/ISCL+Seminar+Series/1_jzthzsww"
+    },
+    {
+      "url": "https://repository.tudelft.nl/file/File_57eb9b87-8a07-4c1d-8774-38dcdf1f26ab",
+      "status": 404
+    },
+    {
+      "url": "https://repository.tudelft.nl/islandora/object/uuid%3A17281ec4-7b2a-4362-b4bc-ec2516e3b01a",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:17281ec4-7b2a-4362-b4bc-ec2516e3b01a"
+    },
+    {
+      "url": "https://repository.tudelft.nl/islandora/object/uuid%3A2874787e-27ac-4c2e-a1d4-d1ddedf3f87f?collection=education",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:2874787e-27ac-4c2e-a1d4-d1ddedf3f87f"
+    },
+    {
+      "url": "https://repository.tudelft.nl/islandora/object/uuid%3A52480fee-a585-4bbe-8785-319b94367ca0",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:52480fee-a585-4bbe-8785-319b94367ca0"
+    },
+    {
+      "url": "https://repository.tudelft.nl/islandora/object/uuid:bfec0be5-11c9-4570-9c93-66952fadd0a0",
+      "status": 503
+    },
+    {
+      "url": "https://repository.tudelft.nl/record/uuid:013df562-f8a7-44e6-8009-9d711bcbbb41",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:013df562-f8a7-44e6-8009-9d711bcbbb41"
+    },
+    {
+      "url": "https://repository.tudelft.nl/record/uuid:12973191-eb89-4075-ad78-ce1286ee5aad",
+      "status": 200,
+      "destination": "https://repository.tudelft.nl/record/uuid:12973191-eb89-4075-ad78-ce1286ee5aad"
+    },
+    {
+      "url": "https://repository.tudelft.nl/record/uuid:566f2247-3827-4b0c-aed5-bd54ee0259f2",
+      "status": 503
+    },
+    {
+      "url": "https://repository.tudelft.nl/record/uuid:e20ef34f-bfb5-4f76-8ac6-14be1ce80e62",
+      "status": 503
+    },
+    {
+      "url": "https://research.tudelft.nl/en/persons/f195f5d2-38f3-4377-9512-e1343d1dff6a",
+      "status": 200,
+      "destination": "https://research.tudelft.nl/en/persons/ms-sujahudeen/"
+    },
+    {
+      "url": "https://research.tudelft.nl/en/persons/k-kevopoulos/",
+      "status": 200,
+      "destination": "https://research.tudelft.nl/en/persons/k-kevopoulos/"
+    },
+    {
+      "url": "https://research.vumc.nl/en/persons/ibrahim-korkmaz",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>"
+    },
+    {
+      "url": "https://research.vumc.nl/en/persons/paul-van-zuijlen",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>"
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=CaodVroAAAAJ&hl=en",
+      "status": 200,
+      "destination": "https://scholar.google.com/citations?user=CaodVroAAAAJ&hl=en"
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=Pb5ZhSIAAAAJ",
+      "status": 200,
+      "destination": "https://scholar.google.com/citations?user=Pb5ZhSIAAAAJ"
+    },
+    {
+      "url": "https://scicomp.rptu.de/events/?event_id1=4443",
+      "status": 200,
+      "destination": "https://scicomp.rptu.de/events/?event_id1=4443"
+    },
+    {
+      "url": "https://searhein.github.io/",
+      "status": 200,
+      "destination": "https://searhein.github.io/"
+    },
+    {
+      "url": "https://searhein.github.io/gamm-cominds-2024/",
+      "status": 200,
+      "destination": "https://searhein.github.io/gamm-cominds-2024/"
+    },
+    {
+      "url": "https://shylu-frosch.github.io/",
+      "status": 200,
+      "destination": "https://shylu-frosch.github.io/"
+    },
+    {
+      "url": "https://sites.brown.edu/crunch-group/seminars/machine-learning-x-seminars/machine-learning-x-seminars-2022-2/",
+      "status": 200,
+      "destination": "https://sites.brown.edu/crunch-group/seminars/machine-learning-x-seminars/machine-learning-x-seminars-2022-2/"
+    },
+    {
+      "url": "https://sites.cwi.nl/en/scs/",
+      "status": 200,
+      "destination": "https://sites.cwi.nl/en/scs/"
+    },
+    {
+      "url": "https://sites.google.com/unipv.it/sciml-errorcontrolanalysis/",
+      "status": 200,
+      "destination": "https://sites.google.com/unipv.it/sciml-errorcontrolanalysis/"
+    },
+    {
+      "url": "https://sites.google.com/view/iscl-seminar-series/",
+      "status": 200,
+      "destination": "https://sites.google.com/view/iscl-seminar-series/"
+    },
+    {
+      "url": "https://sites.google.com/view/network-platform-cs-math/schedule-and-abstracts",
+      "status": 200,
+      "destination": "https://sites.google.com/view/network-platform-cs-math/schedule-and-abstracts"
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/14607",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/14615",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/18760",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/21901",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/25362",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/33286",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/33630",
+      "status": 404
+    },
+    {
+      "url": "https://studyguide.tudelft.nl/courses/study-guide/educations/33633",
+      "status": 404
+    },
+    {
+      "url": "https://trilinos.github.io",
+      "status": 200,
+      "destination": "https://trilinos.github.io"
+    },
+    {
+      "url": "https://trilinos.github.io/",
+      "status": 200,
+      "destination": "https://trilinos.github.io/"
+    },
+    {
+      "url": "https://trilinos.github.io/trilinos_user-developer_group_meeting_2021.html",
+      "status": 200,
+      "destination": "https://trilinos.github.io/trilinos_user-developer_group_meeting_2021.html"
+    },
+    {
+      "url": "https://trilinos.github.io/trilinos_user-developer_group_meeting_2023.html",
+      "status": 200,
+      "destination": "https://trilinos.github.io/trilinos_user-developer_group_meeting_2023.html"
+    },
+    {
+      "url": "https://tsimf.tsinghua.edu.cn/info/1549/1752.htm",
+      "status": 200,
+      "destination": "https://tsimf.tsinghua.edu.cn/info/1549/1752.htm"
+    },
+    {
+      "url": "https://v1.nitj.ac.in/icrafmn_2026/",
+      "status": 200,
+      "destination": "https://v1.nitj.ac.in/icrafmn_2026/"
+    },
+    {
+      "url": "https://vacancy.sioux.eu/vacancies/vacancy_master_internships_mathware_209348_31.html",
+      "status": 200,
+      "destination": "https://vacancy.sioux.eu/vacancies/vacancy_master_internships_mathware_209348_31.html"
+    },
+    {
+      "url": "https://vakwerkhuis.com/",
+      "status": 200,
+      "destination": "https://vakwerkhuis.com/"
+    },
+    {
+      "url": "https://wccm-eccomas2026.org/event/contribution/6b158917-efb7-11f0-b205-000c29ddfc0c",
+      "status": 200,
+      "destination": "https://wccm-eccomas2026.org/event/contribution/6b158917-efb7-11f0-b205-000c29ddfc0c"
+    },
+    {
+      "url": "https://wccm-eccomas2026.org/event/sessions",
+      "status": 200,
+      "destination": "https://wccm-eccomas2026.org/event/sessions"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/Agenda-Events/summer-event-2022/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/Agenda-Events/summer-event-2022/"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/Agenda-Events/summer-event-2023/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/Agenda-Events/summer-event-2023/"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/Research/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/Research/"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/Research/sri-ModelReduction/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/Research/sri-ModelReduction/"
+    },
+    {
+      "url": "https://www.4tu.nl/ami/Research/sri-bridgingNAML/",
+      "status": 200,
+      "destination": "https://www.4tu.nl/ami/Research/sri-bridgingNAML/"
+    },
+    {
+      "url": "https://www.aanmelder.nl/143287",
+      "status": 200,
+      "destination": "https://www.aanmelder.nl/143287"
+    },
+    {
+      "url": "https://www.birs.ca/events/2026/5-day-workshops/26w5643",
+      "status": 403
+    },
+    {
+      "url": "https://www.cc.ac.cn/article/183/4569.html",
+      "status": 200,
+      "destination": "https://www.cc.ac.cn/article/183/4569.html"
+    },
+    {
+      "url": "https://www.computationalsciencenl.nl/en/",
+      "status": 200,
+      "destination": "https://www.computationalsciencenl.nl/en/"
+    },
+    {
+      "url": "https://www.dd27.cz/",
+      "status": 403
+    },
+    {
+      "url": "https://www.dd29.polimi.it/",
+      "status": 200,
+      "destination": "https://www.dd29.polimi.it/"
+    },
+    {
+      "url": "https://www.dd29.polimi.it/wp-content/uploads/2024/05/DD29-Scientific-Program-7.pdf",
+      "status": 200,
+      "destination": "https://www.dd29.polimi.it/wp-content/uploads/2024/05/DD29-Scientific-Program-7.pdf"
+    },
+    {
+      "url": "https://www.ddm.org/dd24/proceedings/PDFs/35_rheinbach_mini_14.pdf",
+      "status": 200,
+      "destination": "https://www.ddm.org/dd24/proceedings/PDFs/35_rheinbach_mini_14.pdf"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111376776-006/html",
+      "status": 202,
+      "destination": "https://www.degruyterbrill.com/document/doi/10.1515/9783111376776-006/html"
+    },
+    {
+      "url": "https://www.enumath2019.eu/",
+      "status": 200,
+      "destination": "https://enumath2019.eu/"
+    },
+    {
+      "url": "https://www.hds-lee.de/",
+      "status": 200,
+      "destination": "https://www.hds-lee.de/"
+    },
+    {
+      "url": "https://www.helmholtz-hida.de/en/research/hds-lee-juelich-/-koeln/",
+      "status": 200,
+      "destination": "https://www.helmholtz-hida.de/en/research/hds-lee-juelich-/-koeln/"
+    },
+    {
+      "url": "https://www.hlrs.de/training/2022/bc-sciml-nv",
+      "status": 200,
+      "destination": "https://www.hlrs.de/training/2022/bc-sciml-nv"
+    },
+    {
+      "url": "https://www.hlrs.de/training/2023/bc-sciml-nv",
+      "status": 200,
+      "destination": "https://www.hlrs.de/training/2023/bc-sciml-nv"
+    },
+    {
+      "url": "https://www.hsu-hh.de/en/",
+      "status": 200,
+      "destination": "https://www.hsu-hh.de/en/"
+    },
+    {
+      "url": "https://www.icms.org.uk/workshops/2022/icmsstrathclyde-solvers-frequency-domain-wave-problems-and-applications",
+      "status": "unverified",
+      "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://www.jku.at/en/faculty-of-engineering-natural-sciences/organization/subject-areas/mathematics/oemg-dmv-2025/",
+      "status": 200,
+      "destination": "https://www.jku.at/en/faculty-of-engineering-natural-sciences/organization/subject-areas/mathematics/oemg-dmv-2025/"
+    },
+    {
+      "url": "https://www.kaust.edu.sa/html/img25/",
+      "status": 200,
+      "destination": "https://www.kaust.edu.sa/html/img25/"
+    },
+    {
+      "url": "https://www.linkedin.com/in/alexander-heinlein-9b569380",
+      "status": 405
+    },
+    {
+      "url": "https://www.linkedin.com/in/apalha/",
+      "status": 405
+    },
+    {
+      "url": "https://www.linkedin.com/in/deepesh-t-84a380175/",
+      "status": 999
+    },
+    {
+      "url": "https://www.linkedin.com/in/filipe-ant%C3%B4nio-cumaru-silva-alves-7a19b319a",
+      "status": 999
+    },
+    {
+      "url": "https://www.linkedin.com/in/msahirs",
+      "status": 999
+    },
+    {
+      "url": "https://www.linkedin.com/in/thai-ha-bui",
+      "status": 999
+    },
+    {
+      "url": "https://www.lorentzcenter.nl/benchmarking-for-scientific-machine-learning-in-subsurface-geoscience.html",
+      "status": 200,
+      "destination": "https://www.lorentzcenter.nl/benchmarking-for-scientific-machine-learning-in-subsurface-geoscience.html"
+    },
+    {
+      "url": "https://www.maastrichtuniversity.nl/nl/nieuws/gekweekt-weefsel-voor-duurzaam-vlees-en-een-betere-gezondheid",
+      "status": 200,
+      "destination": "https://www.maastrichtuniversity.nl/nl/nieuws/gekweekt-weefsel-voor-duurzaam-vlees-en-een-betere-gezondheid"
+    },
+    {
+      "url": "https://www.math.cas.cz/index.php/events/seminar/12",
+      "status": 200,
+      "destination": "https://www.math.cas.cz/index.php/events/seminar/12"
+    },
+    {
+      "url": "https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home",
+      "status": 200,
+      "destination": "https://www.math.cuhk.edu.hk/conference/dd26/?Conference-Home"
+    },
+    {
+      "url": "https://www.math.emory.edu/%7Eyxi26/Precond24/",
+      "status": 200,
+      "destination": "https://www.math.emory.edu/%7Eyxi26/Precond24/"
+    },
+    {
+      "url": "https://www.math.mun.ca/dd25/",
+      "status": "unverified",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.mb.uni-siegen.de/nm/workshops/gamm-cse-2021/",
+      "status": 200,
+      "destination": "https://www.uni-siegen.de/mb"
+    },
+    {
+      "url": "https://www.moodzdelft.nl/",
+      "status": 200,
+      "destination": "https://moodzdelft.nl/"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-026-39431-5",
+      "status": 200,
+      "destination": "https://www.nature.com/articles/s41598-026-39431-5?error=cookies_not_supported&code=5adba1f8-5b99-4fe8-afc7-e19697874cd1"
+    },
+    {
+      "url": "https://www.nhr-verein.de/events-trainings/nhr-conference/",
+      "status": "unverified",
+      "reason": "<urlopen error [Errno 54] Connection reset by peer>"
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Alexander_Heinlein/",
+      "status": 403
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Tomas-Medricky-2",
+      "status": 403
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Yuhuang-Meng-2",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999123004424",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999125003109",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0029801823024435",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0045782524003724?via%3Dihub",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S004578252500283X",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0045782525009958",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0268003325001317",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0898122125002871",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0898122125003396",
+      "status": 403
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405896325002253",
+      "status": 403
+    },
+    {
+      "url": "https://www.scipedia.com/public/Frei_et_al_2022a",
+      "status": "unverified",
+      "reason": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
+    },
+    {
+      "url": "https://www.scipedia.com/public/Hainlein_et_al_2021",
+      "status": "unverified",
+      "reason": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
+    },
+    {
+      "url": "https://www.scipedia.com/public/_2023i",
+      "status": "unverified",
+      "reason": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
+    },
+    {
+      "url": "https://www.siam.org/conferences-events/past-event-archive/pp26/",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences-events/past-event-archive/pp26/program/program-and-abstracts/",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences-events/siam-conferences/cse25/",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences/cm/conference/cse23",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences/cm/conference/mds22",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences/cm/conference/pp22",
+      "status": 403
+    },
+    {
+      "url": "https://www.siam.org/conferences/cm/conference/pp24",
+      "status": 403
+    },
+    {
+      "url": "https://www.spp2311.de/archive/",
+      "status": 200,
+      "destination": "https://www.spp2311.de/archive/"
+    },
+    {
+      "url": "https://www.tu-chemnitz.de/index.html.en",
+      "status": 200,
+      "destination": "https://www.tu-chemnitz.de/index.html.en"
+    },
+    {
+      "url": "https://www.tu-chemnitz.de/mathematik/wire/cominds/",
+      "status": 200,
+      "destination": "https://www.tu-chemnitz.de/mathematik/wire/cominds/"
+    },
+    {
+      "url": "https://www.tu-chemnitz.de/mathematik/wire/prof.php",
+      "status": 200,
+      "destination": "https://www.tu-chemnitz.de/mathematik/wire/prof.php"
+    },
+    {
+      "url": "https://www.tudelft.nl/",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/"
+    },
+    {
+      "url": "https://www.tudelft.nl/dhpc",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/dhpc"
+    },
+    {
+      "url": "https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026"
+    },
+    {
+      "url": "https://www.tudelft.nl/ellis-delft-unit/people",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/ellis-delft-unit/people"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/about-tu-delft/working-at-tu-delft",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/about-tu-delft/working-at-tu-delft"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/ellis-delft-unit",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/ellis-delft-unit"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/events/2026/delft-ai/annual-dcse-conference-2026",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/events/2026/delft-ai/annual-dcse-conference-2026"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/stories/articles/in-depth-study-underpins-smart-offshore-windturbines",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/stories/articles/in-depth-study-underpins-smart-offshore-windturbines"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/student/my-study-me/education/honours-programme",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/student/my-study-me/education/honours-programme"
+    },
+    {
+      "url": "https://www.tudelft.nl/en/tu-delft-institute-for-computational-science-and-engineering",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/en/tu-delft-institute-for-computational-science-and-engineering"
+    },
+    {
+      "url": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/numerical-analysis/events/seminars-in-numerical-analysis",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/numerical-analysis/events/seminars-in-numerical-analysis"
+    },
+    {
+      "url": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/people/dr-a-alexander-heinlein",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/people/dr-a-alexander-heinlein"
+    },
+    {
+      "url": "https://www.tudelft.nl/jmburgerscentrum",
+      "status": 200,
+      "destination": "https://www.tudelft.nl/jmburgerscentrum"
+    },
+    {
+      "url": "https://www.uhasselt.be/en/projects/detail/26843-project-r-14507",
+      "status": 200,
+      "destination": "https://www.uhasselt.be/en/projects/detail/26843-project-r-14507"
+    },
+    {
+      "url": "https://www.uhasselt.be/nl/wie-is-wie/detail/ginger-egberts",
+      "status": 200,
+      "destination": "https://www.uhasselt.be/nl/wie-is-wie/detail/ginger-egberts"
+    },
+    {
+      "url": "https://www.uhasselt.be/nl/wie-is-wie/fred-vermolen",
+      "status": 200,
+      "destination": "https://www.uhasselt.be/nl/wie-is-wie/fred-vermolen"
+    },
+    {
+      "url": "https://www.unibw.de/imcs/team/mayr",
+      "status": 200,
+      "destination": "https://www.unibw.de/imcs/team/mayr"
+    },
+    {
+      "url": "https://www.unige.ch/math/annonces/seminaire-danalyse-numerique",
+      "status": "unverified",
+      "reason": "[Errno 54] Connection reset by peer"
+    },
+    {
+      "url": "https://www.utwente.nl/en/eemcs/damut/damutcolloquium/abstracts/2019/2019-01b-08may",
+      "status": 200,
+      "destination": "https://www.utwente.nl/en/eemcs/damut/damutcolloquium/abstracts/2019/2019-01b-08may/"
+    },
+    {
+      "url": "https://www.utwente.nl/en/eemcs/damut/damutcolloquium/abstracts/2023/2023-09-heinlein/",
+      "status": 200,
+      "destination": "https://www.utwente.nl/en/eemcs/damut/damutcolloquium/abstracts/2023/2023-09-heinlein/"
+    },
+    {
+      "url": "https://www.utwente.nl/en/iwota2025/",
+      "status": 200,
+      "destination": "https://www.utwente.nl/en/iwota2025/"
+    },
+    {
+      "url": "https://www.vut.cz/en/ai/research/research-projects",
+      "status": 200,
+      "destination": "https://www.vut.cz/en/ai/research/research-projects"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=087Y9pLFNqI",
+      "status": 200,
+      "destination": "https://www.youtube.com/watch?v=087Y9pLFNqI"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dmGvNEICCRI",
+      "status": 200,
+      "destination": "https://www.youtube.com/watch?v=dmGvNEICCRI"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fF5vTI3n5Ps",
+      "status": 200,
+      "destination": "https://www.youtube.com/watch?v=fF5vTI3n5Ps"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rbFGyD7MUbw",
+      "status": 200,
+      "destination": "https://www.youtube.com/watch?v=rbFGyD7MUbw"
+    },
+    {
+      "url": "https://yic2021.upv.es",
+      "status": "unverified",
+      "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://youtu.be/DbOPyYk6IHQ",
+      "status": 200,
+      "destination": "https://www.youtube.com/watch?v=DbOPyYk6IHQ&feature=youtu.be"
+    }
+  ]
+}

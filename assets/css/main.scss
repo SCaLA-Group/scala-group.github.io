@@ -1,6 +1,7 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
+
 @charset "utf-8";
 
 /* Built-in Sass modules you’ll likely use across partials */
@@ -10,7 +11,7 @@
 /* Configure your design tokens BEFORE loading any of your partials.
    Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
 @use "variables" with (
-  $max-content-width: {{ site.max_width | default:  "930px" }}
+  $max-content-width: {{site.max_width | default: "930px"}}
 );
 
 /* Your project partials — convert these files to `@use "variables";`
@@ -28,12 +29,2708 @@
 @use "utilities";
 
 // Other specialized styles
-@use "distill";
-@use "cv";
 @use "tabs";
 @use "teachings";
 @use "typograms";
-@use "font-awesome/fontawesome";
-@use "font-awesome/brands";
-@use "font-awesome/solid";
-@use "font-awesome/regular";
+
+// SCaLA site branding. TU Delft Brandbook EN, primary and secondary palettes.
+:root {
+  --scala-cyan: #00a6d6;
+  --scala-blue: #0076c2;
+  --scala-dark-blue: #0c2340;
+  --scala-link-light: #0068ac;
+  --scala-link-dark: #51c5ea;
+  --scala-muted-text: #626262;
+  --global-theme-color: var(--scala-link-light);
+  --global-hover-color: #0c2340;
+  --global-hover-text-color: #ffffff;
+}
+html[data-theme="dark"] {
+  --scala-muted-text: #b5b5b5;
+  --global-theme-color: var(--scala-link-dark);
+  --global-hover-color: var(--scala-link-dark);
+  --global-hover-text-color: #000000;
+}
+#navbar {
+  border-top: 4px solid var(--scala-cyan);
+}
+.scala-eyebrow {
+  color: var(--global-theme-color);
+  font-size: 0.77rem;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+}
+.scala-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+a.scala-button {
+  background: var(--scala-dark-blue);
+  color: #fff;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--scala-cyan);
+  border-radius: 0.3rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+a.scala-button-secondary {
+  background: transparent;
+  color: var(--global-text-color);
+}
+a.scala-button:hover {
+  background: var(--scala-cyan);
+  color: #000;
+}
+.scala-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0 2.5rem;
+}
+.scala-card {
+  border: 1px solid var(--global-divider-color);
+  border-top: 2px solid var(--scala-cyan);
+  background: var(--global-card-bg-color);
+  padding: 1.05rem;
+  border-radius: 0.5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+a.scala-card {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+a.scala-card:hover {
+  border-color: var(--global-theme-color);
+}
+.scala-card h2,
+.scala-card h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0.5rem 0;
+}
+.scala-card p:last-child {
+  margin-bottom: 0;
+}
+.scala-card a {
+  margin-right: 0.8rem;
+}
+.scala-avatar {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--scala-dark-blue);
+  color: #fff;
+  border: 2px solid var(--scala-cyan);
+  font-weight: 700;
+}
+.scala-role {
+  font-weight: 600;
+  color: var(--global-theme-color);
+}
+.scala-detail {
+  font-size: 0.9rem;
+}
+.scala-teaching-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+  align-items: start;
+}
+.scala-breadcrumb {
+  margin: 0 0 0.75rem;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  a {
+    color: var(--global-theme-color);
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+  }
+}
+.scala-talks .abbr .badge {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.scala-publication-status,
+.scala-talk-type {
+  display: inline-block;
+  margin: 0 0.5rem 0 0;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid;
+  border-radius: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+.scala-talk-type {
+  color: #00558a;
+  background: #e6f4ff;
+  border-color: #0076c2;
+}
+.scala-publication-status--submitted {
+  color: #704300;
+  background: #fff4d6;
+  border-color: #a65b00;
+}
+.scala-publication-status--accepted {
+  color: #00558a;
+  background: #e6f4ff;
+  border-color: #0076c2;
+}
+.scala-publication-status--published {
+  color: #1b5b38;
+  background: #e9f6ed;
+  border-color: #2d7a4b;
+}
+html[data-theme="dark"] {
+  .scala-talk-type {
+    color: #8fd5ff;
+    background: #12354a;
+    border-color: #4ba9d8;
+  }
+  .scala-publication-status--submitted {
+    color: #ffd58a;
+    background: #3a2b14;
+    border-color: #b7812c;
+  }
+  .scala-publication-status--accepted {
+    color: #8fd5ff;
+    background: #12354a;
+    border-color: #4ba9d8;
+  }
+  .scala-publication-status--published {
+    color: #afdfbc;
+    background: #173725;
+    border-color: #4e9d6a;
+  }
+}
+.scala-member-group[aria-labelledby="faculty"] .scala-card {
+  align-self: start;
+}
+.scala-group-photos {
+  min-width: 0;
+  align-self: start;
+  h3 {
+    margin: 0 0 0.65rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .scala-group-photo-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+  figure {
+    min-width: 0;
+    margin: 0;
+  }
+  figure > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    border-radius: 0.3rem;
+  }
+  figcaption {
+    margin-top: 0.4rem;
+    text-align: center;
+    color: var(--scala-muted-text);
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 575px) {
+  .scala-group-photos {
+    .scala-group-photo-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    img {
+      width: auto;
+      max-height: 20rem;
+    }
+  }
+}
+.scala-group-photo-sidebar {
+  .scala-group-photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  img {
+    width: auto;
+    max-height: 18rem;
+  }
+}
+.scala-group-photo-story {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  .scala-group-photo-hero {
+    margin-bottom: 1.5rem;
+    > a {
+      height: auto;
+      max-height: none;
+    }
+    img {
+      width: 100%;
+      max-height: none;
+    }
+  }
+}
+.scala-people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+.scala-member-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  margin: 0 0 2.5rem;
+}
+@media (min-width: 992px) {
+  .scala-member-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    > .scala-member-group {
+      grid-column: 1 / -1;
+    }
+    > .scala-member-group[aria-labelledby="faculty"],
+    > .scala-member-group[aria-labelledby="postdoctoral-researchers"] {
+      grid-column: 1;
+    }
+    > .scala-group-photo-sidebar {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      padding-top: 2.75rem;
+    }
+  }
+}
+.scala-member-group > h2 {
+  margin-top: 0;
+}
+.scala-member-group .scala-people {
+  margin-bottom: 1rem;
+}
+.scala-people .scala-card {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem;
+  a {
+    margin-right: 0;
+  }
+  &:focus-within {
+    border-color: var(--global-theme-color);
+  }
+}
+.scala-member-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 156px;
+  height: 100%;
+  gap: 0.65rem;
+  h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    a {
+      text-decoration: none;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+}
+.scala-member-heading .scala-role {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+}
+.scala-member-heading .scala-member-affiliation {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--scala-muted-text);
+}
+.scala-member-copy {
+  display: grid;
+  gap: 0.4rem;
+  .scala-member-topic {
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .scala-member-note {
+    font-size: 0.8rem;
+    color: var(--scala-muted-text);
+  }
+}
+.scala-member-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  margin-top: auto;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--global-divider-color);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  a {
+    margin-right: 0;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+.scala-member-project {
+  scroll-margin-top: 6rem;
+}
+@media (max-width: 480px) {
+  .scala-people .scala-card {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 0.85rem;
+    padding: 0.85rem;
+  }
+  .scala-people .scala-portrait-card,
+  .scala-people .scala-card .scala-avatar {
+    width: 88px;
+    height: 132px;
+  }
+  .scala-member-details {
+    min-height: 132px;
+  }
+}
+:focus-visible {
+  outline: 3px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+.scala-portrait {
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 0.3rem;
+  border: 1px solid var(--global-divider-color);
+}
+.scala-portrait-card {
+  width: 104px;
+  height: 156px;
+  aspect-ratio: 2 / 3;
+}
+.scala-portrait-profile {
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+  margin-bottom: 1.5rem;
+}
+.scala-people .scala-avatar {
+  width: 104px;
+  height: 156px;
+  border-radius: 0.3rem;
+  font-size: 2rem;
+}
+.scala-avatar-profile {
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+  margin-bottom: 1.5rem;
+  border-radius: 0.3rem;
+  font-size: 2rem;
+}
+
+/* Consistent wordmark in the site navigation. */
+#navbar .scala-site-logo {
+  display: block;
+  width: 150px;
+  height: auto;
+  max-height: 44px;
+}
+
+/* Site navigation stays collapsed until the complete menu fits on one line. */
+#navbar.scala-navbar {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .navbar-toggler-main {
+    display: block;
+    margin-left: auto;
+  }
+  .navbar-collapse-main {
+    flex-basis: 100%;
+    text-align: left;
+  }
+  .navbar-collapse-main:not(.show) {
+    display: none;
+  }
+  .navbar-menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+  }
+  .nav-item.active > .nav-link {
+    color: var(--global-theme-color);
+  }
+}
+@media (min-width: 1100px) {
+  #navbar.scala-navbar {
+    .container {
+      flex-wrap: nowrap;
+    }
+    .navbar-toggler-main {
+      display: none;
+    }
+    .navbar-collapse-main {
+      display: flex !important;
+      flex-basis: auto;
+    }
+    .navbar-menu-list {
+      flex-direction: row;
+      align-items: center;
+      margin-left: auto;
+    }
+  }
+}
+.scala-skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2000;
+  transform: translateY(-200%);
+  padding: 0.75rem 1rem;
+  background: var(--global-bg-color);
+  color: var(--global-theme-color);
+}
+.scala-skip-link:focus {
+  transform: translateY(0);
+}
+#main-content {
+  scroll-margin-top: 6rem;
+}
+.scala-footer-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-left: 1rem;
+}
+.publications h2.bibliography {
+  color: var(--global-text-color);
+}
+.news .table,
+.news .table th,
+.news .table td {
+  color: var(--global-text-color);
+}
+.post .post-meta,
+.post .post-tags,
+.publications .author .more-authors {
+  color: #626262;
+}
+html[data-theme="dark"] {
+  .post .post-meta,
+  .post .post-tags,
+  .publications .author .more-authors {
+    color: #b5b5b5;
+  }
+}
+.post article p a:not(.btn):not(.scala-button),
+.post article li > a:not(.btn),
+.post article aside a,
+footer a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.publications [data-bib-panel][hidden],
+.publications [data-author-toggle][hidden],
+.publications [data-author-toggle] [hidden] {
+  display: none !important;
+}
+.publications .author button.more-authors {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.publications .links button {
+  cursor: pointer;
+  background-color: transparent;
+}
+.publications .links button.btn {
+  color: var(--global-text-color);
+  border: 1px solid var(--global-text-color);
+  padding: 0.25rem 1rem;
+  margin-left: 0;
+}
+.publications .links button.btn:hover {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}
+#navbar {
+  opacity: 1;
+}
+.post article td a,
+.scala-member-links a,
+.scala-teaching-grid > .scala-card > a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+#navbar.scala-navbar .nav-link {
+  padding: 0.5rem 0.55rem;
+}
+
+/* Homepage: a compact introduction, research highlights and a clear activity grid. */
+.scala-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-areas:
+    "intro focus"
+    "activity activity"
+    "publications publications"
+    "connect connect";
+  column-gap: clamp(1.5rem, 3vw, 2.5rem);
+  overflow-wrap: anywhere;
+  --home-surface: #f0f6fa;
+  --home-muted: #52616d;
+  --home-border: #ccdbe5;
+  --home-accent: var(--global-theme-color);
+  h1,
+  h2,
+  h3 {
+    font-weight: 400;
+  }
+  a {
+    text-underline-offset: 0.2em;
+    svg {
+      color: var(--home-accent);
+    }
+  }
+  h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.025em;
+  }
+}
+html[data-theme="dark"] .scala-home {
+  --home-surface: #172a35;
+  --home-muted: #b4c2cb;
+  --home-border: #38515f;
+}
+.scala-home-hero {
+  grid-area: intro;
+  padding: 0.5rem 0 2.6rem;
+}
+.scala-home-introduction {
+  .scala-eyebrow {
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 4vw, 3.35rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 0 0 1.2rem;
+    span {
+      color: var(--home-accent);
+    }
+  }
+  .scala-actions {
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1.35rem;
+  }
+}
+.scala-home-summary {
+  max-width: 100%;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+.scala-home-text-link {
+  font-weight: 500;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.scala-home-gallery {
+  grid-area: focus;
+  align-self: start;
+  margin-top: 0.5rem;
+  margin-bottom: 2.6rem;
+  padding: 1rem;
+  background: var(--home-surface);
+  border-top: 3px solid var(--scala-cyan);
+  border-radius: 0 0 0.5rem 0.5rem;
+  [hidden] {
+    display: none;
+  }
+  [data-gallery-stage] {
+    display: grid;
+  }
+  [data-gallery-slide] {
+    grid-area: 1 / 1;
+    min-width: 0;
+  }
+  [data-gallery-slide][hidden] {
+    display: block;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  figure {
+    margin: 0;
+  }
+  .scala-gallery-image {
+    display: block;
+    background: #fff;
+    border-radius: 0.25rem;
+    img {
+      display: block;
+      width: 100%;
+      // The compact metadata row leaves more image space at the same panel height.
+      height: clamp(11rem, 22vw, 14.4rem);
+      object-fit: contain;
+    }
+  }
+  .scala-gallery-image--logo img {
+    box-sizing: border-box;
+    padding: 1rem 1.5rem;
+  }
+  figcaption {
+    padding-top: 0.75rem;
+    h2 {
+      font-size: 1.15rem;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      margin: 0 0 0.4rem;
+    }
+    a {
+      font-size: 0.85rem;
+      text-decoration: underline;
+    }
+  }
+  a {
+    color: var(--home-accent);
+  }
+}
+.scala-home-gallery .scala-gallery-description {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.scala-gallery-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  > .scala-gallery-action {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+.scala-home-gallery .scala-gallery-credit {
+  flex: 0 1 auto;
+  margin: 0 0 0 auto;
+  text-align: right;
+  font-size: 0.7rem;
+  color: var(--home-muted);
+  line-height: 1.4;
+  a {
+    color: inherit;
+    font-size: 0.7rem;
+  }
+}
+.scala-gallery-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  margin-top: 0.5rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--home-border);
+}
+.scala-gallery-controls {
+  display: inline-flex;
+  gap: 0.1rem;
+  align-items: center;
+  button {
+    display: grid;
+    place-items: center;
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0.25rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--home-accent);
+    cursor: pointer;
+    font-size: 1.1rem;
+    &:hover {
+      background: var(--global-bg-color);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--home-accent);
+      outline-offset: 2px;
+    }
+  }
+  span {
+    color: var(--home-muted);
+    font-size: 0.8rem;
+    min-width: 2.5rem;
+    text-align: center;
+  }
+}
+@media (pointer: coarse) {
+  .scala-gallery-controls button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+.scala-gallery-links {
+  margin: 0;
+  color: var(--home-muted);
+  font-size: 0.8rem;
+  a {
+    text-decoration: underline;
+  }
+}
+.scala-home-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  margin-bottom: 1.2rem;
+  h2 {
+    margin: 0;
+  }
+  > a {
+    max-width: 100%;
+    font-size: 0.88rem;
+    white-space: normal;
+    text-decoration: underline;
+  }
+}
+.scala-home-publications {
+  grid-area: publications;
+  padding: 1.7rem 0 2.5rem;
+  border-top: 1px solid var(--home-border);
+}
+.scala-home-paper-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.scala-home-paper {
+  position: relative;
+  padding: 0 2rem 0 0;
+  border: 0;
+  background: transparent;
+  h3 {
+    font-size: 1.05rem;
+    line-height: 1.45;
+    margin: 0.6rem 0;
+  }
+  h3 a {
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+  &:hover,
+  &:focus-within {
+    border-color: var(--home-accent);
+  }
+  h3 a:hover,
+  h3 a:focus-visible {
+    color: var(--home-accent);
+    text-decoration: underline;
+  }
+}
+.scala-home-meta {
+  color: var(--home-muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 0;
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  span {
+    margin: 0 0.4rem;
+  }
+}
+.scala-home-authors {
+  color: var(--home-muted);
+  font-size: 0.87rem;
+  line-height: 1.45;
+  margin: 0;
+}
+.scala-home-paper-arrow,
+.scala-home-story-arrow,
+.scala-blog-card-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: var(--home-accent, var(--global-theme-color));
+  font-size: 1.3rem;
+  &:hover {
+    background: color-mix(in srgb, var(--home-accent, var(--global-theme-color)) 10%, transparent);
+  }
+}
+.scala-home-activity {
+  grid-area: activity;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  padding: 1.75rem 0 2rem;
+  border-top: 1px solid var(--home-border);
+}
+.scala-home-news-item {
+  h3 {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin: 0.45rem 0;
+    a {
+      color: var(--global-text-color);
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--home-accent);
+      text-decoration: underline;
+    }
+  }
+  > div {
+    margin-top: 0.8rem;
+    line-height: 1.7;
+  }
+  a {
+    text-decoration: underline;
+  }
+}
+.scala-home-network {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 0.87rem;
+  text-decoration: underline;
+}
+.scala-home-talk {
+  + .scala-home-talk {
+    border-top: 1px solid var(--home-border);
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+    line-height: 1.45;
+    margin: 0.5rem 0 0.6rem;
+  }
+  h3 a {
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+  h3 a:hover,
+  h3 a:focus-visible {
+    color: var(--home-accent);
+    text-decoration: underline;
+  }
+}
+.scala-home-latest-heading {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+.scala-home-connect {
+  grid-area: connect;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--home-border);
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    span {
+      color: var(--home-muted);
+    }
+  }
+}
+.scala-home-connect-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  a {
+    padding: 0.4rem 0;
+  }
+}
+@media (max-width: 767px) {
+  .scala-home {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "intro"
+      "focus"
+      "activity"
+      "publications"
+      "connect";
+  }
+  .scala-home-activity,
+  .scala-home-connect {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .scala-home-hero {
+    padding-bottom: 2rem;
+  }
+  .scala-home-paper-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scala-home-section-heading {
+    align-items: flex-start;
+  }
+  .scala-home-section-heading h2 {
+    font-size: 1.4rem;
+  }
+  .scala-home-connect {
+    gap: 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .scala-home-paper {
+    transition: border-color 0.15s ease;
+  }
+}
+.scala-home .scala-button span {
+  color: inherit;
+}
+.scala-home-connect .scala-eyebrow {
+  color: var(--home-accent);
+}
+@media (max-width: 600px) {
+  .scala-home {
+    margin-top: -1rem;
+  }
+}
+.scala-home-paper h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0.35rem;
+}
+.scala-home-paper .scala-publication-status {
+  margin-left: 0;
+  font-size: 0.73rem;
+  padding: 0.1rem 0.4rem;
+}
+
+/* History stays browsable without the large portraits and repeated metadata. */
+.scala-archive-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 0.7rem;
+  margin: 1rem 0 2rem;
+}
+.scala-card.scala-archive-card {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid var(--global-divider-color);
+  h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0 0 0.5rem;
+  }
+  p {
+    margin: 0.4rem 0 0;
+  }
+  a {
+    margin-right: 0;
+  }
+  .scala-archive-meta {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+}
+.scala-alumni-card {
+  .scala-alumni-project {
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+  .scala-alumni-project a {
+    color: var(--global-text-color);
+    text-decoration: underline;
+  }
+}
+.scala-member-group > h2,
+.scala-teaching-catalogue section > h2 {
+  scroll-margin-top: 6rem;
+}
+
+/* Citation anchors must clear the fixed navigation after revealing filtered results. */
+.publications .row > [id] {
+  scroll-margin-top: 6rem;
+}
+
+/* Blog stories share the site's compact card style. */
+.scala-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+.scala-blog-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.35rem;
+  overflow: hidden;
+  background: var(--global-card-bg-color);
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  h2 {
+    margin: 0.6rem 0;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+}
+.scala-blog-card-body {
+  padding: 1.25rem;
+}
+.post-content img.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Full member pages; the group listing remains compact. */
+.scala-profile-hero {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  margin: 0 0 2rem;
+  .scala-portrait-profile,
+  .scala-avatar-profile {
+    width: 160px;
+    height: 200px;
+    margin: 0;
+    aspect-ratio: 4 / 5;
+  }
+}
+.scala-profile-hero--alumni {
+  grid-template-columns: 104px minmax(0, 1fr);
+  margin-bottom: 1.5rem;
+  .scala-portrait-profile {
+    width: 104px;
+    height: 130px;
+  }
+}
+.scala-profile-hero--initials {
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+  .scala-avatar-profile {
+    width: 72px;
+    height: 72px;
+    aspect-ratio: 1;
+    font-size: 1.5rem;
+  }
+}
+.scala-profile-introduction {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  > p {
+    margin: 0 0 0.75rem;
+  }
+}
+.scala-profile-affiliation {
+  line-height: 1.5;
+}
+.scala-profile-links,
+.scala-profile-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+.scala-profile-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  max-width: 100%;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.3rem;
+  text-decoration: none;
+  &:hover {
+    border-color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+.scala-profile-resources {
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--global-divider-color);
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+.scala-profile-section {
+  margin: 2rem 0;
+  scroll-margin-top: 6rem;
+  h2 {
+    scroll-margin-top: 6rem;
+  }
+  li {
+    margin-bottom: 0.6rem;
+  }
+}
+.scala-profile-table {
+  max-width: 100%;
+  overflow-x: auto;
+  table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  td:first-child {
+    white-space: nowrap;
+  }
+}
+.scala-profile-timeline {
+  list-style: none;
+  padding: 0 0 0 1rem;
+  border-left: 2px solid var(--scala-cyan);
+  li {
+    margin-bottom: 1.2rem;
+  }
+  span {
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+  p {
+    margin: 0.3rem 0 0;
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 600px) {
+  .scala-profile-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .scala-profile-hero--initials {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 0.8rem;
+    .scala-avatar-profile {
+      width: 56px;
+      height: 56px;
+      font-size: 1.2rem;
+    }
+  }
+}
+
+/* Shared hierarchy and sibling navigation across pages and collections. */
+.scala-page-navigation {
+  margin: 0 0 0.65rem;
+  .scala-breadcrumb {
+    margin-bottom: 0.65rem;
+  }
+  .scala-breadcrumb li {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    min-width: 0;
+  }
+  .scala-breadcrumb li + li::before {
+    content: "›";
+    color: var(--global-text-color-light);
+  }
+}
+.scala-section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  padding-bottom: 0.6rem;
+  font-size: 0.85rem;
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    &:hover {
+      background: color-mix(in srgb, var(--global-theme-color) 9%, transparent);
+      text-decoration: underline;
+    }
+    &[aria-current] {
+      background: color-mix(in srgb, var(--global-theme-color) 9%, transparent);
+      font-weight: 600;
+      box-shadow: inset 0 -2px var(--global-theme-color);
+    }
+  }
+}
+.scala-page-outline {
+  margin: 0 0 1.5rem;
+  font-size: 0.85rem;
+  summary {
+    cursor: pointer;
+    color: var(--global-theme-color);
+    width: fit-content;
+    padding: 0.35rem 0;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    list-style: none;
+    padding: 0.5rem 0;
+    margin: 0;
+  }
+}
+.post article h2 {
+  scroll-margin-top: 6rem;
+}
+.post-title,
+.scala-breadcrumb li,
+.scala-section-nav a {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.scala-page-navigation .scala-breadcrumb [aria-current="page"] span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The latest bibliography year is open; older years remain available on demand. */
+.scala-year-group {
+  border-top: 1px solid var(--global-divider-color);
+  margin-top: 1rem;
+  > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 48px;
+    padding: 0.65rem 0;
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker {
+      display: none;
+    }
+    &::before {
+      content: "";
+      flex: 0 0 0.4rem;
+      width: 0.4rem;
+      height: 0.4rem;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(-45deg);
+    }
+    h2.bibliography {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    &:hover h2 {
+      color: var(--global-theme-color);
+    }
+  }
+  &[open] > summary::before {
+    transform: rotate(45deg);
+  }
+  .scala-year-count {
+    margin-left: auto;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+  }
+  > ol.bibliography {
+    margin-top: 0.75rem;
+  }
+  &[hidden] {
+    display: none;
+  }
+}
+
+.scala-group-nav {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1.75rem;
+  gap: 0.5rem;
+  a {
+    min-height: 40px;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.35rem;
+    padding: 0.45rem 0.8rem;
+    &:hover {
+      border-color: var(--global-theme-color);
+    }
+  }
+}
+
+/* Metadata stays readable in both themes, including links with upstream colours. */
+.scala-year-count,
+.post .post-meta,
+.post .post-meta a,
+.post .post-tags,
+.post .post-tags a {
+  color: #626262;
+}
+html[data-theme="dark"] {
+  .scala-year-count,
+  .post .post-meta,
+  .post .post-meta a,
+  .post .post-tags,
+  .post .post-tags a {
+    color: #b5b5b5;
+  }
+}
+.post .scala-year-group .scala-year-count {
+  color: #626262;
+}
+html[data-theme="dark"] .post .scala-year-group .scala-year-count {
+  color: #b5b5b5;
+}
+.scala-grid > .scala-card > a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* Course, profile and archive tables inherit the active colour theme. */
+.post article table,
+.post article table th,
+.post article table td {
+  color: var(--global-text-color);
+}
+
+/* Recent stories stay current automatically; historical events live in the blog. */
+.scala-home-story {
+  position: relative;
+  padding-right: 2rem;
+  h3 {
+    font-size: 1.35rem;
+    line-height: 1.4;
+    margin: 0.65rem 0;
+  }
+  h3 a {
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+  h3 a:hover {
+    color: var(--home-accent);
+    text-decoration: underline;
+  }
+  > p {
+    line-height: 1.6;
+    margin: 0.75rem 0 1rem;
+  }
+}
+.scala-home-updates {
+  display: contents;
+}
+.scala-home-updates > section {
+  min-width: 0;
+}
+
+/* Local sections are visible below the page title, distinct from the site menu. */
+.scala-context-nav {
+  margin: 0 0 1.5rem;
+  padding: 0.45rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.35rem;
+  background: color-mix(in srgb, var(--global-theme-color) 4%, transparent);
+  gap: 0.25rem 0.4rem;
+  a {
+    min-height: 42px;
+  }
+}
+.scala-page-navigation .scala-context-nav {
+  margin-top: 0.75rem;
+}
+// Teaching overview: open sections and compact rows instead of equal-height cards.
+.scala-teaching-overview {
+  section + section {
+    margin-top: 2rem;
+  }
+  .scala-teaching-section-heading,
+  .scala-teaching-section-title {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+  .scala-teaching-section-heading {
+    justify-content: space-between;
+    padding-bottom: 0.55rem;
+    border-bottom: 2px solid var(--global-theme-color);
+    > a {
+      font-size: 0.85rem;
+    }
+  }
+  .scala-teaching-section-heading h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+  .scala-teaching-year {
+    font-size: 0.9rem;
+  }
+  .scala-teaching-summary-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+    h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    h3 a {
+      text-decoration: none;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  .scala-teaching-summary-meta {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  .scala-teaching-enquiry {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    margin-top: 1.5rem;
+    padding: 0.9rem 1rem;
+    border-radius: 0.3rem;
+    background: color-mix(in srgb, var(--global-theme-color) 6%, var(--global-bg-color));
+    font-size: 0.9rem;
+    p {
+      margin: 0;
+    }
+  }
+}
+@media (max-width: 767px) {
+  .scala-teaching-overview .scala-teaching-summary-list {
+    grid-template-columns: 1fr;
+  }
+}
+.scala-topic-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 1rem 0 1.75rem;
+  font-size: 0.9rem;
+}
+
+.scala-research-themes .scala-topic-links,
+.scala-software-entry .scala-topic-links {
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  a {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    line-height: 1.5;
+    text-decoration: none;
+    &:hover,
+    &:focus-visible {
+      background: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      color: var(--global-bg-color);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* A shared reading rhythm, while grids and tables retain the full page width. */
+.post > .post-header {
+  margin-bottom: 1.5rem;
+  .post-description {
+    max-width: 72ch;
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+}
+.post > article {
+  line-height: 1.65;
+  > p,
+  > ul,
+  > ol,
+  > blockquote {
+    max-width: 74ch;
+  }
+  > h2,
+  > section > h2,
+  .scala-member-group > h2,
+  .scala-profile-section > h2,
+  .scala-teaching-catalogue section > h2 {
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+}
+.post-content > p,
+.post-content > ul,
+.post-content > ol,
+.post-content #markdown-content > p,
+.post-content #markdown-content > ul,
+.post-content #markdown-content > ol,
+.post-content #markdown-content > blockquote,
+.scala-profile-details > p,
+.scala-profile-section > p,
+.scala-member-project > p {
+  max-width: 74ch;
+  line-height: 1.7;
+}
+.scala-grid:not(.scala-people) > .scala-card {
+  display: flex;
+  flex-direction: column;
+  > h2:first-child,
+  > h3:first-child {
+    margin-top: 0;
+  }
+  > a:last-child {
+    margin-top: auto;
+    padding-top: 0.5rem;
+    align-self: flex-start;
+  }
+}
+.scala-blog-card {
+  display: flex;
+  flex-direction: column;
+}
+.scala-blog-card-body {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  > .scala-home-meta {
+    padding-right: 2.5rem;
+  }
+  > .scala-blog-card-arrow {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+.scala-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 2.5rem;
+}
+.scala-topic {
+  min-width: 0;
+  padding-top: 1.1rem;
+  border-top: 2px solid var(--global-divider-color);
+  display: flex;
+  flex-direction: column;
+  h2 {
+    margin: 0 0 0.8rem;
+    font-size: 1.45rem;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+  }
+  p {
+    margin-bottom: 1rem;
+  }
+  > .scala-topic-links,
+  > p:last-child {
+    margin-top: auto;
+    margin-bottom: 0;
+  }
+}
+.scala-home-activity > section > .scala-eyebrow,
+.scala-home-updates > section > .scala-eyebrow {
+  margin: 0 0 0.75rem;
+}
+.scala-home-story h3 {
+  font-size: 1.15rem;
+  margin-top: 0.45rem;
+}
+.scala-home-story > p {
+  font-size: 0.95rem;
+  margin-top: 0.4rem;
+}
+@media (max-width: 767px) {
+  .scala-topic-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .scala-home-gallery {
+    margin-top: 0;
+  }
+}
+
+/* All inner pages share the same title/control row and optional metadata. */
+#main-content.scala-inner-page {
+  margin-top: 1rem;
+}
+.post > .scala-page-header {
+  margin-bottom: 1.25rem;
+  .post-title {
+    margin: 0;
+    min-width: 0;
+    font-size: clamp(1.8rem, 3vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .scala-section-nav {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    gap: 0.15rem 0.25rem;
+    a {
+      min-height: 36px;
+      padding: 0.3rem 0.55rem;
+    }
+  }
+  .scala-group-nav a {
+    border: 0;
+    border-radius: 0.25rem;
+  }
+}
+.scala-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+}
+.scala-header-controls {
+  display: flex;
+  flex: 1 0 auto;
+  max-width: 100%;
+  justify-content: flex-end;
+  .scala-section-nav {
+    justify-content: flex-end;
+  }
+}
+.scala-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.85rem;
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #626262;
+}
+html[data-theme="dark"] .scala-header-meta {
+  color: #b5b5b5;
+}
+.scala-member-group .scala-people {
+  margin-top: 0.75rem;
+}
+@media (max-width: 991px) {
+  .scala-header-controls {
+    flex-basis: 100%;
+    justify-content: flex-start;
+    .scala-section-nav {
+      justify-content: flex-start;
+    }
+  }
+}
+@media (pointer: coarse) {
+  .scala-page-header .scala-section-nav a {
+    min-height: 44px;
+  }
+}
+.scala-bib-search {
+  flex: 0 1 26rem;
+  width: 26rem;
+  min-width: min(100%, 15rem);
+  position: relative;
+  .bibsearch-form-input {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-radius: 0.35rem;
+  }
+}
+.scala-search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.scala-topic-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: start;
+  gap: 1rem 2rem;
+  .scala-topic-intro-text {
+    min-width: 0;
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+  figure {
+    min-width: 0;
+    margin: 0;
+  }
+  .scala-topic-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    padding: 0.4rem;
+    background: #fff;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.35rem;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+  figcaption {
+    margin-top: 0.35rem;
+    font-size: 0.7rem;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 767px) {
+  .scala-topic-intro {
+    grid-template-columns: minmax(0, 1fr);
+    figure {
+      width: 280px;
+      max-width: 100%;
+      justify-self: center;
+    }
+  }
+}
+.scala-topic-publications {
+  margin-top: 1rem;
+  > .scala-header-row {
+    margin-bottom: 0.85rem;
+    > h2 {
+      min-width: 0;
+      max-width: 100%;
+      margin: 0;
+      font-size: 1.4rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+.scala-bibliography-list > .publications,
+.scala-topic-publications > .publications {
+  margin-top: 0;
+  > .scala-year-group:first-child {
+    margin-top: 0;
+    border-top: 0;
+  }
+  .scala-year-group > summary {
+    min-height: 40px;
+    padding: 0.4rem 0;
+    h2.bibliography {
+      border: 0;
+      padding: 0;
+      text-align: left;
+      line-height: 1.3;
+    }
+  }
+}
+@media (max-width: 600px) {
+  .scala-bib-search {
+    flex-basis: 100%;
+  }
+}
+@media (pointer: coarse) {
+  .scala-bib-search .bibsearch-form-input,
+  .scala-bibliography-list .scala-year-group > summary {
+    min-height: 44px;
+  }
+}
+/* Story content follows the same reading width and heading rhythm as pages. */
+.post-content #markdown-content {
+  > p,
+  > ul,
+  > ol {
+    max-width: 74ch;
+    line-height: 1.7;
+  }
+  > h2 {
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+}
+
+/* Teaching listings are summaries; full project information lives on detail pages. */
+.scala-teaching-catalogue {
+  .scala-grid {
+    gap: 0.75rem;
+    margin: 0.75rem 0 1.75rem;
+    align-items: start;
+  }
+  .scala-teaching-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  }
+  .scala-card {
+    padding: 0.85rem 1rem;
+    h3 {
+      font-size: 1.05rem;
+      line-height: 1.35;
+      margin: 0 0 0.4rem;
+    }
+    p {
+      font-size: 0.85rem;
+      line-height: 1.45;
+      margin: 0.25rem 0;
+    }
+    a {
+      margin-right: 0;
+    }
+    > a {
+      font-size: 0.85rem;
+      line-height: 1.45;
+    }
+    > a:last-child {
+      margin-top: 0.35rem;
+      padding-top: 0;
+    }
+    .scala-card-actions {
+      margin-top: 0.45rem;
+      margin-bottom: 0;
+    }
+  }
+  .scala-archive-card {
+    padding: 0.7rem 0.85rem;
+    h3 {
+      font-size: 1rem;
+      margin-bottom: 0.3rem;
+    }
+    .scala-archive-meta {
+      margin-top: 0.2rem;
+      font-size: 0.8rem;
+    }
+  }
+}
+
+/* Native disclosures keep teaching archives compact and usable without JavaScript. */
+.scala-teaching-catalogue {
+  .scala-catalogue-disclosure {
+    margin: 0.65rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+    > summary {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      padding: 0.8rem 0;
+      cursor: pointer;
+      list-style: none;
+      &::-webkit-details-marker {
+        display: none;
+      }
+      &::before {
+        content: "";
+        flex: 0 0 0.4rem;
+        width: 0.4rem;
+        height: 0.4rem;
+        border-right: 1.5px solid currentColor;
+        border-bottom: 1.5px solid currentColor;
+        transform: rotate(-45deg);
+        align-self: center;
+      }
+      h2 {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.65rem;
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+        font-size: 1.25rem;
+        line-height: 1.4;
+        font-weight: 500;
+      }
+      &:hover h2 {
+        color: var(--global-theme-color);
+      }
+      &:focus-visible {
+        outline: 2px solid var(--global-theme-color);
+        outline-offset: 3px;
+        border-radius: 0.2rem;
+      }
+    }
+    &[open] > summary::before {
+      transform: rotate(45deg);
+    }
+  }
+  .scala-catalogue-title {
+    flex: 1 1 10rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .scala-catalogue-count {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
+    font-size: 0.85rem;
+  }
+  .scala-catalogue-availability {
+    margin: -0.25rem 0 0.75rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Secondary navigation stays below the primary menu, except on the homepage. */
+.scala-sticky-submenu {
+  position: sticky;
+  top: var(--scala-nav-height, 75px);
+  z-index: 1020;
+  border-bottom: 1px solid var(--global-divider-color);
+  background: var(--global-bg-color);
+}
+.scala-submenu-inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.scala-sticky-submenu .scala-section-nav {
+  flex: 1;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+  margin: 0;
+  padding: 0.15rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  gap: 0.15rem;
+  a {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 0.4rem 0.65rem;
+    white-space: nowrap;
+    border: 0;
+    border-radius: 0.25rem;
+  }
+}
+#main-content.scala-home-main {
+  margin-top: 1.5rem;
+}
+#main-content,
+#main-content [id] {
+  scroll-margin-top: calc(var(--scala-nav-height, 75px) + var(--scala-submenu-height, 0px) + 16px);
+}
+@media (pointer: coarse) {
+  .scala-sticky-submenu .scala-section-nav a {
+    min-height: 44px;
+  }
+}
+
+.scala-sticky-submenu a:focus-visible {
+  outline-offset: -3px;
+}
+@media (min-width: 1100px) {
+  .scala-sticky-submenu .scala-section-nav > a:first-child {
+    margin-left: auto;
+  }
+}
+
+/* Opportunities: three clear routes and one shared contact point. */
+.scala-opportunities {
+  .scala-opportunities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem 2rem;
+    > section {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      border-top: 2px solid var(--global-theme-color);
+      padding-top: 0.9rem;
+    }
+  }
+  h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    font-weight: 500;
+  }
+  p {
+    margin: 0 0 0.9rem;
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .scala-opportunity-links {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0.15rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+  }
+  .scala-opportunities-contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-top: 2rem;
+    padding: 1.1rem 1.25rem;
+    border-radius: 0.35rem;
+    background: color-mix(in srgb, var(--global-theme-color) 6%, var(--global-bg-color));
+    > div {
+      max-width: 65ch;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+    p {
+      margin-bottom: 0;
+    }
+    .scala-button {
+      flex: 0 0 auto;
+      max-width: 100%;
+      padding-inline: 0.65em;
+      overflow-wrap: anywhere;
+      font-size: 0.9rem;
+    }
+  }
+  .scala-opportunities-location {
+    font-size: 0.85rem;
+    margin: 0.8rem 0 0;
+  }
+}
+@media (min-width: 992px) {
+  .scala-opportunities .scala-opportunities-grid {
+    row-gap: 0;
+    > section {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 3;
+      align-items: start;
+    }
+  }
+}
+@media (max-width: 991px) {
+  .scala-opportunities .scala-opportunities-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .scala-opportunities .scala-opportunities-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Shared hierarchy and metadata for profiles and expandable archives. */
+.scala-member-project > h3 {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  line-height: 1.4;
+  font-weight: 500;
+  margin: 0.5rem 0 0.75rem;
+}
+.scala-catalogue-count {
+  color: #626262;
+  font-weight: 400;
+}
+html[data-theme="dark"] .scala-catalogue-count {
+  color: #b5b5b5;
+}
+
+/* Research pages connect themes, funded projects and scientific software. */
+.scala-research-themes {
+  .scala-research-theme {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 1rem 2rem;
+    padding: 1.1rem 0;
+    border-top: 1px solid var(--global-divider-color);
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.45rem;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    p {
+      margin: 0 0 0.7rem;
+      max-width: 74ch;
+    }
+    figure {
+      min-width: 0;
+      margin: 0;
+      align-self: center;
+    }
+    .scala-research-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 156px;
+      padding: 0.65rem;
+      background: #fff;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.6rem;
+      box-shadow: 0 3px 12px rgba(12, 35, 64, 0.06);
+      &:hover,
+      &:focus-visible {
+        border-color: var(--global-theme-color);
+        .scala-research-zoom {
+          background: #0c2340;
+          color: #fff;
+        }
+      }
+    }
+    .scala-research-zoom {
+      position: absolute;
+      right: 0.4rem;
+      bottom: 0.4rem;
+      display: grid;
+      place-items: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      background: #eef5f9;
+      color: #0c2340;
+    }
+    img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: 100%;
+      margin: 0 auto;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 0.25rem;
+    }
+    figcaption {
+      margin-top: 0.5rem;
+      line-height: 1.45;
+      text-align: center;
+    }
+    .scala-research-caption {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    .scala-research-credit {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.7rem;
+    }
+  }
+  .scala-topic-links {
+    margin: 0;
+  }
+}
+.scala-research-initiatives {
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1.1rem;
+  > h2 {
+    margin: 0 0 0.8rem;
+    font-size: 1.45rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+}
+.scala-initiative-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  li {
+    min-width: 0;
+  }
+  h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
+@media (max-width: 991px) {
+  .scala-initiative-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 575px) {
+  .scala-initiative-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.scala-research-intro {
+  margin-bottom: 1rem;
+  max-width: 74ch;
+}
+.scala-project-list {
+  .scala-current-projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+    margin: 0.8rem 0 2rem;
+  }
+  .scala-card > p {
+    font-size: 0.95rem;
+    margin: 0.4rem 0;
+  }
+  .scala-card .scala-research-project-meta {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+  }
+}
+.scala-research-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  h2 {
+    margin: 0;
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    line-height: 1.3;
+    font-weight: 500;
+  }
+  > span {
+    flex: 0 0 auto;
+    font-size: 0.85rem;
+  }
+}
+.scala-previous-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  margin: 0.65rem 0 0;
+  padding: 0;
+  list-style: none;
+  > li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+  p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
+.scala-software-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+.scala-software-entry {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1rem;
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  p {
+    margin: 0 0 0.75rem;
+  }
+  .scala-topic-links {
+    margin: auto 0 0;
+  }
+}
+.scala-software-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  min-height: 90px;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  h2 {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+.scala-software-identity {
+  flex: 0 0 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  max-width: 100%;
+  height: 76px;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border-radius: 0.25rem;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+.scala-research-project-context {
+  margin-bottom: 1.25rem;
+}
+.scala-research-project-summary {
+  max-width: 74ch;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  margin: 0 0 0.65rem;
+}
+.scala-research-project-context .scala-research-project-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin: 0;
+  font-size: 0.85rem;
+}
+.scala-project-status {
+  padding: 0.15rem 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
+  font-weight: 500;
+}
+.scala-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-top: 1.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--global-divider-color);
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .scala-research-themes .scala-research-theme,
+  .scala-project-list .scala-current-projects,
+  .scala-previous-projects,
+  .scala-software-grid {
+    grid-template-columns: 1fr;
+  }
+  .scala-software-header--text {
+    min-height: 0;
+  }
+  .scala-research-themes .scala-research-theme {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scala-research-themes .scala-research-theme figure {
+    width: 300px;
+    max-width: 100%;
+  }
+}
+
+/* Shared university and partner information for thesis lists and profiles. */
+.scala-thesis-context {
+  margin: 0.6rem 0;
+  line-height: 1.5;
+  > div {
+    margin-top: 0.15rem;
+  }
+  dt,
+  dd {
+    display: inline;
+    margin: 0;
+  }
+  dt {
+    font-weight: 500;
+  }
+  dd {
+    overflow-wrap: anywhere;
+  }
+  &--compact {
+    margin: 0.35rem 0;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+}
+
+/* University identity follows the project's main university, independently of partners. */
+.scala-thesis-card,
+.scala-thesis-context {
+  --scala-university-accent: var(--scala-university-color, var(--global-theme-color));
+}
+.scala-card.scala-thesis-card {
+  border-inline-start: 4px solid var(--scala-university-accent);
+  border-top-color: var(--scala-university-accent);
+  background: color-mix(in srgb, var(--scala-university-accent) 4%, var(--global-bg-color));
+}
+.scala-university-swatch {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-inline-end: 0.4em;
+  border-radius: 50%;
+  background: var(--scala-university-accent);
+  vertical-align: 0.05em;
+}
+html[data-theme="dark"] .scala-thesis-card,
+html[data-theme="dark"] .scala-thesis-context {
+  --scala-university-accent: var(--scala-university-color-dark, var(--global-theme-color));
+}
+
+/* Featured vacancies precede the general opportunities without altering its three columns. */
+.scala-opportunities .scala-featured-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--global-divider-color);
+  border-inline-start: 4px solid var(--global-theme-color);
+  border-radius: 0.35rem;
+  background: color-mix(in srgb, var(--global-theme-color) 4%, var(--global-bg-color));
+  .scala-eyebrow {
+    font-size: 0.78rem;
+    margin-bottom: 0.4rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+  .scala-opening-team {
+    margin-bottom: 0;
+    font-size: 0.88rem;
+  }
+  .scala-opening-application {
+    min-width: 13rem;
+  }
+  .scala-opening-dates {
+    margin: 0 0 0.9rem;
+    > div + div {
+      margin-top: 0.65rem;
+    }
+    dt {
+      font-size: 0.8rem;
+      font-weight: 400;
+    }
+    dd {
+      margin: 0;
+      font-weight: 500;
+    }
+  }
+  .scala-button {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 767px) {
+  .scala-opportunities .scala-featured-opening {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    .scala-opening-application {
+      min-width: 0;
+    }
+  }
+}
+
+/* Blog discovery stays local to the listing; cards and archives work without JS. */
+.scala-blog-browser {
+  [hidden] {
+    display: none !important;
+  }
+  .scala-blog-grid {
+    margin-top: 1rem;
+  }
+}
+.scala-blog-filters {
+  margin: 0.8rem 0 0;
+}
+.scala-blog-filter-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr) minmax(0, 1.45fr) minmax(0, 0.75fr);
+  gap: 0.75rem;
+  > div {
+    min-width: 0;
+  }
+  label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+  input,
+  select {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    padding: 0.5rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.3rem;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font: inherit;
+    font-size: 0.9rem;
+  }
+}
+.scala-blog-filter-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  p {
+    margin: 0;
+  }
+  button {
+    min-height: 32px;
+    padding: 0.2rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+    cursor: pointer;
+    font: inherit;
+    &:disabled {
+      color: var(--global-text-color-light);
+      text-decoration: none;
+      cursor: default;
+    }
+  }
+}
+.scala-blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  list-style: none;
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    text-decoration: none !important;
+    &:hover {
+      border-color: var(--global-theme-color);
+      background: color-mix(in srgb, var(--global-theme-color) 7%, var(--global-bg-color));
+    }
+  }
+}
+.scala-blog-empty {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.3rem;
+}
+@media (max-width: 767px) {
+  .scala-blog-filter-fields {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+    gap: 0.5rem;
+    .scala-blog-query {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+/* Bibliography titles remain compact while participating in the page outline. */
+.publications ol.bibliography h3.title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+}

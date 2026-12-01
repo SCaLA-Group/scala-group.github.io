@@ -1,0 +1,39 @@
+{%- comment -%}Link known names in plain-text metadata; retain spelling and punctuation.{%- endcomment -%}
+{%- assign linked_names_text = include.names | escape -%}
+{%- if linked_names_text != '' -%}
+  {%- for linked_person in site.data.people -%}
+    {%- assign linked_person_index = forloop.index -%}
+    {%- assign linked_person_profile = site.data.member_profiles[linked_person.id] -%}
+    {%- assign linked_name_variants = linked_person.name | split: '|||' -%}
+    {%- if linked_person_profile.publication_names -%}
+      {%- assign linked_name_variants = linked_name_variants | concat: linked_person_profile.publication_names -%}
+    {%- endif -%}
+    {%- if linked_person_profile.link_names -%}
+      {%- assign linked_name_variants = linked_name_variants | concat: linked_person_profile.link_names -%}
+    {%- endif -%}
+    {%- assign linked_name_variants = linked_name_variants | uniq -%}
+    {%- for linked_name in linked_name_variants -%}
+      {%- capture linked_name_token -%}SCALA_MEMBER_{{ linked_person_index }}_NAME_{{ forloop.index }}_END{%- endcapture -%}
+      {%- assign linked_name_escaped = linked_name | escape -%}
+      {%- assign linked_names_text = linked_names_text | replace: linked_name_escaped, linked_name_token -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- for linked_person in site.data.people -%}
+    {%- assign linked_person_index = forloop.index -%}
+    {%- assign linked_person_profile = site.data.member_profiles[linked_person.id] -%}
+    {%- assign linked_name_variants = linked_person.name | split: '|||' -%}
+    {%- if linked_person_profile.publication_names -%}
+      {%- assign linked_name_variants = linked_name_variants | concat: linked_person_profile.publication_names -%}
+    {%- endif -%}
+    {%- if linked_person_profile.link_names -%}
+      {%- assign linked_name_variants = linked_name_variants | concat: linked_person_profile.link_names -%}
+    {%- endif -%}
+    {%- assign linked_name_variants = linked_name_variants | uniq -%}
+    {%- for linked_name in linked_name_variants -%}
+      {%- capture linked_name_token -%}SCALA_MEMBER_{{ linked_person_index }}_NAME_{{ forloop.index }}_END{%- endcapture -%}
+      {%- capture linked_name_anchor -%}<a href="{{ linked_person.profile_url | relative_url }}">{{ linked_name | escape }}</a>{%- endcapture -%}
+      {%- assign linked_names_text = linked_names_text | replace: linked_name_token, linked_name_anchor -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endif -%}
+{{- linked_names_text -}}

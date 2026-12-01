@@ -1,0 +1,51 @@
+- id: frosch
+  name: FROSch
+  involvement: Major development contributions
+  image: /assets/img/software/frosch-logo.png
+  alt: FROSch logo with overlapping blue and red frogs.
+  description: Fast and Robust Overlapping Schwarz preconditioners for parallel simulations. We make major contributions to its development within Trilinos.
+  links:
+    - label: Project website
+      url: https://shylu-frosch.github.io/
+    - label: Related publications
+      url: /software/frosch/
+    - label: About Trilinos
+      url: /software/#trilinos
+- id: feddlib
+  name: FEDDLib
+  involvement: Contributions
+  description: A parallel finite element and domain decomposition library based on Trilinos. Most development takes place at the University of Cologne; we have contributed to the library and its use with FROSch.
+  links:
+    - label: Project website
+      url: https://feddlib.github.io/
+    - label: Code
+      url: https://github.com/FEDDLib/FEDDLib
+- id: trilinos
+  name: Trilinos
+  involvement: Software development and community
+  image: /assets/img/software/trilinos-logo.png
+  alt: Trilinos navy symbol and wordmark.
+  description: An open-source collection of libraries for large-scale scientific computing. We are closely involved in its software development and community, including through FROSch.
+  links:
+    - label: Project website
+      url: https://trilinos.github.io/
+- id: ngsolve
+  name: NGSolve
+  involvement: Research, teaching, and smaller contributions
+  image: /assets/img/software/ngsolve-logo.png
+  alt: NGSolve logo showing a colored finite element mesh.
+  description: An open-source finite element package for multiphysics problems. We use it in research and teaching and have made smaller software contributions.
+  links:
+    - label: Website and documentation
+      url: https://ngsolve.org/
+    - label: Example application
+      url: /publications/#Giammatteo:2025:HDA
+- id: dealii
+  name: deal.II
+  involvement: Collaborative research
+  description: An open-source finite element library. With Thomas Wick, we have worked on coupling deal.II to FROSch for scalable iterative solvers.
+  links:
+    - label: Website and documentation
+      url: https://www.dealii.org/
+    - label: FROSch–deal.II interface
+      url: /publications/#Heinlein:2025:CDF

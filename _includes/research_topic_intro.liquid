@@ -1,0 +1,38 @@
+{% assign topic_data = site.data.publication_topics[page.publication_topic] %}
+{% assign topic_visual = site.data.research_topic_visuals[topic_data.visual] %}
+{% if topic_visual.theme %}
+  {% assign visual_theme = site.data.research_themes | where: 'id', topic_visual.theme | first %}
+  {% assign topic_visual = visual_theme.visual %}
+{% elsif topic_visual.gallery_title %}
+  {% assign topic_visual = site.data.research_gallery | where: 'title', topic_visual.gallery_title | first %}
+{% endif %}
+<div class="scala-topic-intro">
+  <div class="scala-topic-intro-text">{{ include.content | markdownify }}</div>
+  {% if topic_visual.image %}
+    <figure>
+      <a class="scala-topic-image" href="{{ topic_visual.image | relative_url }}" aria-label="View full-size figure: {{ topic_visual.alt | escape }}">
+        <img
+          src="{{ topic_visual.image | relative_url }}"
+          alt="{{ topic_visual.alt | escape }}"
+          width="{{ topic_visual.width }}"
+          height="{{ topic_visual.height }}"
+          decoding="async"
+        >
+      </a>
+      <figcaption>
+        <a href="{% if topic_visual.source contains '://' %}{{ topic_visual.source }}{% else %}{{ topic_visual.source | relative_url }}{% endif %}">
+          {{- topic_visual.credit | escape -}}
+        </a>
+        {% if topic_visual.reference_url %}
+          ·
+          <a href="{% if topic_visual.reference_url contains '://' %}{{ topic_visual.reference_url }}{% else %}{{ topic_visual.reference_url | relative_url }}{% endif %}">
+            {{- topic_visual.reference_label | escape -}}
+          </a>
+        {% endif %}
+        {% if topic_visual.license %}
+          · <a href="{{ topic_visual.license_url }}">{{ topic_visual.license }}</a>
+        {%- endif %}
+      </figcaption>
+    </figure>
+  {% endif %}
+</div>
