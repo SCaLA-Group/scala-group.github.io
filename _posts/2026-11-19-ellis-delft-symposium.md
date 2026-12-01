@@ -18,9 +18,9 @@ source_urls:
   - https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026
 ---
 
-On **November 19, 2026**, the [**ELLIS Symposium**](https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026) brought the Delft machine learning community together at TU Delft’s Aula. [Alexander Heinlein]({{ '/people/alexander-heinlein/' | relative_url }}) co-organized the event with **Julia Olkhovskaya** on behalf of ELLIS Unit Delft.
+On **November 19, 2026**, the [**ELLIS Symposium**](https://www.tudelft.nl/en/events/2026/delft-ai/ellis/ellis-symposium-2026) brought the Delft machine learning community together at TU Delft’s Aula. [Alexander Heinlein]({{ '/people/alexander-heinlein/' | relative_url }}) co-organized the event with [**Julia Olkhovskaya**](https://sites.google.com/view/julia-olkhovskaya/home) on behalf of ELLIS Unit Delft.
 
-The program covered fundamental AI research and engineering applications. It included a keynote by **Serge Belongie**, scientific talks, master’s thesis pitches and awards, and a poster fair with a pre-NeurIPS showcase. Topics ranged from visual AI and electricity grids to filtering and radar perception.
+The program covered fundamental AI research and engineering applications. It included a keynote by [**Serge Belongie**](https://serge.belongie.com/), scientific talks, master’s thesis pitches and awards, and a poster fair with a pre-NeurIPS showcase. Topics ranged from visual AI and electricity grids to filtering and radar perception.
 
 The panel discussion examined how AI is changing scientific work, including transparency, reproducibility, and the continuing role of human expertise and responsibility.
 
