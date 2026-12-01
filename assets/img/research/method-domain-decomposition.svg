@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc"><title id="title">Local subproblems and a global coarse correction</title><desc id="desc">Original method schematic: overlapping mesh subdomains are combined with a global coarse problem. No numerical results are shown.</desc>
+<rect width="600" height="320" rx="16" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#0c2340">
+<rect x="32" y="55" width="218" height="218" rx="5" fill="#f8fbfd" stroke="#a7c0cd" stroke-width="2"/>
+<rect x="350" y="55" width="218" height="218" rx="5" fill="#f8fbfd" stroke="#a7c0cd" stroke-width="2"/>
+<path d="M32 73.17H250 M50.17 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 91.33H250 M68.33 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 109.50H250 M86.50 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 127.67H250 M104.67 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 145.83H250 M122.83 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 164.00H250 M141.00 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 182.17H250 M159.17 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 200.33H250 M177.33 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 218.50H250 M195.50 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 236.67H250 M213.67 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<path d="M32 254.83H250 M231.83 55V273" stroke="#c8dae3" stroke-width="1.2"/>
+<rect x="33" y="56" width="127" height="127" fill="#0076c2" fill-opacity=".12" stroke="#0076c2" stroke-width="3.2" stroke-dasharray="8 5"/>
+<rect x="122" y="56" width="127" height="127" fill="#00a6d6" fill-opacity=".12" stroke="#00a6d6" stroke-width="3.2" stroke-dasharray="8 5"/>
+<rect x="33" y="145" width="127" height="127" fill="#008b8b" fill-opacity=".12" stroke="#008b8b" stroke-width="3.2" stroke-dasharray="8 5"/>
+<rect x="122" y="145" width="127" height="127" fill="#0076c2" fill-opacity=".12" stroke="#0076c2" stroke-width="3.2" stroke-dasharray="8 5"/>
+<path d="M141 55V273M32 164H250" stroke="#0c2340" stroke-width="2" opacity=".55"/>
+<path d="M350 55h109" stroke="#0076c2" stroke-width="5"/>
+<path d="M350 55v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="350" cy="55" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M459 55h109" stroke="#0076c2" stroke-width="5"/>
+<path d="M459 55v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="459" cy="55" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M568 55v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="568" cy="55" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M350 164h109" stroke="#0076c2" stroke-width="5"/>
+<path d="M350 164v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="350" cy="164" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M459 164h109" stroke="#0076c2" stroke-width="5"/>
+<path d="M459 164v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="459" cy="164" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M568 164v109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="568" cy="164" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M350 273h109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="350" cy="273" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<path d="M459 273h109" stroke="#0076c2" stroke-width="5"/>
+<circle cx="459" cy="273" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<circle cx="568" cy="273" r="8" fill="#0c2340" stroke="#fff" stroke-width="2"/>
+<text x="141" y="31" text-anchor="middle" font-size="25" font-weight="bold">Local subproblems</text>
+<text x="459" y="31" text-anchor="middle" font-size="25" font-weight="bold">Global correction</text>
+<text x="300" y="177" text-anchor="middle" font-size="42" font-weight="normal">+</text>
+<text x="141" y="308" text-anchor="middle" font-size="22" font-weight="normal">Overlapping subdomains</text>
+<text x="459" y="308" text-anchor="middle" font-size="22" font-weight="normal">Coarse problem</text>
+</g></svg>

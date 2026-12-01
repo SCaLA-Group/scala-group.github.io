@@ -1,0 +1,370 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Wave propagation | SCaLA </title> <meta name="author" content="SCaLA "> <meta name="description" content="We develop numerical and learning-based methods for wave problems, including heterogeneous Helmholtz equations, electromagnetic scattering, and ocean-wave reconstruction."> <meta name="keywords" content="scientific computing, scientific machine learning, numerical analysis, scalable algorithms, TU Delft"> <meta property="og:site_name" content="SCaLA"> <meta property="og:type" content="website"> <meta property="og:title" content="SCaLA | Wave propagation"> <meta property="og:url" content="https://scala-group.github.io/research/topics/wave-propagation/"> <meta property="og:description" content="We develop numerical and learning-based methods for wave problems, including heterogeneous Helmholtz equations, electromagnetic scattering, and ocean-wave reconstruction."> <meta property="og:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Wave propagation"> <meta name="twitter:description" content="We develop numerical and learning-based methods for wave problems, including heterogeneous Helmholtz equations, electromagnetic scattering, and ocean-wave reconstruction."> <meta name="twitter:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/scala-mark.svg?v=35340a64e6acae46a82c7748130c056d"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://scala-group.github.io/research/topics/wave-propagation/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Wave propagation",
+    "description": "We develop numerical and learning-based methods for wave problems, including heterogeneous Helmholtz equations, electromagnetic scattering, and ocean-wave reconstruction.",
+    "url": "https://scala-group.github.io/research/topics/wave-propagation/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SCaLA",
+      "url": "https://scala-group.github.io/"
+    },
+    
+    "publisher": {
+      "@type": "ResearchOrganization",
+      "name": "SCaLA — Scalable Scientific and Learning Algorithms",
+      "url": "https://scala-group.github.io/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/"
+      }
+    }
+  }
+</script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <a class="scala-skip-link" href="#main-content">Skip to main content</a> <header> <nav id="navbar" class="navbar navbar-light scala-navbar fixed-top" role="navigation" aria-label="Main navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <img class="scala-site-logo" src="/assets/img/scala-logo.svg" alt="SCaLA" width="150" height="44"> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/group/">Group </a> </li> <li class="nav-item active"> <a class="nav-link" href="/research/" aria-current="location">Research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/talks/">Talks </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/opportunities/">Opportunities </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="scala-sticky-submenu"> <div class="container scala-submenu-inner"> <nav class="scala-section-nav scala-context-nav" aria-label="Research navigation"> <a href="/research/" aria-current="location">Research directions</a> <a href="/software/">Software</a> <a href="/projects/">Research projects</a> </nav> </div> </div> <main id="main-content" class="container scala-inner-page" tabindex="-1"> <div class="scala-page-navigation"> <nav class="scala-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/">Home</a></li> <li> <a href="/research/">Research</a> </li> <li aria-current="page"> <span>Wave propagation</span> </li> </ol> </nav> </div> <div class="post"> <header class="post-header scala-page-header"> <div class="scala-header-row"> <h1 class="post-title">Wave propagation</h1> </div> </header> <article class="scala-bibliography-list"> <div class="scala-topic-intro"> <div class="scala-topic-intro-text"> <p>We develop numerical and learning-based methods for wave problems, including heterogeneous Helmholtz equations, electromagnetic scattering, and ocean-wave reconstruction. Multiscale approximations and robust iterative solvers address the resulting computational challenges.</p> </div> <figure> <a class="scala-topic-image" href="/assets/img/research/ocean-wave-reconstruction-ehlers-fig1.svg" aria-label="View full-size figure: Published illustration of reconstructing ocean-wave surface elevations from sparse radar measurements."> <img src="/assets/img/research/ocean-wave-reconstruction-ehlers-fig1.svg" alt="Published illustration of reconstructing ocean-wave surface elevations from sparse radar measurements." width="614" height="154" decoding="async"> </a> <figcaption> <a href="https://arxiv.org/html/2305.11913v2#S1.F1" rel="external nofollow noopener" target="_blank">Ehlers et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="external nofollow noopener" target="_blank">CC BY 4.0</a> </figcaption> </figure> </div> <section class="scala-topic-publications" aria-labelledby="related-publications"> <div class="scala-header-row"> <h2 id="related-publications">Related publications</h2> <div class="scala-header-controls"> <div class="scala-bib-search"> <label for="bibsearch" class="scala-search-label">Search by title, name, venue, year, or status</label> <script src="/assets/js/bibsearch.js?v=d201a6b4b55068fd504c6da3902c85b6" type="module"></script> <input type="text" id="bibsearch" spellcheck="false" autocomplete="off" class="search bibsearch-form-input" placeholder="Search by title, name, venue, year, or status"> </div> </div> </div> <div id="bibliography-list" class="publications" data-collapse-years="" data-open-all-years=""> <h2 class="bibliography">2026</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> </div> <div id="Helfert:2026:ADD" class="col-sm-8"> <h3 class="title">Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks</h3> <div class="author"> Sarah Helfert, <a href="/people/wanxin-chen/">Wanxin Chen</a>, <a href="https://www.pnnl.gov/people/amanda-howard" rel="external nofollow noopener" target="_blank">Amanda A. Howard</a><span id="authors-Helfert:2026:ADD" data-authors-extra="">, <a href="https://www.pnnl.gov/people/panos-stinis" rel="external nofollow noopener" target="_blank">Panos Stinis</a>, and <a href="/people/alexander-heinlein/">Alexander Heinlein</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Helfert:2026:ADD" aria-expanded="false" aria-label="Show remaining authors for Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks"> <span data-authors-collapsed="">, and 2 more authors</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> Nov 2026 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--submitted"> Submitted </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Helfert:2026:ADD-abstract" aria-label="Abstract for Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks"> Abs </button> <a href="https://arxiv.org/abs/2611.05659" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Helfert:2026:ADD-bibtex" aria-label="BibTeX citation for Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks"> Bib </button> </div> <div class="abstract hidden" id="Helfert:2026:ADD-abstract" data-bib-panel="" hidden=""> <p>In this work, we present adaptive domain decomposition finite basis physics-informed neural networks (ADD-FBPINNs). The proposed method integrates Partition of Unity Networks (POUNets), a data-driven approach for learning domain partitions, with finite-basis physics-informed neural networks (FBPINNs) to perform more efficient domain decomposition and achieve more accurate approximations. FBPINNs improve upon the accuracy of standard physics-informed neural networks (PINNs) through user-defined subdivisions of the computational domain. By adapting the domain decomposition based on the solution’s features using a separable POUNet, the framework can automatically learn partitions that are stable and can be geometrically interpretable. We test this approach on the two-dimensional Helmholtz equation, two-dimensional Poisson equation with multiscale features, and viscous Burgers equation and observe improved accuracy compared with FBPINNs with fixed domain decomposition.</p> </div> <div class="bibtex hidden" id="Helfert:2026:ADD-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@techreport</span><span class="p">{</span><span class="nl">Helfert:2026:ADD</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Helfert, Sarah and Chen, Wanxin and Howard, Amanda A. and Stinis, Panos and Heinlein, Alexander}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{submitted, reviewed, recent}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">nov</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Submitted}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2611.05659}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2025</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CAMWA</abbr> </div> <div id="Giammatteo:2025:HDA" class="col-sm-8"> <h3 class="title">High-order discretized ACMS method for the simulation of finite-size two-dimensional photonic crystals</h3> <div class="author"> Elena Giammatteo, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://philiplederer.com" rel="external nofollow noopener" target="_blank">Philip L. Lederer</a><span id="authors-Giammatteo:2025:HDA" data-authors-extra="">, and <a href="https://research.utwente.nl/en/persons/matthias-schlottbom/" rel="external nofollow noopener" target="_blank">Matthias Schlottbom</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Giammatteo:2025:HDA" aria-expanded="false" aria-label="Show remaining authors for High-order discretized ACMS method for the simulation of finite-size two-dimensional photonic crystals"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Computers &amp; Mathematics with Applications</em>, 2025 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Giammatteo:2025:HDA-abstract" aria-label="Abstract for High-order discretized ACMS method for the simulation of finite-size two-dimensional photonic crystals"> Abs </button> <a href="https://doi.org/https://doi.org/10.1016/j.camwa.2025.08.013" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4413776747" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="1 citation in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 1 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2410.07723" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://www.sciencedirect.com/science/article/pii/S0898122125003396" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Giammatteo:2025:HDA-bibtex" aria-label="BibTeX citation for High-order discretized ACMS method for the simulation of finite-size two-dimensional photonic crystals"> Bib </button> </div> <div class="abstract hidden" id="Giammatteo:2025:HDA-abstract" data-bib-panel="" hidden=""> <p>The computational complexity and efficiency of the approximate mode component synthesis (ACMS) method is investigated for the two-dimensional heterogeneous Helmholtz equations, aiming at the simulation of large but finite-size photonic crystals. The ACMS method is a Galerkin method that relies on a non-overlapping domain decomposition and special basis functions defined based on the domain decomposition. While, in previous works, the ACMS method was realized using first-order finite elements, we use an underlying hp–finite element method. We study the accuracy of the ACMS method for different wavenumbers, domain decompositions, and discretization parameters. Moreover, the computational complexity of the method is investigated theoretically and compared with computing times for an implementation based on the open source software package NGSolve. The numerical results indicate that, for relevant wavenumber regimes, the size of the resulting linear systems for the ACMS method remains moderate, such that sparse direct solvers are a reasonable choice. Moreover, the ACMS method exhibits only a weak dependence on the selected domain decomposition, allowing for greater flexibility in its choice. Additionally, the numerical results show that the error of the ACMS method achieves the predicted convergence rate for increasing wavenumbers. Finally, to display the versatility of the implementation, the results of simulations of large but finite-size photonic crystals with defects are presented.</p> </div> <div class="bibtex hidden" id="Giammatteo:2025:HDA-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Giammatteo:2025:HDA</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Giammatteo, Elena and Heinlein, Alexander and Lederer, Philip L. and Schlottbom, Matthias}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{https://doi.org/10.1016/j.camwa.2025.08.013}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Computers \&amp; Mathematics with Applications}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{376-394}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2410.07723}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{High-order discretized ACMS method for the simulation of finite-size two-dimensional photonic crystals}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.sciencedirect.com/science/article/pii/S0898122125003396}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{196}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">ACM TOMS</abbr> </div> <div id="Heinlein:2025:CDF" class="col-sm-8"> <h3 class="title">Coupling deal.II and FROSch: A Sustainable and Accessible (O)RAS Preconditioner</h3> <div class="author"> Sebastian Kinnewig, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, and <a href="https://www.ifam.uni-hannover.de/wick" rel="external nofollow noopener" target="_blank">Thomas Wick</a> </div> <div class="periodical"> <em>ACM Trans. Math. Softw.</em>, Dec 2025 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:CDF-abstract" aria-label="Abstract for Coupling deal.II and FROSch: A Sustainable and Accessible (O)RAS Preconditioner"> Abs </button> <a href="https://doi.org/10.1145/3766906" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4414091842" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="2 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 2 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2410.22871" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://dl.acm.org/doi/10.1145/3766906" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:CDF-bibtex" aria-label="BibTeX citation for Coupling deal.II and FROSch: A Sustainable and Accessible (O)RAS Preconditioner"> Bib </button> </div> <div class="abstract hidden" id="Heinlein:2025:CDF-abstract" data-bib-panel="" hidden=""> <p>In this work, restricted additive Schwarz (RAS) and optimized restricted additive Schwarz (ORAS) preconditioners from the Trilinos package FROSch (Fast and Robust Overlapping Schwarz) are employed to solve model problems implemented using deal.II (differential equations analysis library). Therefore, a Tpetra-based interface for coupling deal.II and FROSch is implemented. While RAS preconditioners have been available before, ORAS preconditioners have been newly added to FROSch. The deal.II–FROSch interface works for both Lagrange-based and Nédélec finite elements. Here, as model problems, nonstationary, nonlinear, variational-monolithic fluid-structure interaction and the indefinite time-harmonic Maxwell’s equations are considered. Several numerical experiments in two and three spatial dimensions confirm the performance of the preconditioners as well as the FROSch-deal.II interface. In conclusion, the overall software interface is straightforward and easy to use while giving satisfactory solver performances for challenging PDE systems.</p> </div> <div class="bibtex hidden" id="Heinlein:2025:CDF-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Heinlein:2025:CDF</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Kinnewig, Sebastian and Heinlein, Alexander and Wick, Thomas}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1145/3766906}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{ACM Trans. Math. Softw.}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">dec</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2410.22871}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Coupling deal.{II} and {FROSch}: {A} {Sustainable} and {Accessible} ({O}){RAS} {Preconditioner}}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://dl.acm.org/doi/10.1145/3766906}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{51}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{4}</span><span class="p">,</span>
+  <span class="na">eid</span> <span class="p">=</span> <span class="s">{22}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{22}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Springer LNCSE</abbr> </div> <div id="Sieburgh:2025:CSB" class="col-sm-8"> <h3 class="title">Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems</h3> <div class="author"> <a href="/people/erik-sieburgh/">Erik Sieburgh</a>, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://research.tudelft.nl/en/persons/vnsr-dwarka/" rel="external nofollow noopener" target="_blank">Vandana Dwarka</a><span id="authors-Sieburgh:2025:CSB" data-authors-extra="">, and <a href="https://diamhomes.ewi.tudelft.nl/~kvuik/" rel="external nofollow noopener" target="_blank">Cornelis Vuik</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Sieburgh:2025:CSB" aria-expanded="false" aria-label="Show remaining authors for Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> Jul 2025 </div> <div class="periodical"> Accepted for publication in the proceedings of the 28th International Conference on Domain Decomposition Methods (DD28) </div> <div class="links"> <div class="scala-publication-status scala-publication-status--accepted"> Accepted </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Sieburgh:2025:CSB-abstract" aria-label="Abstract for Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems"> Abs </button> <a href="https://arxiv.org/abs/2408.03571" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Sieburgh:2025:CSB-bibtex" aria-label="BibTeX citation for Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems"> Bib </button> </div> <div class="abstract hidden" id="Sieburgh:2025:CSB-abstract" data-bib-panel="" hidden=""> <p>The development of scalable and wavenumber-robust iterative solvers for Helmholtz problems is challenging but also relevant for various application fields. In this work, two-level Schwarz domain decomposition preconditioners are enhanced by coarse space constructed using higher-order Bézier interpolation. The numerical results indicate numerical scalability and robustness with respect the wavenumber, as long as the wavenumber times the element size of the coarse mesh is sufficiently low.</p> </div> <div class="bibtex hidden" id="Sieburgh:2025:CSB-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@techreport</span><span class="p">{</span><span class="nl">Sieburgh:2025:CSB</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Sieburgh, Erik and Heinlein, Alexander and Dwarka, Vandana and Vuik, Cornelis}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{accepted, reviewed}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">jul</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Accepted for publication in the proceedings of the 28th International Conference on Domain Decomposition Methods (DD28)}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2408.03571}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> </div> <div id="Heinlein:2025:MST" class="col-sm-8"> <h3 class="title">The Mie Scattering Theory as Benchmark Problem for the Time-Harmonic Maxwell’s Equations</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, Sebastian Kinnewig, and <a href="https://www.ifam.uni-hannover.de/wick" rel="external nofollow noopener" target="_blank">Thomas Wick</a> </div> <div class="periodical"> Oct 2025 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--submitted"> Submitted </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:MST-abstract" aria-label="Abstract for The Mie Scattering Theory as Benchmark Problem for the Time-Harmonic Maxwell’s Equations"> Abs </button> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:MST-bibtex" aria-label="BibTeX citation for The Mie Scattering Theory as Benchmark Problem for the Time-Harmonic Maxwell’s Equations"> Bib </button> </div> <div class="abstract hidden" id="Heinlein:2025:MST-abstract" data-bib-panel="" hidden=""> <p>We introduce a near-field problem as a benchmark for the time-harmonic Maxwell (THM) equations. Therein, the near-field, i.e., the electric field directly around a nanoparticle, is computed using the finite element method (FEM) with Nédélec elements. Afterwards, this is compared to results with analytical solutions obtained from Mie’s scattering theory. By establishing this benchmark, we aim to provide a reliable and reproducible standard for validating numerical methods for the THM equations.</p> </div> <div class="bibtex hidden" id="Heinlein:2025:MST-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@techreport</span><span class="p">{</span><span class="nl">Heinlein:2025:MST</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Kinnewig, Sebastian and Wick, Thomas}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{submitted, reviewed}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">oct</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Submitted}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{The Mie Scattering Theory as Benchmark Problem for the Time-Harmonic Maxwell's Equations}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2024</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">IMAJNA</abbr> </div> <div id="Giammatteo:2024:EAC" class="col-sm-8"> <h3 class="title">An extension of the approximate component mode synthesis method to the heterogeneous Helmholtz equation</h3> <div class="author"> Elena Giammatteo, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, and <a href="https://research.utwente.nl/en/persons/matthias-schlottbom/" rel="external nofollow noopener" target="_blank">Matthias Schlottbom</a> </div> <div class="periodical"> <em>IMA Journal of Numerical Analysis</em>, 2024 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Giammatteo:2024:EAC-abstract" aria-label="Abstract for An extension of the approximate component mode synthesis method to the heterogeneous Helmholtz equation"> Abs </button> <a href="https://doi.org/10.1093/imanum/drae076" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4403755539" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="3 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 3 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2303.06671" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://doi.org/10.1093/imanum/drae076" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Giammatteo:2024:EAC-bibtex" aria-label="BibTeX citation for An extension of the approximate component mode synthesis method to the heterogeneous Helmholtz equation"> Bib </button> </div> <div class="abstract hidden" id="Giammatteo:2024:EAC-abstract" data-bib-panel="" hidden=""> <p>In this work, we propose and analyze an extension of the approximate component mode synthesis (ACMS) method to the two-dimensional heterogeneous Helmholtz equation. The ACMS method has originally been introduced by Hetmaniuk and Lehoucq as a multiscale method to solve elliptic partial differential equations. The ACMS method uses a domain decomposition to separate the numerical approximation by splitting the variational problem into two independent parts: local Helmholtz problems and a global interface problem. While the former are naturally local and decoupled such that they can be easily solved in parallel, the latter requires the construction of suitable local basis functions relying on local eigenmodes and suitable extensions. We carry out a full error analysis of this approach focusing on the case where the domain decomposition is kept fixed, but the number of eigenfunctions is increased. The theoretical results in this work are supported by numerical experiments verifying algebraic convergence for the method. In certain, practically relevant cases, even super-algebraic convergence for the local Helmholtz problems can be achieved without oversampling.</p> </div> <div class="bibtex hidden" id="Giammatteo:2024:EAC-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Giammatteo:2024:EAC</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Giammatteo, Elena and Heinlein, Alexander and Schlottbom, Matthias}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1093/imanum/drae076}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{IMA Journal of Numerical Analysis}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{5}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{2844--2879}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2303.06671}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{An extension of the approximate component mode synthesis method to the heterogeneous Helmholtz equation}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://doi.org/10.1093/imanum/drae076}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{45}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2023</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Ocean Engineering</abbr> </div> <div id="Ehlers:2023:MLP" class="col-sm-8"> <h3 class="title">Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data</h3> <div class="author"> <a href="https://tore.tuhh.de/entities/person/62bb1ce8-d63a-4d9d-814b-8f93643f285b" rel="external nofollow noopener" target="_blank">Svenja Ehlers</a>, Marco Klein, <a href="/people/alexander-heinlein/">Alexander Heinlein</a><span id="authors-Ehlers:2023:MLP" data-authors-extra="">, <a href="https://tore.tuhh.de/entities/person/da3c5664-74fd-474b-86ec-f826b91198ed" rel="external nofollow noopener" target="_blank">Mathies Wedler</a>, <a href="https://tore.tuhh.de/entities/person/24f90c1d-c51a-4c0f-aae9-dacac8c6c85c" rel="external nofollow noopener" target="_blank">Nicolas Desmars</a>, <a href="https://cgi.tuhh.de/dyn/www/members/norbert-hoffmann" rel="external nofollow noopener" target="_blank">Norbert Hoffmann</a>, and <a href="https://www.tu.berlin/en/cpsme" rel="external nofollow noopener" target="_blank">Merten Stender</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Ehlers:2023:MLP" aria-expanded="false" aria-label="Show remaining authors for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> <span data-authors-collapsed="">, and 4 more authors</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Ocean Engineering</em>, 2023 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Ehlers:2023:MLP-abstract" aria-label="Abstract for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> Abs </button> <a href="https://doi.org/10.1016/j.oceaneng.2023.116059" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4387721539" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="31 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 31 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2305.11913" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://www.sciencedirect.com/science/article/pii/S0029801823024435" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Ehlers:2023:MLP-bibtex" aria-label="BibTeX citation for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> Bib </button> </div> <div class="abstract hidden" id="Ehlers:2023:MLP-abstract" data-bib-panel="" hidden=""> <p>Accurate short-term prediction of phase-resolved water wave conditions is crucial for decision-making in ocean engineering. However, the initialization of remote-sensing-based wave prediction models first requires a reconstruction of wave surfaces from sparse measurements like radar. Existing reconstruction methods either rely on computationally intensive optimization procedures or simplistic modeling assumptions that compromise real-time capability or accuracy of the entire prediction process. We therefore address these issues by proposing a novel approach for phase-resolved wave surface reconstruction using neural networks based on the U-Net and Fourier neural operator (FNO) architectures. Our approach utilizes synthetic yet highly realistic training data on uniform one-dimensional grids, that is generated by the high-order spectral method for wave simulation and a geometric radar modeling approach. The investigation reveals that both models deliver accurate wave reconstruction results and show good generalization for different sea states when trained with spatio-temporal radar data containing multiple historic radar snapshots in each input. Notably, the FNO-based network performs better in handling the data structure imposed by wave physics due to its global approach to learn the mapping between input and desired output in Fourier space.</p> </div> <div class="bibtex hidden" id="Ehlers:2023:MLP-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Ehlers:2023:MLP</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Ehlers, Svenja and Klein, Marco and Heinlein, Alexander and Wedler, Mathies and Desmars, Nicolas and Hoffmann, Norbert and Stender, Merten}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1016/j.oceaneng.2023.116059}</span><span class="p">,</span>
+  <span class="na">issn</span> <span class="p">=</span> <span class="s">{0029-8018}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Ocean Engineering}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{116059}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2305.11913}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.sciencedirect.com/science/article/pii/S0029801823024435}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{288}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> </div> </section> <nav class="scala-related-links" aria-label="Related research and publications"> <a href="/research/#multiphysics-and-multiscale-models">Research directions</a> <a href="/publications/">All publications</a> </nav> </article> </div> </main> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © 2026 Alexander Heinlein · <a href="https://www.tudelft.nl/" rel="external nofollow noopener" target="_blank">TU Delft</a>. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. <nav class="scala-footer-links" aria-label="Footer"> <a href="/contact/">Contact</a> <a href="/software/">Software</a> <a href="/projects/">Projects</a> </nav> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="/assets/js/scala-site.js?v=e264445cc5a86779c44ecb24cf0fa572"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-group",
+          title: "Group",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/group/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "Numerical analysis, high-performance computing, and scientific machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Publications by SCaLA members and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Research talks, invited seminars, and conference presentations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "Courses, thesis projects, internships, and Honours Programme projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Stories from workshops, conferences, and our research community.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-opportunities",
+          title: "Opportunities",
+          description: "Research positions, visits, internships, and collaboration.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/opportunities/";
+          },
+        },{id: "post-group-photo-session-on-the-tu-delft-campus",
+        
+          title: "Group photo session on the TU Delft campus",
+        
+        description: "We met for a group photo session on the TU Delft campus on November 23, 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/group-photos/";
+          
+        },
+      },{id: "post-bringing-the-delft-machine-learning-community-together",
+        
+          title: "Bringing the Delft machine learning community together",
+        
+        description: "The ELLIS Symposium at TU Delft featured research talks, a poster fair, and a panel discussion on AI in science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ellis-delft-symposium/";
+          
+        },
+      },{id: "post-benchmarking-subsurface-sciml-at-the-lorentz-center",
+        
+          title: "Benchmarking subsurface SciML at the Lorentz Center",
+        
+        description: "A workshop on benchmarking scientific machine learning for subsurface geoscience, co-organized by Alexander Heinlein and colleagues.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lorentz-sciml-geoscience/";
+          
+        },
+      },{id: "post-scalable-algorithms-and-scientific-computing-at-siam-pp26",
+        
+          title: "Scalable algorithms and scientific computing at SIAM PP26",
+        
+        description: "Alexander Heinlein served on the PP26 Program Committee and presented work on training algorithms for domain decomposition-based physics-informed neural networks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/siam-pp26/";
+          
+        },
+      },{id: "post-hpsf-community-summit-2026",
+        
+          title: "HPSF Community Summit 2026",
+        
+        description: "Alexander Heinlein served on the organizing and program committees of the HPSF Community Summit in Braunschweig.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hpsf-community-summit/";
+          
+        },
+      },{id: "post-scientific-machine-learning-in-academia-and-beyond",
+        
+          title: "Scientific machine learning in academia and beyond",
+        
+        description: "Alexander Heinlein co-organized a joint workshop on scientific machine learning in research and industry in Utrecht.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/sciml-academia-and-beyond/";
+          
+        },
+      },{id: "post-cominds-workshop-2024",
+        
+          title: "COMinDS Workshop 2024",
+        
+        description: "Workshop on Computational and Mathematical Methods in Data Science 2024 at Delft University of Technology, April 25-26, 2024",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/cominds-workshop-2024/";
+          
+        },
+      },{id: "post-eurotug-2023",
+        
+          title: "EuroTUG 2023",
+        
+        description: "The European Trilinos User Group Meeting 2023 at TU Delft from June 28-30, 2023",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/eurotug2023/";
+          
+        },
+      },{id: "news-our-group-is-growing-welcome-to-amirreza-pouyan-sadat-madani-and-shivang-sachar-giacomo-bottacini-visits-from-october-2026-to-april-2027-meet-the-group",
+          title: 'Our group is growing: welcome to Amirreza (Pouyan) Sadat Madani and Shivang Sachar....',
+          description: "",
+          section: "News",},{id: "news-phd-position-in-structure-preserving-finite-element-methods",
+          title: 'PhD position in structure-preserving finite element methods',
+          description: "Artur Palha has an open PhD position on structure-preserving finite elements, iterative solvers, and HPC. Apply by December 20, 2026.",
+          section: "News",handler: () => {
+              window.location.href = "/news/structure-preserving-phd/";
+            },},{id: "projects-4tu-ami-sri",
+          title: '4TU-AMI SRI',
+          description: "Bridging Numerical Analysis and Machine Learning",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4tu_ami-sri/";
+            },},{id: "projects-codelartere",
+          title: 'CoDELartere',
+          description: "Domain decomposition for coupled blood-flow and arterial-wall simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/codelartere/";
+            },},{id: "projects-exasteel",
+          title: 'EXASTEEL',
+          description: "Scalable multiscale simulation of multiphase steels.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/exasteel/";
+            },},{id: "projects-fab4future",
+          title: 'FAB4FUTURE',
+          description: "A biofabrication toolbox for the next generation of sustainable living materials in life sciences",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fab4future/";
+            },},{id: "projects-fastmath",
+          title: 'FASTMath',
+          description: "Applied mathematics algorithms, tools and software for high-performance computing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fastmath/";
+            },},{id: "projects-fsci",
+          title: 'FSCI',
+          description: "DFG SPP 2311 -- Project &quot;Modeling and simulation of pharmaco-mechanical FSI for an enhanced treatment of cardiovascular diseases&quot;",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fsci/";
+            },},{id: "projects-hds-lee",
+          title: 'HDS-LEE',
+          description: "Neural-network predictions of blood flow in patient-specific aneurysms.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hds-lee/";
+            },},{id: "projects-ldrd",
+          title: 'LDRD',
+          description: "Graph neural networks for coarse spaces in scalable Schwarz solvers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ldrd/";
+            },},{id: "projects-mpas-albany-land-ice-mali",
+          title: 'MPAS-Albany Land Ice (MALI)',
+          description: "Variable-resolution ice-sheet modeling for Earth-system simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mali/";
+            },},{id: "projects-nederlandse-brandwonden-stichting",
+          title: 'Nederlandse Brandwonden Stichting',
+          description: "Using Machine Learning to Speed Up Finite Element Simulations for Wound Care",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nbs/";
+            },},{id: "projects-rapid-wind",
+          title: 'RAPID-Wind',
+          description: "Real-time Analysis and Prediction of Innovative monopile Designs for next-generation Wind Turbines in Deep Waters",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rapid-wind/";
+            },},{id: "projects-gačr-collaboration",
+          title: 'GAČR collaboration',
+          description: "Smart modeling of inelastic behavior in heterogeneous materials",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smart-modeling-heterogeneous-materials/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61.%68%65%69%6E%6C%65%69%6E@%74%75%64%65%6C%66%74.%6E%6C", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/SCaLA-Group", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer data-index="/assets/search-index.json" src="/assets/js/scala-search.js?v=ebcebe2d80c45378b6b2db63a62047cd"></script> </body> </html>

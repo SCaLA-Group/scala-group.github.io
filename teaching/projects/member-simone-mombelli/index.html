@@ -1,0 +1,296 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Training physics-informed neural networks | SCaLA </title> <meta name="author" content="SCaLA "> <meta name="description" content="Research internship project"> <meta name="keywords" content="scientific computing, scientific machine learning, numerical analysis, scalable algorithms, TU Delft"> <meta property="og:site_name" content="SCaLA"> <meta property="og:type" content="website"> <meta property="og:title" content="SCaLA | Training physics-informed neural networks"> <meta property="og:url" content="https://scala-group.github.io/teaching/projects/member-simone-mombelli/"> <meta property="og:description" content="Research internship project"> <meta property="og:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Training physics-informed neural networks"> <meta name="twitter:description" content="Research internship project"> <meta name="twitter:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/scala-mark.svg?v=35340a64e6acae46a82c7748130c056d"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://scala-group.github.io/teaching/projects/member-simone-mombelli/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Training physics-informed neural networks",
+    "description": "Research internship project",
+    "url": "https://scala-group.github.io/teaching/projects/member-simone-mombelli/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SCaLA",
+      "url": "https://scala-group.github.io/"
+    },
+    
+    "publisher": {
+      "@type": "ResearchOrganization",
+      "name": "SCaLA — Scalable Scientific and Learning Algorithms",
+      "url": "https://scala-group.github.io/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/"
+      }
+    }
+  }
+</script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <a class="scala-skip-link" href="#main-content">Skip to main content</a> <header> <nav id="navbar" class="navbar navbar-light scala-navbar fixed-top" role="navigation" aria-label="Main navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <img class="scala-site-logo" src="/assets/img/scala-logo.svg" alt="SCaLA" width="150" height="44"> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/group/">Group </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/talks/">Talks </a> </li> <li class="nav-item active"> <a class="nav-link" href="/teaching/" aria-current="location">Teaching <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/opportunities/">Opportunities </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="scala-sticky-submenu"> <div class="container scala-submenu-inner"> <nav class="scala-section-nav scala-context-nav" aria-label="Teaching navigation"> <a href="/teaching/">Overview</a> <a href="/teaching/courses/">Courses</a> <a href="/teaching/master-thesis-projects/">Master’s theses</a> <a href="/teaching/bachelor-thesis-projects/">Bachelor’s theses</a> <a href="/teaching/internships/" aria-current="location">Internships</a> <a href="/teaching/honours-projects/">Honours projects</a> </nav> </div> </div> <main id="main-content" class="container scala-inner-page" tabindex="-1"> <div class="scala-page-navigation"> <nav class="scala-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/">Home</a></li> <li> <a href="/teaching/">Teaching</a> </li> <li> <a href="/teaching/internships/">Internships</a> </li> <li aria-current="page"> <span>Training physics-informed neural networks</span> </li> </ol> </nav> </div> <div class="post"> <header class="post-header scala-page-header"> <div class="scala-header-row"> <h1 class="post-title">Training physics-informed neural networks</h1> </div> </header> <article> <p>Simone’s research internship focuses on training methods for physics-informed neural networks (PINNs).</p> <p> <strong>Student:</strong> <a href="/people/simone-mombelli/">Simone Mombelli</a> </p> </article> </div> </main> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © 2026 Alexander Heinlein · <a href="https://www.tudelft.nl/" rel="external nofollow noopener" target="_blank">TU Delft</a>. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. <nav class="scala-footer-links" aria-label="Footer"> <a href="/contact/">Contact</a> <a href="/software/">Software</a> <a href="/projects/">Projects</a> </nav> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="/assets/js/scala-site.js?v=e264445cc5a86779c44ecb24cf0fa572"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-group",
+          title: "Group",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/group/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "Numerical analysis, high-performance computing, and scientific machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Publications by SCaLA members and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Research talks, invited seminars, and conference presentations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "Courses, thesis projects, internships, and Honours Programme projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Stories from workshops, conferences, and our research community.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-opportunities",
+          title: "Opportunities",
+          description: "Research positions, visits, internships, and collaboration.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/opportunities/";
+          },
+        },{id: "post-group-photo-session-on-the-tu-delft-campus",
+        
+          title: "Group photo session on the TU Delft campus",
+        
+        description: "We met for a group photo session on the TU Delft campus on November 23, 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/group-photos/";
+          
+        },
+      },{id: "post-bringing-the-delft-machine-learning-community-together",
+        
+          title: "Bringing the Delft machine learning community together",
+        
+        description: "The ELLIS Symposium at TU Delft featured research talks, a poster fair, and a panel discussion on AI in science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ellis-delft-symposium/";
+          
+        },
+      },{id: "post-benchmarking-subsurface-sciml-at-the-lorentz-center",
+        
+          title: "Benchmarking subsurface SciML at the Lorentz Center",
+        
+        description: "A workshop on benchmarking scientific machine learning for subsurface geoscience, co-organized by Alexander Heinlein and colleagues.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lorentz-sciml-geoscience/";
+          
+        },
+      },{id: "post-scalable-algorithms-and-scientific-computing-at-siam-pp26",
+        
+          title: "Scalable algorithms and scientific computing at SIAM PP26",
+        
+        description: "Alexander Heinlein served on the PP26 Program Committee and presented work on training algorithms for domain decomposition-based physics-informed neural networks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/siam-pp26/";
+          
+        },
+      },{id: "post-hpsf-community-summit-2026",
+        
+          title: "HPSF Community Summit 2026",
+        
+        description: "Alexander Heinlein served on the organizing and program committees of the HPSF Community Summit in Braunschweig.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hpsf-community-summit/";
+          
+        },
+      },{id: "post-scientific-machine-learning-in-academia-and-beyond",
+        
+          title: "Scientific machine learning in academia and beyond",
+        
+        description: "Alexander Heinlein co-organized a joint workshop on scientific machine learning in research and industry in Utrecht.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/sciml-academia-and-beyond/";
+          
+        },
+      },{id: "post-cominds-workshop-2024",
+        
+          title: "COMinDS Workshop 2024",
+        
+        description: "Workshop on Computational and Mathematical Methods in Data Science 2024 at Delft University of Technology, April 25-26, 2024",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/cominds-workshop-2024/";
+          
+        },
+      },{id: "post-eurotug-2023",
+        
+          title: "EuroTUG 2023",
+        
+        description: "The European Trilinos User Group Meeting 2023 at TU Delft from June 28-30, 2023",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/eurotug2023/";
+          
+        },
+      },{id: "news-our-group-is-growing-welcome-to-amirreza-pouyan-sadat-madani-and-shivang-sachar-giacomo-bottacini-visits-from-october-2026-to-april-2027-meet-the-group",
+          title: 'Our group is growing: welcome to Amirreza (Pouyan) Sadat Madani and Shivang Sachar....',
+          description: "",
+          section: "News",},{id: "news-phd-position-in-structure-preserving-finite-element-methods",
+          title: 'PhD position in structure-preserving finite element methods',
+          description: "Artur Palha has an open PhD position on structure-preserving finite elements, iterative solvers, and HPC. Apply by December 20, 2026.",
+          section: "News",handler: () => {
+              window.location.href = "/news/structure-preserving-phd/";
+            },},{id: "projects-4tu-ami-sri",
+          title: '4TU-AMI SRI',
+          description: "Bridging Numerical Analysis and Machine Learning",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4tu_ami-sri/";
+            },},{id: "projects-codelartere",
+          title: 'CoDELartere',
+          description: "Domain decomposition for coupled blood-flow and arterial-wall simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/codelartere/";
+            },},{id: "projects-exasteel",
+          title: 'EXASTEEL',
+          description: "Scalable multiscale simulation of multiphase steels.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/exasteel/";
+            },},{id: "projects-fab4future",
+          title: 'FAB4FUTURE',
+          description: "A biofabrication toolbox for the next generation of sustainable living materials in life sciences",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fab4future/";
+            },},{id: "projects-fastmath",
+          title: 'FASTMath',
+          description: "Applied mathematics algorithms, tools and software for high-performance computing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fastmath/";
+            },},{id: "projects-fsci",
+          title: 'FSCI',
+          description: "DFG SPP 2311 -- Project &quot;Modeling and simulation of pharmaco-mechanical FSI for an enhanced treatment of cardiovascular diseases&quot;",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fsci/";
+            },},{id: "projects-hds-lee",
+          title: 'HDS-LEE',
+          description: "Neural-network predictions of blood flow in patient-specific aneurysms.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hds-lee/";
+            },},{id: "projects-ldrd",
+          title: 'LDRD',
+          description: "Graph neural networks for coarse spaces in scalable Schwarz solvers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ldrd/";
+            },},{id: "projects-mpas-albany-land-ice-mali",
+          title: 'MPAS-Albany Land Ice (MALI)',
+          description: "Variable-resolution ice-sheet modeling for Earth-system simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mali/";
+            },},{id: "projects-nederlandse-brandwonden-stichting",
+          title: 'Nederlandse Brandwonden Stichting',
+          description: "Using Machine Learning to Speed Up Finite Element Simulations for Wound Care",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nbs/";
+            },},{id: "projects-rapid-wind",
+          title: 'RAPID-Wind',
+          description: "Real-time Analysis and Prediction of Innovative monopile Designs for next-generation Wind Turbines in Deep Waters",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rapid-wind/";
+            },},{id: "projects-gačr-collaboration",
+          title: 'GAČR collaboration',
+          description: "Smart modeling of inelastic behavior in heterogeneous materials",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smart-modeling-heterogeneous-materials/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61.%68%65%69%6E%6C%65%69%6E@%74%75%64%65%6C%66%74.%6E%6C", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/SCaLA-Group", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer data-index="/assets/search-index.json" src="/assets/js/scala-search.js?v=ebcebe2d80c45378b6b2db63a62047cd"></script> </body> </html>

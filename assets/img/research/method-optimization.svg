@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc"><title id="title">Optimization of a training objective</title><desc id="desc">Original schematic of a quadratic loss landscape and parameter updates. The illustrated trajectory is not a training benchmark or publication result.</desc>
+<rect width="600" height="320" rx="16" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#0c2340">
+<ellipse cx="310" cy="158" rx="50" ry="16.67" transform="rotate(-24.06 310 158)" fill="#e9f5fa" fill-opacity=".28" stroke="#00a6d6" stroke-width="2"/>
+<ellipse cx="310" cy="158" rx="90" ry="30.00" transform="rotate(-24.06 310 158)" fill="#e9f5fa" fill-opacity=".28" stroke="#00a6d6" stroke-width="2"/>
+<ellipse cx="310" cy="158" rx="130" ry="43.33" transform="rotate(-24.06 310 158)" fill="#e9f5fa" fill-opacity=".28" stroke="#00a6d6" stroke-width="2"/>
+<ellipse cx="310" cy="158" rx="170" ry="56.67" transform="rotate(-24.06 310 158)" fill="#e9f5fa" fill-opacity=".28" stroke="#00a6d6" stroke-width="2"/>
+<ellipse cx="310" cy="158" rx="210" ry="70.00" transform="rotate(-24.06 310 158)" fill="#e9f5fa" fill-opacity=".28" stroke="#00a6d6" stroke-width="2"/>
+<polyline points="144.74,180.33 195.71,231.69 203.21,195.73 225.04,200.32 236.55,188.87 249.22,185.99 258.54,180.61 266.95,177.39 273.76,174.11 279.59,171.61 284.44,169.40 288.54,167.59 291.97,166.05 294.86,164.76 297.28,163.68" fill="none" stroke="#0c2340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="144.74" cy="180.33" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="195.71" cy="231.69" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="203.21" cy="195.73" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="225.04" cy="200.32" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="236.55" cy="188.87" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="249.22" cy="185.99" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="258.54" cy="180.61" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="266.95" cy="177.39" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="273.76" cy="174.11" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="279.59" cy="171.61" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="284.44" cy="169.40" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="288.54" cy="167.59" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="291.97" cy="166.05" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="294.86" cy="164.76" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="297.28" cy="163.68" r="4.2" fill="#0c2340" stroke="#fff" stroke-width="1"/>
+<circle cx="310" cy="158" r="7" fill="#008b8b" stroke="#fff" stroke-width="2"/>
+<text x="300" y="32" text-anchor="middle" font-size="27" font-weight="bold">Training objective</text>
+<text x="300" y="302" text-anchor="middle" font-size="23" font-weight="normal">Parameter updates on a loss landscape</text>
+</g></svg>

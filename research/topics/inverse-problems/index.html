@@ -1,0 +1,341 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Inverse problems and model discovery | SCaLA </title> <meta name="author" content="SCaLA "> <meta name="description" content="We combine data with mathematical structure to estimate unknown parameters, reconstruct physical states, and discover dynamic models."> <meta name="keywords" content="scientific computing, scientific machine learning, numerical analysis, scalable algorithms, TU Delft"> <meta property="og:site_name" content="SCaLA"> <meta property="og:type" content="website"> <meta property="og:title" content="SCaLA | Inverse problems and model discovery"> <meta property="og:url" content="https://scala-group.github.io/research/topics/inverse-problems/"> <meta property="og:description" content="We combine data with mathematical structure to estimate unknown parameters, reconstruct physical states, and discover dynamic models."> <meta property="og:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Inverse problems and model discovery"> <meta name="twitter:description" content="We combine data with mathematical structure to estimate unknown parameters, reconstruct physical states, and discover dynamic models."> <meta name="twitter:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/scala-mark.svg?v=35340a64e6acae46a82c7748130c056d"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://scala-group.github.io/research/topics/inverse-problems/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Inverse problems and model discovery",
+    "description": "We combine data with mathematical structure to estimate unknown parameters, reconstruct physical states, and discover dynamic models.",
+    "url": "https://scala-group.github.io/research/topics/inverse-problems/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SCaLA",
+      "url": "https://scala-group.github.io/"
+    },
+    
+    "publisher": {
+      "@type": "ResearchOrganization",
+      "name": "SCaLA — Scalable Scientific and Learning Algorithms",
+      "url": "https://scala-group.github.io/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/"
+      }
+    }
+  }
+</script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <a class="scala-skip-link" href="#main-content">Skip to main content</a> <header> <nav id="navbar" class="navbar navbar-light scala-navbar fixed-top" role="navigation" aria-label="Main navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <img class="scala-site-logo" src="/assets/img/scala-logo.svg" alt="SCaLA" width="150" height="44"> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/group/">Group </a> </li> <li class="nav-item active"> <a class="nav-link" href="/research/" aria-current="location">Research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/talks/">Talks </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/opportunities/">Opportunities </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="scala-sticky-submenu"> <div class="container scala-submenu-inner"> <nav class="scala-section-nav scala-context-nav" aria-label="Research navigation"> <a href="/research/" aria-current="location">Research directions</a> <a href="/software/">Software</a> <a href="/projects/">Research projects</a> </nav> </div> </div> <main id="main-content" class="container scala-inner-page" tabindex="-1"> <div class="scala-page-navigation"> <nav class="scala-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/">Home</a></li> <li> <a href="/research/">Research</a> </li> <li aria-current="page"> <span>Inverse problems and model discovery</span> </li> </ol> </nav> </div> <div class="post"> <header class="post-header scala-page-header"> <div class="scala-header-row"> <h1 class="post-title">Inverse problems and model discovery</h1> </div> </header> <article class="scala-bibliography-list"> <div class="scala-topic-intro"> <div class="scala-topic-intro-text"> <p>We combine data with mathematical structure to estimate unknown parameters, reconstruct physical states, and discover dynamic models. Applications include epidemic contact rates, ocean-wave reconstruction, and crop-growth dynamics.</p> </div> <figure> <a class="scala-topic-image" href="/assets/img/research/ocean-wave-reconstruction-ehlers-fig1.svg" aria-label="View full-size figure: Published illustration of reconstructing ocean-wave surface elevations from sparse radar measurements."> <img src="/assets/img/research/ocean-wave-reconstruction-ehlers-fig1.svg" alt="Published illustration of reconstructing ocean-wave surface elevations from sparse radar measurements." width="614" height="154" decoding="async"> </a> <figcaption> <a href="https://arxiv.org/html/2305.11913v2#S1.F1" rel="external nofollow noopener" target="_blank">Ehlers et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="external nofollow noopener" target="_blank">CC BY 4.0</a> </figcaption> </figure> </div> <section class="scala-topic-publications" aria-labelledby="related-publications"> <div class="scala-header-row"> <h2 id="related-publications">Related publications</h2> <div class="scala-header-controls"> <div class="scala-bib-search"> <label for="bibsearch" class="scala-search-label">Search by title, name, venue, year, or status</label> <script src="/assets/js/bibsearch.js?v=d201a6b4b55068fd504c6da3902c85b6" type="module"></script> <input type="text" id="bibsearch" spellcheck="false" autocomplete="off" class="search bibsearch-form-input" placeholder="Search by title, name, venue, year, or status"> </div> </div> </div> <div id="bibliography-list" class="publications" data-collapse-years="" data-open-all-years=""> <h2 class="bibliography">2026</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> </div> <div id="Verburg:2026:PIS" class="col-sm-8"> <h3 class="title">Physiology-Informed Sparse Identification of Dynamic Crop Models</h3> <div class="author"> <a href="/people/corne-verburg/">Corné Verburg</a>, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://research.wur.nl/en/persons/fred-van-eeuwijk/" rel="external nofollow noopener" target="_blank">Fred van Eeuwijk</a><span id="authors-Verburg:2026:PIS" data-authors-extra="">, and <a href="https://repository.tudelft.nl/person/Person_7618a946-f00d-42b8-9edc-3e99367ded61" rel="external nofollow noopener" target="_blank">Neil Budko</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Verburg:2026:PIS" aria-expanded="false" aria-label="Show remaining authors for Physiology-Informed Sparse Identification of Dynamic Crop Models"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> Jun 2026 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--submitted"> Submitted </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Verburg:2026:PIS-abstract" aria-label="Abstract for Physiology-Informed Sparse Identification of Dynamic Crop Models"> Abs </button> <a href="https://arxiv.org/abs/2610.18920" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Verburg:2026:PIS-bibtex" aria-label="BibTeX citation for Physiology-Informed Sparse Identification of Dynamic Crop Models"> Bib </button> </div> <div class="abstract hidden" id="Verburg:2026:PIS-abstract" data-bib-panel="" hidden=""> <p>Developing resilient crops requires models that accurately capture how plant growth dynamics emerge from the continuous interplay between genetic and environmental factors. While high-throughput phenotyping platforms generate data for dynamic growth models, current modeling approaches show limitations: process-based crop growth models (CGMs) capture environmental dynamics but are difficult to scale across many genotypes because they require calibration of many parameters, while quantitative genetic models allow modeling many genotypes but represent environmental effects in a static manner. To address this gap, we propose a data-driven framework to identify parsimonious systems of ordinary differential equations (ODEs) describing crop growth dynamics as functions of environmental variables and a limited number of genotype-specific coefficients (GSCs). Using the Sparse Identification of Nonlinear Dynamics (SINDy) method, we infer model structure directly from data via sparse regression on a physiologically informed library of candidate functions. In this framework, genotype-by-environment (G\timesE) interactions arise naturally, as GSCs represent genotype-specific sensitivities to environmental variables. The resulting models are linear in these GSCs, making them compatible with mixed-model approaches for genomic prediction and selection at low computational cost. We evaluate the approach on an in silico dataset generated with WOFOST for five potato cultivars across twelve growing seasons. Our identified ODEs generalize to unseen environments and achieve R^2 &gt; 0.9 for end-of-season yield prediction when compared to full-scale WOFOST simulations. These results highlight the potential of SINDy-based system identification as a scalable and interpretable approach for modeling crop growth dynamics and G\timesE interactions from phenotyping data.</p> </div> <div class="bibtex hidden" id="Verburg:2026:PIS-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@techreport</span><span class="p">{</span><span class="nl">Verburg:2026:PIS</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Verburg, Corné and Heinlein, Alexander and {van Eeuwijk}, Fred and Budko, Neil}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{submitted, reviewed, recent}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">jun</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Submitted}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2610.18920}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Physiology-Informed Sparse Identification of Dynamic Crop Models}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2025</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">MATHMOD2025</abbr> </div> <div id="Saha:2025:TMD" class="col-sm-8"> <h3 class="title">Towards Model Discovery Using Domain Decomposition and PINNs</h3> <div class="author"> Tirtho S. Saha, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, and <a href="https://creisch.github.io/" rel="external nofollow noopener" target="_blank">Cordula Reisch</a> </div> <div class="periodical"> <em>IFAC-PapersOnLine</em>, 2025 </div> <div class="periodical"> 11th Vienna International Conference on Mathematical Modelling MATHMOD 2025 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Saha:2025:TMD-abstract" aria-label="Abstract for Towards Model Discovery Using Domain Decomposition and PINNs"> Abs </button> <a href="https://doi.org/10.1016/j.ifacol.2025.03.008" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4408885654" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="3 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 3 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2410.01599" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://www.sciencedirect.com/science/article/pii/S2405896325002253" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Saha:2025:TMD-bibtex" aria-label="BibTeX citation for Towards Model Discovery Using Domain Decomposition and PINNs"> Bib </button> </div> <div class="abstract hidden" id="Saha:2025:TMD-abstract" data-bib-panel="" hidden=""> <p>We enhance machine learning algorithms for learning model parameters in complex systems represented by differential equations with domain decomposition methods. The study evaluates the performance of two approaches, namely (vanilla) Physics-Informed Neural Networks (PINNs) and Finite Basis Physics-Informed Neural Networks (FBPINNs), in learning the dynamics of test models with a quasi-stationary longtime behavior. We test the approaches for data sets in different dynamical regions and with varying noise level. As results, the FBPINN approach better captures the overall dynamical behavior compared to the vanilla PINN approach, even in cases with data only from a time domain with quasi-stationary dynamics.</p> </div> <div class="bibtex hidden" id="Saha:2025:TMD-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Saha:2025:TMD</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Saha, Tirtho S. and Heinlein, Alexander and Reisch, Cordula}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1016/j.ifacol.2025.03.008}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{IFAC-PapersOnLine}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{11th Vienna International Conference on Mathematical Modelling MATHMOD 2025}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{1}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{37-42}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2410.01599}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Towards Model Discovery Using Domain Decomposition and PINNs}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.sciencedirect.com/science/article/pii/S2405896325002253}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{59}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2023</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Ocean Engineering</abbr> </div> <div id="Ehlers:2023:MLP" class="col-sm-8"> <h3 class="title">Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data</h3> <div class="author"> <a href="https://tore.tuhh.de/entities/person/62bb1ce8-d63a-4d9d-814b-8f93643f285b" rel="external nofollow noopener" target="_blank">Svenja Ehlers</a>, Marco Klein, <a href="/people/alexander-heinlein/">Alexander Heinlein</a><span id="authors-Ehlers:2023:MLP" data-authors-extra="">, <a href="https://tore.tuhh.de/entities/person/da3c5664-74fd-474b-86ec-f826b91198ed" rel="external nofollow noopener" target="_blank">Mathies Wedler</a>, <a href="https://tore.tuhh.de/entities/person/24f90c1d-c51a-4c0f-aae9-dacac8c6c85c" rel="external nofollow noopener" target="_blank">Nicolas Desmars</a>, <a href="https://cgi.tuhh.de/dyn/www/members/norbert-hoffmann" rel="external nofollow noopener" target="_blank">Norbert Hoffmann</a>, and <a href="https://www.tu.berlin/en/cpsme" rel="external nofollow noopener" target="_blank">Merten Stender</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Ehlers:2023:MLP" aria-expanded="false" aria-label="Show remaining authors for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> <span data-authors-collapsed="">, and 4 more authors</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Ocean Engineering</em>, 2023 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Ehlers:2023:MLP-abstract" aria-label="Abstract for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> Abs </button> <a href="https://doi.org/10.1016/j.oceaneng.2023.116059" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4387721539" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="31 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 31 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2305.11913" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://www.sciencedirect.com/science/article/pii/S0029801823024435" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Ehlers:2023:MLP-bibtex" aria-label="BibTeX citation for Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data"> Bib </button> </div> <div class="abstract hidden" id="Ehlers:2023:MLP-abstract" data-bib-panel="" hidden=""> <p>Accurate short-term prediction of phase-resolved water wave conditions is crucial for decision-making in ocean engineering. However, the initialization of remote-sensing-based wave prediction models first requires a reconstruction of wave surfaces from sparse measurements like radar. Existing reconstruction methods either rely on computationally intensive optimization procedures or simplistic modeling assumptions that compromise real-time capability or accuracy of the entire prediction process. We therefore address these issues by proposing a novel approach for phase-resolved wave surface reconstruction using neural networks based on the U-Net and Fourier neural operator (FNO) architectures. Our approach utilizes synthetic yet highly realistic training data on uniform one-dimensional grids, that is generated by the high-order spectral method for wave simulation and a geometric radar modeling approach. The investigation reveals that both models deliver accurate wave reconstruction results and show good generalization for different sea states when trained with spatio-temporal radar data containing multiple historic radar snapshots in each input. Notably, the FNO-based network performs better in handling the data structure imposed by wave physics due to its global approach to learn the mapping between input and desired output in Fourier space.</p> </div> <div class="bibtex hidden" id="Ehlers:2023:MLP-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Ehlers:2023:MLP</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Ehlers, Svenja and Klein, Marco and Heinlein, Alexander and Wedler, Mathies and Desmars, Nicolas and Hoffmann, Norbert and Stender, Merten}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1016/j.oceaneng.2023.116059}</span><span class="p">,</span>
+  <span class="na">issn</span> <span class="p">=</span> <span class="s">{0029-8018}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Ocean Engineering}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{116059}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2305.11913}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Machine learning for phase-resolved reconstruction of nonlinear ocean wave surface elevations from sparse remote sensing data}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.sciencedirect.com/science/article/pii/S0029801823024435}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{288}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2022</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">ETNA</abbr> </div> <div id="Grimm:2022:ETD" class="col-sm-8"> <h3 class="title">Estimating the time-dependent contact rate of SIR and SEIR models in mathematical epidemiology using physics-informed neural networks</h3> <div class="author"> <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-v-grimm" rel="external nofollow noopener" target="_blank">Viktor Grimm</a>, <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://numerik.uni-koeln.de" rel="external nofollow noopener" target="_blank">Axel Klawonn</a><span id="authors-Grimm:2022:ETD" data-authors-extra="">, <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser" rel="external nofollow noopener" target="_blank">Martin Lanser</a>, and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-j-weber-hamacher" rel="external nofollow noopener" target="_blank">Janine Weber</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Grimm:2022:ETD" aria-expanded="false" aria-label="Show remaining authors for Estimating the time-dependent contact rate of SIR and SEIR models in mathematical epidemiology using physics-informed neural networks"> <span data-authors-collapsed="">, and 2 more authors</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Electronic Transactions on Numerical Analysis (ETNA)</em>, 2022 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Grimm:2022:ETD-abstract" aria-label="Abstract for Estimating the time-dependent contact rate of SIR and SEIR models in mathematical epidemiology using physics-informed neural networks"> Abs </button> <a href="https://doi.org/10.1553/etna_vol56s1" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W3090437582" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="46 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 46 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://kups.ub.uni-koeln.de/id/eprint/12159" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://epub.oeaw.ac.at/?arp=0x003cfd4a" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Grimm:2022:ETD-bibtex" aria-label="BibTeX citation for Estimating the time-dependent contact rate of SIR and SEIR models in mathematical epidemiology using physics-informed neural networks"> Bib </button> </div> <div class="badges"> </div> <div class="abstract hidden" id="Grimm:2022:ETD-abstract" data-bib-panel="" hidden=""> <p>The course of an epidemic can be often successfully described mathematically using compartment models. These models result in a system of ordinary diﬀerential equations. Two well-known examples are the SIR and the SEIR models. The transition rates between the diﬀerent compartments are deﬁned by certain parameters which are speciﬁc for the respective virus. Often, these parameters can be taken from the literature or can be determined from statistics. However, the contact rate or the related eﬀective reproduction number are in general not constant and thus cannot easily be determined. Here, a new machine learning approach based on physics-informed neural networks is presented that can learn the contact rate from given data for the dynamical systems given by the SIR and SEIR models. The new method generalizes an already known approach for the identiﬁcation of constant parameters to the variable or time-dependent case. After introducing the new method, it is tested for synthetic data generated by the numerical solution of SIR and SEIR models. Here, the case of exact and perturbed data is considered. In all cases, the contact rate can be learned very satisfactorily. Finally, the SEIR model in combination with physics-informed neural networks is used to learn the contact rate for COVID-19 data given by the course of the epidemic in Germany. The simulation of the number of infected individuals over the course of the epidemic, using the learned contact rate, is very promising.</p> </div> <div class="bibtex hidden" id="Grimm:2022:ETD-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Grimm:2022:ETD</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Grimm, Viktor and Heinlein, Alexander and Klawonn, Axel and Lanser, Martin and Weber, Janine}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1553/etna_vol56s1}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Electronic Transactions on Numerical Analysis (ETNA)}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1–27}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://kups.ub.uni-koeln.de/id/eprint/12159}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Estimating the time-dependent contact rate of SIR and SEIR models in mathematical epidemiology using physics-informed neural networks}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://epub.oeaw.ac.at/?arp=0x003cfd4a}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{56}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2022}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> </div> </section> <nav class="scala-related-links" aria-label="Related research and publications"> <a href="/research/#scientific-machine-learning">Research directions</a> <a href="/publications/">All publications</a> </nav> </article> </div> </main> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © 2026 Alexander Heinlein · <a href="https://www.tudelft.nl/" rel="external nofollow noopener" target="_blank">TU Delft</a>. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. <nav class="scala-footer-links" aria-label="Footer"> <a href="/contact/">Contact</a> <a href="/software/">Software</a> <a href="/projects/">Projects</a> </nav> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="/assets/js/scala-site.js?v=e264445cc5a86779c44ecb24cf0fa572"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-group",
+          title: "Group",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/group/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "Numerical analysis, high-performance computing, and scientific machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Publications by SCaLA members and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Research talks, invited seminars, and conference presentations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "Courses, thesis projects, internships, and Honours Programme projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Stories from workshops, conferences, and our research community.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-opportunities",
+          title: "Opportunities",
+          description: "Research positions, visits, internships, and collaboration.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/opportunities/";
+          },
+        },{id: "post-group-photo-session-on-the-tu-delft-campus",
+        
+          title: "Group photo session on the TU Delft campus",
+        
+        description: "We met for a group photo session on the TU Delft campus on November 23, 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/group-photos/";
+          
+        },
+      },{id: "post-bringing-the-delft-machine-learning-community-together",
+        
+          title: "Bringing the Delft machine learning community together",
+        
+        description: "The ELLIS Symposium at TU Delft featured research talks, a poster fair, and a panel discussion on AI in science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ellis-delft-symposium/";
+          
+        },
+      },{id: "post-benchmarking-subsurface-sciml-at-the-lorentz-center",
+        
+          title: "Benchmarking subsurface SciML at the Lorentz Center",
+        
+        description: "A workshop on benchmarking scientific machine learning for subsurface geoscience, co-organized by Alexander Heinlein and colleagues.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lorentz-sciml-geoscience/";
+          
+        },
+      },{id: "post-scalable-algorithms-and-scientific-computing-at-siam-pp26",
+        
+          title: "Scalable algorithms and scientific computing at SIAM PP26",
+        
+        description: "Alexander Heinlein served on the PP26 Program Committee and presented work on training algorithms for domain decomposition-based physics-informed neural networks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/siam-pp26/";
+          
+        },
+      },{id: "post-hpsf-community-summit-2026",
+        
+          title: "HPSF Community Summit 2026",
+        
+        description: "Alexander Heinlein served on the organizing and program committees of the HPSF Community Summit in Braunschweig.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hpsf-community-summit/";
+          
+        },
+      },{id: "post-scientific-machine-learning-in-academia-and-beyond",
+        
+          title: "Scientific machine learning in academia and beyond",
+        
+        description: "Alexander Heinlein co-organized a joint workshop on scientific machine learning in research and industry in Utrecht.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/sciml-academia-and-beyond/";
+          
+        },
+      },{id: "post-cominds-workshop-2024",
+        
+          title: "COMinDS Workshop 2024",
+        
+        description: "Workshop on Computational and Mathematical Methods in Data Science 2024 at Delft University of Technology, April 25-26, 2024",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/cominds-workshop-2024/";
+          
+        },
+      },{id: "post-eurotug-2023",
+        
+          title: "EuroTUG 2023",
+        
+        description: "The European Trilinos User Group Meeting 2023 at TU Delft from June 28-30, 2023",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/eurotug2023/";
+          
+        },
+      },{id: "news-our-group-is-growing-welcome-to-amirreza-pouyan-sadat-madani-and-shivang-sachar-giacomo-bottacini-visits-from-october-2026-to-april-2027-meet-the-group",
+          title: 'Our group is growing: welcome to Amirreza (Pouyan) Sadat Madani and Shivang Sachar....',
+          description: "",
+          section: "News",},{id: "news-phd-position-in-structure-preserving-finite-element-methods",
+          title: 'PhD position in structure-preserving finite element methods',
+          description: "Artur Palha has an open PhD position on structure-preserving finite elements, iterative solvers, and HPC. Apply by December 20, 2026.",
+          section: "News",handler: () => {
+              window.location.href = "/news/structure-preserving-phd/";
+            },},{id: "projects-4tu-ami-sri",
+          title: '4TU-AMI SRI',
+          description: "Bridging Numerical Analysis and Machine Learning",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4tu_ami-sri/";
+            },},{id: "projects-codelartere",
+          title: 'CoDELartere',
+          description: "Domain decomposition for coupled blood-flow and arterial-wall simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/codelartere/";
+            },},{id: "projects-exasteel",
+          title: 'EXASTEEL',
+          description: "Scalable multiscale simulation of multiphase steels.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/exasteel/";
+            },},{id: "projects-fab4future",
+          title: 'FAB4FUTURE',
+          description: "A biofabrication toolbox for the next generation of sustainable living materials in life sciences",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fab4future/";
+            },},{id: "projects-fastmath",
+          title: 'FASTMath',
+          description: "Applied mathematics algorithms, tools and software for high-performance computing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fastmath/";
+            },},{id: "projects-fsci",
+          title: 'FSCI',
+          description: "DFG SPP 2311 -- Project &quot;Modeling and simulation of pharmaco-mechanical FSI for an enhanced treatment of cardiovascular diseases&quot;",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fsci/";
+            },},{id: "projects-hds-lee",
+          title: 'HDS-LEE',
+          description: "Neural-network predictions of blood flow in patient-specific aneurysms.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hds-lee/";
+            },},{id: "projects-ldrd",
+          title: 'LDRD',
+          description: "Graph neural networks for coarse spaces in scalable Schwarz solvers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ldrd/";
+            },},{id: "projects-mpas-albany-land-ice-mali",
+          title: 'MPAS-Albany Land Ice (MALI)',
+          description: "Variable-resolution ice-sheet modeling for Earth-system simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mali/";
+            },},{id: "projects-nederlandse-brandwonden-stichting",
+          title: 'Nederlandse Brandwonden Stichting',
+          description: "Using Machine Learning to Speed Up Finite Element Simulations for Wound Care",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nbs/";
+            },},{id: "projects-rapid-wind",
+          title: 'RAPID-Wind',
+          description: "Real-time Analysis and Prediction of Innovative monopile Designs for next-generation Wind Turbines in Deep Waters",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rapid-wind/";
+            },},{id: "projects-gačr-collaboration",
+          title: 'GAČR collaboration',
+          description: "Smart modeling of inelastic behavior in heterogeneous materials",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smart-modeling-heterogeneous-materials/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61.%68%65%69%6E%6C%65%69%6E@%74%75%64%65%6C%66%74.%6E%6C", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/SCaLA-Group", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer data-index="/assets/search-index.json" src="/assets/js/scala-search.js?v=ebcebe2d80c45378b6b2db63a62047cd"></script> </body> </html>

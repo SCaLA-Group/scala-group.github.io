@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Machine learning across disciplines</title>
+  <desc id="desc">Original illustrative event cover. ELLIS DELFT SYMPOSIUM · 2026. NOVEMBER 19 · TU DELFT.</desc>
+  <rect width="1200" height="675" fill="#0c2340" />
+  <rect width="1200" height="8" fill="#00a6d6" />
+  <circle cx="1130" cy="330" r="345" fill="#102e47" />
+  <path d="M827 210L1016 160" stroke="#2596be" stroke-width="4" />
+  <path d="M1016 160L1140 295" stroke="#2596be" stroke-width="4" />
+  <path d="M1140 295L1062 464" stroke="#2596be" stroke-width="4" />
+  <path d="M1062 464L858 466" stroke="#2596be" stroke-width="4" />
+  <path d="M858 466L827 210" stroke="#2596be" stroke-width="4" />
+  <path d="M827 210L967 315" stroke="#2596be" stroke-width="4" />
+  <path d="M1016 160L967 315" stroke="#2596be" stroke-width="4" />
+  <path d="M1140 295L967 315" stroke="#2596be" stroke-width="4" />
+  <path d="M1062 464L967 315" stroke="#2596be" stroke-width="4" />
+  <path d="M858 466L967 315" stroke="#2596be" stroke-width="4" />
+  <circle cx="827" cy="210" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
+  <circle cx="1016" cy="160" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
+  <circle cx="1140" cy="295" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
+  <circle cx="1062" cy="464" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
+  <circle cx="858" cy="466" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
+  <circle cx="967" cy="315" r="32" fill="#a4ecf0" stroke="#b6edf6" stroke-width="3" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="93" fill="#7bd6eb" font-size="22" letter-spacing="2">ELLIS DELFT SYMPOSIUM · 2026</text>
+    <text x="60" y="292" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Machine learning</text>
+    <text x="60" y="376" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">across disciplines</text>
+    <path d="M60 498H710" stroke="#45627b" />
+    <text x="60" y="552" fill="#c6d9e6" font-size="24" letter-spacing="1">NOVEMBER 19 · TU DELFT</text>
+  </g>
+</svg>

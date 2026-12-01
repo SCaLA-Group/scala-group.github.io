@@ -1,0 +1,387 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Nonlinear solvers | SCaLA </title> <meta name="author" content="SCaLA "> <meta name="description" content="We develop iterative methods for nonlinear systems arising from partial differential equations."> <meta name="keywords" content="scientific computing, scientific machine learning, numerical analysis, scalable algorithms, TU Delft"> <meta property="og:site_name" content="SCaLA"> <meta property="og:type" content="website"> <meta property="og:title" content="SCaLA | Nonlinear solvers"> <meta property="og:url" content="https://scala-group.github.io/research/topics/nonlinear-solvers/"> <meta property="og:description" content="We develop iterative methods for nonlinear systems arising from partial differential equations."> <meta property="og:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Nonlinear solvers"> <meta name="twitter:description" content="We develop iterative methods for nonlinear systems arising from partial differential equations."> <meta name="twitter:image" content="https://scala-group.github.io/assets/img/scala-share.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/scala-mark.svg?v=35340a64e6acae46a82c7748130c056d"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://scala-group.github.io/research/topics/nonlinear-solvers/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Nonlinear solvers",
+    "description": "We develop iterative methods for nonlinear systems arising from partial differential equations.",
+    "url": "https://scala-group.github.io/research/topics/nonlinear-solvers/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SCaLA",
+      "url": "https://scala-group.github.io/"
+    },
+    
+    "publisher": {
+      "@type": "ResearchOrganization",
+      "name": "SCaLA — Scalable Scientific and Learning Algorithms",
+      "url": "https://scala-group.github.io/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/"
+      }
+    }
+  }
+</script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <a class="scala-skip-link" href="#main-content">Skip to main content</a> <header> <nav id="navbar" class="navbar navbar-light scala-navbar fixed-top" role="navigation" aria-label="Main navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <img class="scala-site-logo" src="/assets/img/scala-logo.svg" alt="SCaLA" width="150" height="44"> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/group/">Group </a> </li> <li class="nav-item active"> <a class="nav-link" href="/research/" aria-current="location">Research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/talks/">Talks </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/opportunities/">Opportunities </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="scala-sticky-submenu"> <div class="container scala-submenu-inner"> <nav class="scala-section-nav scala-context-nav" aria-label="Research navigation"> <a href="/research/" aria-current="location">Research directions</a> <a href="/software/">Software</a> <a href="/projects/">Research projects</a> </nav> </div> </div> <main id="main-content" class="container scala-inner-page" tabindex="-1"> <div class="scala-page-navigation"> <nav class="scala-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/">Home</a></li> <li> <a href="/research/">Research</a> </li> <li aria-current="page"> <span>Nonlinear solvers</span> </li> </ol> </nav> </div> <div class="post"> <header class="post-header scala-page-header"> <div class="scala-header-row"> <h1 class="post-title">Nonlinear solvers</h1> </div> </header> <article class="scala-bibliography-list"> <div class="scala-topic-intro"> <div class="scala-topic-intro-text"> <p>We develop iterative methods for nonlinear systems arising from partial differential equations. Our work includes nonlinear Schwarz methods, Newton-based approaches, and learned strategies for improving convergence.</p> </div> <figure> <a class="scala-topic-image" href="/assets/img/research/nonlinear-convergence-zandbergen-fig7.jpeg" aria-label="View full-size figure: Published nonlinear residual curves comparing neural-network and conventional pseudo-time-step strategies."> <img src="/assets/img/research/nonlinear-convergence-zandbergen-fig7.jpeg" alt="Published nonlinear residual curves comparing neural-network and conventional pseudo-time-step strategies." width="898" height="745" decoding="async"> </a> <figcaption> <a href="https://doi.org/10.1016/j.camwa.2025.07.006" rel="external nofollow noopener" target="_blank">Zandbergen et al., Fig. 7</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="external nofollow noopener" target="_blank">CC BY 4.0</a> </figcaption> </figure> </div> <section class="scala-topic-publications" aria-labelledby="related-publications"> <div class="scala-header-row"> <h2 id="related-publications">Related publications</h2> <div class="scala-header-controls"> <div class="scala-bib-search"> <label for="bibsearch" class="scala-search-label">Search by title, name, venue, year, or status</label> <script src="/assets/js/bibsearch.js?v=d201a6b4b55068fd504c6da3902c85b6" type="module"></script> <input type="text" id="bibsearch" spellcheck="false" autocomplete="off" class="search bibsearch-form-input" placeholder="Search by title, name, venue, year, or status"> </div> </div> </div> <div id="bibliography-list" class="publications" data-collapse-years="" data-open-all-years=""> <h2 class="bibliography">2026</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CiSE</abbr> </div> <div id="Wu:2026:DLHIM" class="col-sm-8"> <h3 class="title">Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter</h3> <div class="author"> <a href="/people/yuhan-wu/">Yuhan Wu</a>, <a href="https://research.tue.nl/en/persons/jan-willem-van-beek/" rel="external nofollow noopener" target="_blank">Jan Willem van Beek</a>, <a href="https://www.victoritadolean.com/" rel="external nofollow noopener" target="_blank">Victorita Dolean</a><span id="authors-Wu:2026:DLHIM" data-authors-extra="">, and <a href="/people/alexander-heinlein/">Alexander Heinlein</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Wu:2026:DLHIM" aria-expanded="false" aria-label="Show remaining authors for Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Computing in Science &amp; Engineering</em>, 2026 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Wu:2026:DLHIM-abstract" aria-label="Abstract for Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter"> Abs </button> <a href="https://doi.org/10.1109/MCSE.2026.3696587" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W7162338158" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="6 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 6 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2602.06842" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://ieeexplore.ieee.org/document/11534640" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Wu:2026:DLHIM-bibtex" aria-label="BibTeX citation for Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter"> Bib </button> </div> <div class="abstract hidden" id="Wu:2026:DLHIM-abstract" data-bib-panel="" hidden=""> <p>Deep learning-based hybrid iterative methods (DL-HIMs) integrate classical numerical solvers with neural operators, utilizing their complementary spectral biases to accelerate convergence. Despite this promise, many DL-HIMs stagnate at false fixed points where neural updates vanish while the physical residual remains large, raising questions about reliability in scientific computing. In this paper, we provide evidence that performance is highly sensitive to training paradigms and update strategies, even when the neural architecture is fixed. Through a detailed study of a DeepONet-based hybrid iterative numerical transferable solver (HINTS) and an FFT-based Fourier neural solver (FNS), we show that significant physical residuals can persist when training objectives are not aligned with solver dynamics and problem physics. We further examine Anderson acceleration (AA) and demonstrate that its classical form is ill-suited for nonlinear neural operators. To overcome this, we introduce physics-aware Anderson acceleration (PA-AA), which minimizes the physical residual rather than the fixed-point update. Numerical experiments confirm that PA-AA restores reliable convergence in substantially fewer iterations. These findings provide a concrete answer to ongoing controversies surrounding AI-based PDE solvers: reliability hinges not only on architectures but on physically informed training and iteration design.</p> </div> <div class="bibtex hidden" id="Wu:2026:DLHIM-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Wu:2026:DLHIM</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wu, Yuhan and {van Beek}, Jan Willem and Dolean, Victorita and Heinlein, Alexander}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/MCSE.2026.3696587}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Computing in Science \&amp; Engineering}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{3}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{56--67}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2602.06842}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://ieeexplore.ieee.org/document/11534640}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{28}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">ETNA</abbr> </div> <div id="Heinlein:2026:MBO" class="col-sm-8"> <h3 class="title">Monolithic and Block Overlapping Schwarz Preconditioners for the Incompressible Navier–Stokes Equations</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://numerik.uni-koeln.de" rel="external nofollow noopener" target="_blank">Axel Klawonn</a>, <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-j-knepper" rel="external nofollow noopener" target="_blank">Jascha Knepper</a><span id="authors-Heinlein:2026:MBO" data-authors-extra="">, and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-l-sassmannshausen" rel="external nofollow noopener" target="_blank">Lea Saßmannshausen</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Heinlein:2026:MBO" aria-expanded="false" aria-label="Show remaining authors for Monolithic and Block Overlapping Schwarz Preconditioners for the Incompressible Navier–Stokes Equations"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> <em>Electronic Transactions on Numerical Analysis</em>, 2026 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2026:MBO-abstract" aria-label="Abstract for Monolithic and Block Overlapping Schwarz Preconditioners for the Incompressible Navier–Stokes Equations"> Abs </button> <a href="https://doi.org/10.1553/etna_vol65s156" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4417537882" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="9 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 9 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2506.16179" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://doi.org/10.1553/etna_vol65s156" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2026:MBO-bibtex" aria-label="BibTeX citation for Monolithic and Block Overlapping Schwarz Preconditioners for the Incompressible Navier–Stokes Equations"> Bib </button> </div> <div class="abstract hidden" id="Heinlein:2026:MBO-abstract" data-bib-panel="" hidden=""> <p>Monolithic preconditioners applied to the linear systems arising during the solution of the discretized incompressible Navier–Stokes equations are typically more robust than preconditioners based on incomplete block factorizations. Lower number of iterations and a reduced sensitivity to parameters like velocity and viscosity can significantly outweigh the additional cost for their setup. Different monolithic preconditioning techniques are introduced and compared to a selection of block preconditioners. In particular, two-level additive overlapping Schwarz methods (OSM) are used to set up monolithic preconditioners and to approximate the inverses arising in the block preconditioners. GDSW-type (Generalized Dryja–Smith–Widlund) coarse spaces are used for the second level. These highly scalable, parallel preconditioners have been implemented in the solver framework FROSch (Fast and Robust Overlapping Schwarz), which is part of the software library Trilinos. The new GDSW-type coarse space GDSW* is introduced; combining it with other techniques results in a robust algorithm. The block preconditioners PCD (Pressure Convection–Diffusion), SIMPLE (Semi-Implicit Method for Pressure Linked Equations), and LSC (Least-Squares Commutator) are considered to various degrees. The OSM for the monolithic as well as the block approach allows the optimized combination of different coarse spaces for the velocity and pressure component, enabling the use of tailored coarse spaces. The numerical and parallel performance of the different preconditioning methods for finite element discretizations of stationary as well as time-dependent incompressible fluid flow problems is investigated and compared. Their robustness is analyzed for a range of Reynolds and Courant-Friedrichs-Lewy (CFL) numbers with respect to a realistic problem setting.</p> </div> <div class="bibtex hidden" id="Heinlein:2026:MBO-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Heinlein:2026:MBO</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Klawonn, Axel and Knepper, Jascha and Sa{\ss}mannshausen, Lea}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1553/etna_vol65s156}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Electronic Transactions on Numerical Analysis}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{156--206}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2506.16179}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Monolithic and Block Overlapping Schwarz Preconditioners for the Incompressible Navier--Stokes Equations}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://doi.org/10.1553/etna_vol65s156}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{65}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">MLCSE</abbr> </div> <div id="Meng:2026:OML" class="col-sm-8"> <h3 class="title">An overview of machine learning-enhanced iterative methods for systems of linear and nonlinear equations</h3> <div class="author"> <a href="/people/yuhuang-meng/">Yuhuang Meng</a>, Jing Zhao, and <a href="/people/alexander-heinlein/">Alexander Heinlein</a> </div> <div class="periodical"> <em>Machine Learning for Computational Science and Engineering</em>, Nov 2026 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Meng:2026:OML-abstract" aria-label="Abstract for An overview of machine learning-enhanced iterative methods for systems of linear and nonlinear equations"> Abs </button> <a href="https://doi.org/10.1007/s44379-026-00102-x" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W7220976659" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="2 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 2 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2610.07211" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://link.springer.com/article/10.1007/s44379-026-00102-x" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Meng:2026:OML-bibtex" aria-label="BibTeX citation for An overview of machine learning-enhanced iterative methods for systems of linear and nonlinear equations"> Bib </button> </div> <div class="abstract hidden" id="Meng:2026:OML-abstract" data-bib-panel="" hidden=""> <p>Systems of equations arise in a wide range of scientific and engineering applications. The present work focuses on solvers for systems of general equations, including but not limited to those arising from partial differential equations. These systems can be broadly categorized into linear and nonlinear problems. For large linear systems, iterative solvers are generally preferred over direct methods due to the latter’s superlinear growth of computational costs. Although convergence theory is well-developed under certain assumptions on the coefficient matrix, many classes of systems still pose open challenges. These difficulties become even more severe for systems of nonlinear equations, where nonlinear solvers typically rely on repeated linearization. For example, Newton’s method may even converge quadratically near the solution; it can also converge slowly or diverge when the initial guess is not chosen appropriately. A wide range of solvers with diverse variants and hyperparameter settings exists, and the development of efficient and robust iterative methods remains an active area of research. Recently, machine learning (ML) techniques have been applied to enhance the efficiency of classical iterative methods while preserving their interpretability and reliability. We refer to these ML-enhanced iterative methods as hybrid iterative methods, in the sense that they combine classical iterative methods with ML. This paper provides a comprehensive overview of state-of-the-art approaches to constructing hybrid iterative methods for both systems of linear and nonlinear equations, while also discussing open challenges and outlining potential directions for future research.</p> </div> <div class="bibtex hidden" id="Meng:2026:OML-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Meng:2026:OML</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Meng, Yuhuang and Zhao, Jing and Heinlein, Alexander}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Machine Learning for Computational Science and Engineering}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed, recent}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">nov</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2610.07211}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{An overview of machine learning-enhanced iterative methods for systems of linear and nonlinear equations}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1007/s44379-026-00102-x}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{2}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{2}</span><span class="p">,</span>
+  <span class="na">eid</span> <span class="p">=</span> <span class="s">{58}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{58}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://link.springer.com/article/10.1007/s44379-026-00102-x}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2025</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CAMWA</abbr> </div> <div id="Zandbergen:2025:IPT" class="col-sm-8"> <h3 class="title">Improving Pseudo-Time Stepping Convergence for CFD Simulations With Neural Networks</h3> <div class="author"> <a href="/people/anouk-zandbergen/">Anouk Zandbergen</a>, Tycho van Noorden, and <a href="/people/alexander-heinlein/">Alexander Heinlein</a> </div> <div class="periodical"> <em>Computers &amp; Mathematics with Applications</em>, 2025 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Zandbergen:2025:IPT-abstract" aria-label="Abstract for Improving Pseudo-Time Stepping Convergence for CFD Simulations With Neural Networks"> Abs </button> <a href="https://doi.org/10.1016/j.camwa.2025.07.006" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4412481648" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="4 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 4 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://arxiv.org/abs/2310.06717" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://www.sciencedirect.com/science/article/pii/S0898122125002871" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Zandbergen:2025:IPT-bibtex" aria-label="BibTeX citation for Improving Pseudo-Time Stepping Convergence for CFD Simulations With Neural Networks"> Bib </button> </div> <div class="abstract hidden" id="Zandbergen:2025:IPT-abstract" data-bib-panel="" hidden=""> <p>Computational fluid dynamics (CFD) simulations of viscous fluids described by the stationary Navier–Stokes equations are considered. Depending on the Reynolds number of the flow, the Navier–Stokes equations may exhibit a highly nonlinear behavior. The system of nonlinear equations resulting from the discretization of the Navier–Stokes equations can be solved using nonlinear iteration methods, such as Newton’s method. However, fast quadratic convergence is typically only obtained in a local neighborhood of the solution, and for many configurations, the classical Newton iteration does not converge at all. In such cases, so-called globalization techniques may help to improve convergence. In this paper, pseudo-time stepping (also known as pseudo-transient continuation) is employed in order to improve nonlinear convergence. The classical algorithm is enhanced by a neural network model that is trained to predict a local pseudo-time step. Generalization of the novel approach is facilitated by predicting the local pseudo-time step separately on each element using only local information on a patch of adjacent elements as input. Numerical results for standard benchmark problems, including flow over a backward facing step geometry and Couette flow, show the performance of the machine learning-enhanced globalization approach; as the software for the simulations, the CFD Module of COMSOL Multiphysics® is employed.</p> </div> <div class="bibtex hidden" id="Zandbergen:2025:IPT-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Zandbergen:2025:IPT</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Zandbergen, Anouk and {van Noorden}, Tycho and Heinlein, Alexander}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1016/j.camwa.2025.07.006}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Computers \&amp; Mathematics with Applications}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{64-83}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2310.06717}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Improving Pseudo-Time Stepping Convergence for CFD Simulations With Neural Networks}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.sciencedirect.com/science/article/pii/S0898122125002871}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{196}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Springer LNCSE</abbr> </div> <div id="Heinlein:2025:NTL" class="col-sm-8"> <h3 class="title">Nonlinear Two-Level Schwarz Methods: A Parallel Implementation in FROSch</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, Kyrill Ho, <a href="https://numerik.uni-koeln.de" rel="external nofollow noopener" target="_blank">Axel Klawonn</a><span id="authors-Heinlein:2025:NTL" data-authors-extra="">, and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser" rel="external nofollow noopener" target="_blank">Martin Lanser</a></span><button type="button" class="more-authors" hidden="" data-author-toggle="" aria-controls="authors-Heinlein:2025:NTL" aria-expanded="false" aria-label="Show remaining authors for Nonlinear Two-Level Schwarz Methods: A Parallel Implementation in FROSch"> <span data-authors-collapsed="">, and 1 more author</span> <span data-authors-expanded="" hidden=""> (Show fewer)</span> </button> </div> <div class="periodical"> Jul 2025 </div> <div class="periodical"> Accepted for publication in the proceedings of the 28th International Conference on Domain Decomposition Methods (DD28) </div> <div class="links"> <div class="scala-publication-status scala-publication-status--accepted"> Accepted </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:NTL-abstract" aria-label="Abstract for Nonlinear Two-Level Schwarz Methods: A Parallel Implementation in FROSch"> Abs </button> <a href="https://arxiv.org/abs/2410.24138" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2025:NTL-bibtex" aria-label="BibTeX citation for Nonlinear Two-Level Schwarz Methods: A Parallel Implementation in FROSch"> Bib </button> </div> <div class="abstract hidden" id="Heinlein:2025:NTL-abstract" data-bib-panel="" hidden=""> <p>Owing to the ability of nonlinear domain decomposition methods to improve the nonlinear convergence behavior of Newton’s method, they have experienced a rise in popularity recently in the context of problems for which Newton’s method converges slowly or not at all. This article introduces a novel parallel implementation of a two-level nonlinear Schwarz solver based on the FROSch (Fast and Robust Overlapping Schwarz) solver framework, part of Sandia’s Trilinos library. First, an introduction to the key concepts underlying two-level nonlinear Schwarz methods is given, including a brief overview of the coarse space used to build the second level. Next, the parallel implementation is discussed, followed by preliminary parallel results for a scalar nonlinear diffusion problem and a 2D nonlinear plane-stress Neo-Hooke elasticity problem with large deformations.</p> </div> <div class="bibtex hidden" id="Heinlein:2025:NTL-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@techreport</span><span class="p">{</span><span class="nl">Heinlein:2025:NTL</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Ho, Kyrill and Klawonn, Axel and Lanser, Martin}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{accepted, reviewed}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">jul</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Accepted for publication in the proceedings of the 28th International Conference on Domain Decomposition Methods (DD28)}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://arxiv.org/abs/2410.24138}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Nonlinear Two-Level Schwarz Methods: A Parallel Implementation in FROSch}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2022</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SISC</abbr> </div> <div id="Heinlein:2022:AND" class="col-sm-8"> <h3 class="title">Adaptive nonlinear domain decomposition methods with an application to the p-Laplacian</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a>, <a href="https://numerik.uni-koeln.de" rel="external nofollow noopener" target="_blank">Axel Klawonn</a>, and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser" rel="external nofollow noopener" target="_blank">Martin Lanser</a> </div> <div class="periodical"> <em>SIAM Journal on Scientific Computing</em>, 2022 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2022:AND-abstract" aria-label="Abstract for Adaptive nonlinear domain decomposition methods with an application to the p-Laplacian"> Abs </button> <a href="https://doi.org/10.1137/21M1433605" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W4292059901" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="10 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 10 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://kups.ub.uni-koeln.de/id/eprint/52537" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://epubs.siam.org/doi/pdf/10.1137/21M1433605" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2022:AND-bibtex" aria-label="BibTeX citation for Adaptive nonlinear domain decomposition methods with an application to the p-Laplacian"> Bib </button> </div> <div class="badges"> </div> <div class="abstract hidden" id="Heinlein:2022:AND-abstract" data-bib-panel="" hidden=""> <p>In this article, different nonlinear domain decomposition methods are applied to nonlinear problems with highly-heterogeneous coeﬃcient functions with jumps. In order to obtain a robust solver with respect to nonlinear as well as linear convergence, adaptive coarse spaces are employed. First, as an example for a nonlinearly left-preconditioned domain decomposition method, the two-level restricted nonlinear Schwarz method H1-RASPEN (Hybrid Restricted Additive Schwarz Preconditioned Exact Newton) is combined with an adaptive generalized Dryja–Smith–Widlund (GDSW) coarse space. Second, as an example for a nonlinearly right-preconditioned domain decomposition method, a nonlinear FETI-DP (Finite Element Tearing and Interconnecting - Dual Primal) method is equipped with an edge-based adaptive coarse space. Both approaches are compared with the respective nonlinear domain decomposition methods with classical coarse spaces as well as with the respective Newton-Krylov methods with adaptive coarse spaces. For some two-dimensional pLaplace model problems with diﬀerent spatial coeﬃcient distributions, it can be observed that the best linear and nonlinear convergence can only be obtained when combining the nonlinear domain decomposition methods with adaptive coarse spaces.</p> </div> <div class="bibtex hidden" id="Heinlein:2022:AND-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Heinlein:2022:AND</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Klawonn, Axel and Lanser, Martin}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1137/21M1433605}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{SIAM Journal on Scientific Computing}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{3}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{S152--S172}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://kups.ub.uni-koeln.de/id/eprint/52537}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Adaptive nonlinear domain decomposition methods with an application to the $p$-Laplacian}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://epubs.siam.org/doi/pdf/10.1137/21M1433605}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{45}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2022}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2020</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Springer LNCSE</abbr> </div> <div id="Heinlein:2020:CSN" class="col-sm-8"> <h3 class="title">Coarse Spaces for Nonlinear Schwarz Methods on Unstructured Grids</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a> and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser" rel="external nofollow noopener" target="_blank">Martin Lanser</a> </div> <div class="periodical"> <em>In Domain Decomposition Methods in Science and Engineering XXV</em>, 2020 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2020:CSN-abstract" aria-label="Abstract for Coarse Spaces for Nonlinear Schwarz Methods on Unstructured Grids"> Abs </button> <a href="https://doi.org/10.1007/978-3-030-56750-7_30" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W2902154408" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="2 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 2 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://kups.ub.uni-koeln.de/9015/" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://link.springer.com/chapter/10.1007/978-3-030-56750-7_30" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2020:CSN-bibtex" aria-label="BibTeX citation for Coarse Spaces for Nonlinear Schwarz Methods on Unstructured Grids"> Bib </button> </div> <div class="badges"> </div> <div class="abstract hidden" id="Heinlein:2020:CSN-abstract" data-bib-panel="" hidden=""> <p>In recent years, nonlinear domain decomposition (DD) methods for the solution of nonlinear partial differential equations as, e.g., ASPIN (Additive Schwarz Preconditioned Inexact Newton) or Nonlinear-FETI-DP (Nonlinear - Finite Element Tearing and Interconnecting - Dual-Primal), became popular. For several model problems, these approaches outperform classical inexact Newton methods, where a corresponding linear DD method is used to solve the linearized problems, in terms of linear and nonlinear iteration counts and time to solution. As in the linear case, in nonlinear DD methods, an appropriate coarse space is often necessary for robustness and numerical scalability. In this paper, a new multiplicative implementation of a coarse space for ASPIN as well as the related RASPEN (Restricted Additive Schwarz Preconditioned Exact Newton) method is suggested. Additionally, several coarse spaces, which are also applicable for unstructured meshes and domain decompositions, are suggested. Robustness and numerical scalability is shown for different homogeneous and heterogeneous p-Laplace problems in two spatial dimensions.</p> </div> <div class="bibtex hidden" id="Heinlein:2020:CSN-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Heinlein:2020:CSN</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Lanser, Martin}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Domain Decomposition Methods in Science and Engineering XXV}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1007/978-3-030-56750-7_30}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{268--276}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://kups.ub.uni-koeln.de/9015/}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{Springer International Publishing}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Coarse Spaces for Nonlinear {S}chwarz Methods on Unstructured Grids}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://link.springer.com/chapter/10.1007/978-3-030-56750-7_30}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2020}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SISC</abbr> </div> <div id="Heinlein:2020:AHN" class="col-sm-8"> <h3 class="title">Additive and Hybrid Nonlinear Two-Level Schwarz Methods and Energy Minimizing Coarse Spaces for Unstructured Grids</h3> <div class="author"> <a href="/people/alexander-heinlein/">Alexander Heinlein</a> and <a href="https://numerik.uni-koeln.de/arbeitsgruppe/dr-m-lanser" rel="external nofollow noopener" target="_blank">Martin Lanser</a> </div> <div class="periodical"> <em>SIAM Journal on Scientific Computing</em>, 2020 </div> <div class="links"> <div class="scala-publication-status scala-publication-status--published"> Published </div> <button type="button" class="abstract btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2020:AHN-abstract" aria-label="Abstract for Additive and Hybrid Nonlinear Two-Level Schwarz Methods and Energy Minimizing Coarse Spaces for Unstructured Grids"> Abs </button> <a href="https://doi.org/10.1137/19M1276972" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">DOI</a> <a class="btn btn-sm z-depth-0 scala-citation-count" href="https://openalex.org/W2964995739" title="OpenAlex citation count, updated December 1, 2026. Coverage differs from Google Scholar and other databases." aria-label="21 citations in OpenAlex, updated December 1, 2026" rel="external nofollow noopener" target="_blank"> Cited by 21 <span aria-hidden="true">·</span> OpenAlex </a> <a href="https://kups.ub.uni-koeln.de/id/eprint/9845" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">Preprint</a> <a href="https://epubs.siam.org/doi/abs/10.1137/19M1276972" class="btn btn-sm z-depth-0" rel="external nofollow noopener" target="_blank">URL</a> <button type="button" class="bibtex btn btn-sm z-depth-0" data-bib-toggle="" aria-expanded="false" aria-controls="Heinlein:2020:AHN-bibtex" aria-label="BibTeX citation for Additive and Hybrid Nonlinear Two-Level Schwarz Methods and Energy Minimizing Coarse Spaces for Unstructured Grids"> Bib </button> </div> <div class="badges"> </div> <div class="abstract hidden" id="Heinlein:2020:AHN-abstract" data-bib-panel="" hidden=""> <p>Nonlinear domain decomposition (DD) methods, such as ASPIN (additive Schwarz preconditioned inexact Newton), RASPEN (restricted additive Schwarz preconditioned inexact Newton), nonlinear FETI-DP (finite element tearing and interconnecting-dual primal), and nonlinear BDDC (balancing DD by constraints), can be reasonable alternatives to classical Newton–Krylov-DD methods for the solution of sparse nonlinear systems of equations, e.g., arising from a discretization of a nonlinear partial differential equation (PDE). These nonlinear DD approaches are often able to effectively tackle unevenly distributed nonlinearities and outperform Newton’s method with respect to convergence speed as well as global convergence behavior. Furthermore, they often improve parallel scalability due to a superior ratio of local to global work. Nonetheless, as for linear DD methods, it is often necessary to incorporate an appropriate coarse space in a second level to obtain numerical scalability for increasing numbers of subdomains. In addition, an appropriate coarse space can also improve the nonlinear convergence of nonlinear DD methods. In this paper, we introduce four variants for integrating coarse spaces in nonlinear Schwarz methods in an additive or multiplicative way using Galerkin projections. These new variants can be interpreted as natural nonlinear equivalents to well-known linear additive and hybrid two-level Schwarz preconditioners. Furthermore, they facilitate the use of various coarse spaces, e.g., coarse spaces based on energy-minimizing extensions, which can easily be used for irregular DDs, such as, e.g., those obtained by graph partitioners. In particular, multiscale finite element method (MsFEM)-type coarse spaces are considered, and it is shown that they outperform classical approaches for certain heterogeneous nonlinear problems. The new approaches are then compared with classical Newton–Krylov-DD and nonlinear one-level Schwarz approaches for different homogeneous and heterogeneous model problems based on the p-Laplace operator.</p> </div> <div class="bibtex hidden" id="Heinlein:2020:AHN-bibtex" data-bib-panel="" hidden=""> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Heinlein:2020:AHN</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Heinlein, Alexander and Lanser, Martin}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1137/19M1276972}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{SIAM Journal on Scientific Computing}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{published, reviewed}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{4}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{A2461-A2488}</span><span class="p">,</span>
+  <span class="na">preprint</span> <span class="p">=</span> <span class="s">{https://kups.ub.uni-koeln.de/id/eprint/9845}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Additive and Hybrid Nonlinear Two-Level Schwarz Methods and Energy Minimizing Coarse Spaces for Unstructured Grids}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://epubs.siam.org/doi/abs/10.1137/19M1276972}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{42}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2020}</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> </div> </section> <nav class="scala-related-links" aria-label="Related research and publications"> <a href="/research/#scalable-solvers">Research directions</a> <a href="/publications/">All publications</a> </nav> </article> </div> </main> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © 2026 Alexander Heinlein · <a href="https://www.tudelft.nl/" rel="external nofollow noopener" target="_blank">TU Delft</a>. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. <nav class="scala-footer-links" aria-label="Footer"> <a href="/contact/">Contact</a> <a href="/software/">Software</a> <a href="/projects/">Projects</a> </nav> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="/assets/js/scala-site.js?v=e264445cc5a86779c44ecb24cf0fa572"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-group",
+          title: "Group",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/group/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "Numerical analysis, high-performance computing, and scientific machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Publications by SCaLA members and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Research talks, invited seminars, and conference presentations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "Courses, thesis projects, internships, and Honours Programme projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Stories from workshops, conferences, and our research community.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-opportunities",
+          title: "Opportunities",
+          description: "Research positions, visits, internships, and collaboration.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/opportunities/";
+          },
+        },{id: "post-group-photo-session-on-the-tu-delft-campus",
+        
+          title: "Group photo session on the TU Delft campus",
+        
+        description: "We met for a group photo session on the TU Delft campus on November 23, 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/group-photos/";
+          
+        },
+      },{id: "post-bringing-the-delft-machine-learning-community-together",
+        
+          title: "Bringing the Delft machine learning community together",
+        
+        description: "The ELLIS Symposium at TU Delft featured research talks, a poster fair, and a panel discussion on AI in science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ellis-delft-symposium/";
+          
+        },
+      },{id: "post-benchmarking-subsurface-sciml-at-the-lorentz-center",
+        
+          title: "Benchmarking subsurface SciML at the Lorentz Center",
+        
+        description: "A workshop on benchmarking scientific machine learning for subsurface geoscience, co-organized by Alexander Heinlein and colleagues.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lorentz-sciml-geoscience/";
+          
+        },
+      },{id: "post-scalable-algorithms-and-scientific-computing-at-siam-pp26",
+        
+          title: "Scalable algorithms and scientific computing at SIAM PP26",
+        
+        description: "Alexander Heinlein served on the PP26 Program Committee and presented work on training algorithms for domain decomposition-based physics-informed neural networks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/siam-pp26/";
+          
+        },
+      },{id: "post-hpsf-community-summit-2026",
+        
+          title: "HPSF Community Summit 2026",
+        
+        description: "Alexander Heinlein served on the organizing and program committees of the HPSF Community Summit in Braunschweig.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hpsf-community-summit/";
+          
+        },
+      },{id: "post-scientific-machine-learning-in-academia-and-beyond",
+        
+          title: "Scientific machine learning in academia and beyond",
+        
+        description: "Alexander Heinlein co-organized a joint workshop on scientific machine learning in research and industry in Utrecht.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/sciml-academia-and-beyond/";
+          
+        },
+      },{id: "post-cominds-workshop-2024",
+        
+          title: "COMinDS Workshop 2024",
+        
+        description: "Workshop on Computational and Mathematical Methods in Data Science 2024 at Delft University of Technology, April 25-26, 2024",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/cominds-workshop-2024/";
+          
+        },
+      },{id: "post-eurotug-2023",
+        
+          title: "EuroTUG 2023",
+        
+        description: "The European Trilinos User Group Meeting 2023 at TU Delft from June 28-30, 2023",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/eurotug2023/";
+          
+        },
+      },{id: "news-our-group-is-growing-welcome-to-amirreza-pouyan-sadat-madani-and-shivang-sachar-giacomo-bottacini-visits-from-october-2026-to-april-2027-meet-the-group",
+          title: 'Our group is growing: welcome to Amirreza (Pouyan) Sadat Madani and Shivang Sachar....',
+          description: "",
+          section: "News",},{id: "news-phd-position-in-structure-preserving-finite-element-methods",
+          title: 'PhD position in structure-preserving finite element methods',
+          description: "Artur Palha has an open PhD position on structure-preserving finite elements, iterative solvers, and HPC. Apply by December 20, 2026.",
+          section: "News",handler: () => {
+              window.location.href = "/news/structure-preserving-phd/";
+            },},{id: "projects-4tu-ami-sri",
+          title: '4TU-AMI SRI',
+          description: "Bridging Numerical Analysis and Machine Learning",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4tu_ami-sri/";
+            },},{id: "projects-codelartere",
+          title: 'CoDELartere',
+          description: "Domain decomposition for coupled blood-flow and arterial-wall simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/codelartere/";
+            },},{id: "projects-exasteel",
+          title: 'EXASTEEL',
+          description: "Scalable multiscale simulation of multiphase steels.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/exasteel/";
+            },},{id: "projects-fab4future",
+          title: 'FAB4FUTURE',
+          description: "A biofabrication toolbox for the next generation of sustainable living materials in life sciences",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fab4future/";
+            },},{id: "projects-fastmath",
+          title: 'FASTMath',
+          description: "Applied mathematics algorithms, tools and software for high-performance computing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fastmath/";
+            },},{id: "projects-fsci",
+          title: 'FSCI',
+          description: "DFG SPP 2311 -- Project &quot;Modeling and simulation of pharmaco-mechanical FSI for an enhanced treatment of cardiovascular diseases&quot;",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fsci/";
+            },},{id: "projects-hds-lee",
+          title: 'HDS-LEE',
+          description: "Neural-network predictions of blood flow in patient-specific aneurysms.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hds-lee/";
+            },},{id: "projects-ldrd",
+          title: 'LDRD',
+          description: "Graph neural networks for coarse spaces in scalable Schwarz solvers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ldrd/";
+            },},{id: "projects-mpas-albany-land-ice-mali",
+          title: 'MPAS-Albany Land Ice (MALI)',
+          description: "Variable-resolution ice-sheet modeling for Earth-system simulations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mali/";
+            },},{id: "projects-nederlandse-brandwonden-stichting",
+          title: 'Nederlandse Brandwonden Stichting',
+          description: "Using Machine Learning to Speed Up Finite Element Simulations for Wound Care",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nbs/";
+            },},{id: "projects-rapid-wind",
+          title: 'RAPID-Wind',
+          description: "Real-time Analysis and Prediction of Innovative monopile Designs for next-generation Wind Turbines in Deep Waters",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rapid-wind/";
+            },},{id: "projects-gačr-collaboration",
+          title: 'GAČR collaboration',
+          description: "Smart modeling of inelastic behavior in heterogeneous materials",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smart-modeling-heterogeneous-materials/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61.%68%65%69%6E%6C%65%69%6E@%74%75%64%65%6C%66%74.%6E%6C", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/SCaLA-Group", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer data-index="/assets/search-index.json" src="/assets/js/scala-search.js?v=ebcebe2d80c45378b6b2db63a62047cd"></script> </body> </html>

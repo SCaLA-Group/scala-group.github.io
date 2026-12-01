@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Benchmarks for subsurface SciML</title>
+  <desc id="desc">Original illustrative event cover. LORENTZ CENTER · 2026. APRIL 20–24 · LEIDEN.</desc>
+  <rect width="1200" height="675" fill="#0c2340" />
+  <rect width="1200" height="8" fill="#00a6d6" />
+  <circle cx="1130" cy="330" r="345" fill="#102e47" />
+  <path d="M790 170 Q890 102 990 178 T1220 158 V270 Q1070 310 970 253 T790 275Z" fill="#164867" />
+  <path d="M790 248 Q890 180 990 256 T1220 236 V348 Q1070 388 970 331 T790 353Z" fill="#1c6080" />
+  <path d="M790 326 Q890 258 990 334 T1220 314 V426 Q1070 466 970 409 T790 431Z" fill="#2386a3" />
+  <path d="M790 404 Q890 336 990 412 T1220 392 V504 Q1070 544 970 487 T790 509Z" fill="#45bdd0" />
+  <path d="M825 135V520M980 120V530M1135 155V515" fill="none" stroke="#d5f4ff" stroke-width="2" stroke-dasharray="5 9" opacity=".7" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="93" fill="#7bd6eb" font-size="22" letter-spacing="2">LORENTZ CENTER · 2026</text>
+    <text x="60" y="292" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Benchmarks for</text>
+    <text x="60" y="376" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">subsurface SciML</text>
+    <path d="M60 498H710" stroke="#45627b" />
+    <text x="60" y="552" fill="#c6d9e6" font-size="24" letter-spacing="1">APRIL 20–24 · LEIDEN</text>
+  </g>
+</svg>
