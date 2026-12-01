@@ -1,0 +1,20 @@
+{%- assign project_publication_links = site.data.student_publications[include.project.id] -%}
+{%- if project_publication_links.publications.size > 0 -%}
+  {%- capture project_publication_markup -%}
+    {% if include.compact %}
+      {% assign first_publication = project_publication_links.publications | first %}
+      <a href="{{ '/publications/' | relative_url }}#{{ first_publication }}">{% if project_publication_links.publications.size == 1 %}Publication{% else %}Publications{% endif %}</a>
+    {% else %}
+      <section aria-labelledby="project-publications">
+        <h2 id="project-publications">Related publications</h2>
+        <ul>
+          {% for publication_key in project_publication_links.publications %}
+            {% assign paper = site.data.profile_publications[publication_key] %}
+            <li><a href="{{ '/publications/' | relative_url }}#{{ publication_key }}">{{ paper.title | escape }}</a>{% if paper.year %} <span class="scala-detail">({{ paper.year }})</span>{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {%- endcapture -%}
+  {{- project_publication_markup | strip -}}
+{%- endif -%}

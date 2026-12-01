@@ -20,3 +20,33 @@ Kevopoulos:2026:FCC:
 Kalvankar:2026:SBE:
   title: "Spectral Bias in the evolving Neural Tangent Kernel at finite width"
   year: "2026"
+Zandbergen:2025:IPT:
+  title: "Improving Pseudo-Time Stepping Convergence for CFD Simulations With Neural Networks"
+  year: "2025"
+Saha:2025:TMD:
+  title: "Towards Model Discovery Using Domain Decomposition and PINNs"
+  year: "2025"
+Kemna:2023:FST:
+  title: "Reduced order fluid modeling with generative adversarial networks"
+  year: "2023"
+Wu:2026:DLHIM:
+  title: "Are Deep-Learning-Based Hybrid Partial Differential Equation Solvers Reliable? Why Training Paradigms and Update Strategies Matter"
+  year: "2026"
+Varnas:2026:TDA:
+  title: "Two-level domain-decomposition AdaGrad method for scalable training of graph neural networks"
+  year: "2026"
+Soliman:2026:SCG:
+  title: "Sharpened PCG Iteration Bound for High-Contrast Heterogeneous Scalar Elliptic PDEs"
+  year: "2026"
+Helfert:2026:ADD:
+  title: "Adaptive Domain Decomposition for Finite-Basis Physics-Informed Neural Networks"
+  year: "2026"
+Heinlein:2026:EON:
+  title: "The Error of Deep Operator Networks Is the Sum of Its Parts: Branch-Trunk and Mode Error Decompositions"
+  year: "2026"
+Husanovic:2025:DON:
+  title: "Deep operator network models for predicting post-burn contraction"
+  year: "2025"
+Sieburgh:2025:CSB:
+  title: "Coarse Spaces Based on Higher-Order Interpolation for Schwarz Preconditioners for Helmholtz Problems"
+  year: "2025"

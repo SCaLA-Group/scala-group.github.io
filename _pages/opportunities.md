@@ -32,8 +32,8 @@ description: Research positions, visits, internships, and collaboration.
       <h2 id="student-opportunities">Theses &amp; internships</h2>
       <div class="scala-opportunity-copy">
         <p>Our student projects cover numerical methods, scientific machine learning, and their applications.</p>
-        <p>Unless a specific funded opportunity is advertised on this page, we generally do not offer funded in-person master’s thesis or internship projects.</p>
-        <p>Contact us to discuss your interests and confirm availability.</p>
+        <p>We generally do not offer funded in-person internships or master’s thesis projects. Funded opportunities are advertised as vacancies. We may also consider supervising projects remotely or hosting visiting students with external funding, such as an <a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students">Erasmus+ traineeship grant</a>.</p>
+        <p>When contacting us, include your degree program, relevant mathematics and programming experience, preferred dates, and research interests. These opportunities depend on a suitable project and available supervision.</p>
       </div>
       <ul class="scala-opportunity-links">
         <li><a href="{{ '/teaching/master-thesis-projects/' | relative_url }}">Master’s theses</a></li>

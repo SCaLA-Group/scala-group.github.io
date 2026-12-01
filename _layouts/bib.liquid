@@ -199,6 +199,23 @@
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0">DOI</a>
       {% endif %}
+      {% for project_relation in site.data.student_publications %}
+        {% assign relation = project_relation[1] %}
+        {% if relation.publications contains entry.key %}
+          {% assign related_project_id = project_relation[0] %}
+          {% assign related_project = site.data.teaching.projects | where: 'id', related_project_id | first %}
+          {% if related_project %}
+            <a
+              class="btn btn-sm z-depth-0"
+              href="{{ related_project.url | relative_url }}"
+              data-student-project="{{ related_project.id }}"
+              aria-label="Student project: {{ related_project.student | escape }} — {{ related_project.title | escape }}"
+            >
+              {%- if related_project.category == 'honours-projects' %}Honours project{% else %}Thesis project{% endif -%}
+            </a>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
       {% assign citation = site.data.publication_citations.papers[entry.key] %}
       {% assign citation_doi = entry.doi | remove: 'https://doi.org/' | downcase | strip %}
       {% if citation_doi == '' and entry.arxiv %}

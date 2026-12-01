@@ -148,6 +148,9 @@
                       {% if project.student %} · {% endif -%}
                       <a href="{{ description.url | relative_url }}">Project PDF</a>
                     {% endif %}
+                    {% if site.data.student_publications[project.id].publications.size > 0 %}
+                      · {% include student_project_publications.liquid project=project compact=true %}
+                    {% endif %}
                   </p>
                 {% endif %}
                 {% if include.category == 'honours-projects' and project.co_supervisors %}
