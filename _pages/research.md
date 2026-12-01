@@ -27,7 +27,7 @@ nav_order: 2
     </section>
   {% endfor %}
   <section class="scala-research-initiatives" aria-labelledby="initiatives">
-    <h2 id="initiatives">Initiatives and networks</h2>
+    <h2 id="initiatives">Research community</h2>
     <ul class="scala-initiative-list">
       {% for initiative in site.data.research_initiatives %}
         <li>

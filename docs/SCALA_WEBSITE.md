@@ -187,3 +187,7 @@ Broad methodology figures are original SVG schematics designed for card-size leg
 ### Co-author websites
 
 Bibliography authors link to group profiles when available, otherwise to verified external websites in `_data/coauthors.yml`. Registry keys are lowercase, transliterated surnames; first-name variants match exactly. Add a separate record for different people sharing a surname, and leave uncertain identities unlinked. The same links appear in expanded author lists. Rendering is shared through `_includes/bibliography_author.liquid`.
+
+## Student projects and publications
+
+Curated student-project/publication links are maintained in `_data/student_publications.yml`. See [the relationship documentation](STUDENT_PUBLICATIONS.md) for the rendering points, evidence standard, and regression check. The same document records the funding guidance and official NA seminar link.

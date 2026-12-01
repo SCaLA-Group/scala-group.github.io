@@ -7,7 +7,7 @@ const base = process.env.SCALA_PREVIEW_URL || "http://localhost:8080/al-folio";
   try {
     const page = await browser.newPage();
     assert.equal((await page.goto(`${base}/opportunities/`)).status(), 200);
-    assert.match(await page.locator("main").innerText(), /generally do not offer funded in-person master’s thesis or internship projects/);
+    assert.match(await page.locator("main").innerText(), /generally do not offer funded in-person internships or master’s thesis projects/);
     for (const theme of ["light", "dark"]) {
       await page.evaluate((theme) => (document.documentElement.dataset.theme = theme), theme);
       await page.waitForTimeout(900);

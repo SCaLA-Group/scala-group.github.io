@@ -1,0 +1,67 @@
+# Curated links matched by student authorship, project scope, and supervision.
+# These are related publications; no automatic inference from author names is used.
+master-thesis-projects-12-ml-solver-parameters:
+  publications:
+    - Zandbergen:2025:IPT
+  source: https://arxiv.org/abs/2310.06717
+  reviewed_on: "2026-12-01"
+master-thesis-projects-14-ddm-ml:
+  publications:
+    - Verburg:2025:DDU
+  source: https://arxiv.org/abs/2407.21266
+  reviewed_on: "2026-12-01"
+master-thesis-projects-20-pinns-longtime-behavior:
+  publications:
+    - Saha:2025:TMD
+  source: https://arxiv.org/abs/2410.01599
+  reviewed_on: "2026-12-01"
+master-thesis-projects-3-rom-fluid-flow-gans:
+  publications:
+    - Kemna:2023:FST
+  source: https://doi.org/10.1002/pamm.202200241
+  reviewed_on: "2026-12-01"
+master-thesis-projects-30-hints:
+  publications:
+    - Wu:2026:DLHIM
+  source: https://arxiv.org/abs/2602.06842
+  reviewed_on: "2026-12-01"
+master-thesis-projects-31-dd-gnns-training:
+  publications:
+    - Varnas:2026:TDA
+  source: https://arxiv.org/abs/2608.22575
+  reviewed_on: "2026-12-01"
+master-thesis-projects-32-ddm-heterogeneous-problems-krylov:
+  publications:
+    - Soliman:2026:SCG
+  source: https://arxiv.org/abs/2511.12726
+  reviewed_on: "2026-12-01"
+master-thesis-projects-34-dd-nns-complex-shaped-domains:
+  publications:
+    - Helfert:2026:ADD
+  source: https://arxiv.org/abs/2611.05659
+  reviewed_on: "2026-12-01"
+master-thesis-projects-36-deeponet-convergence:
+  publications:
+    - Heinlein:2026:EON
+  source: https://arxiv.org/abs/2602.21910
+  reviewed_on: "2026-12-01"
+master-thesis-projects-47-training-generalization-overparameterized-neural-networks:
+  publications:
+    - Kalvankar:2026:SBE
+  source: https://openreview.net/forum?id=ADBBQA7oyU
+  reviewed_on: "2026-12-01"
+master-thesis-projects-5-neural-networks-burn-injuries:
+  publications:
+    - Husanovic:2025:DON
+  source: https://arxiv.org/abs/2411.14555
+  reviewed_on: "2026-12-01"
+master-thesis-projects-8-ddm-helmholtz-part1:
+  publications:
+    - Sieburgh:2025:CSB
+  source: https://arxiv.org/abs/2408.03571
+  reviewed_on: "2026-12-01"
+honours-projects-2-pacmann:
+  publications:
+    - Visser:2026:PAC
+  source: https://arxiv.org/abs/2411.19632
+  reviewed_on: "2026-12-01"
