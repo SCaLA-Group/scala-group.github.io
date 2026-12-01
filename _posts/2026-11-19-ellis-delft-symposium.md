@@ -2,7 +2,7 @@
 layout: post
 title: Bringing the Delft machine learning community together
 date: 2026-11-19
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-02
 permalink: /blog/2026/ellis-delft-symposium/
 description: The ELLIS Symposium at TU Delft featured research talks, a poster fair, and a panel discussion on AI in science.
 thumbnail: /assets/img/blog/2026-events/ellis-delft.svg
@@ -24,7 +24,9 @@ The program covered fundamental AI research and engineering applications. It inc
 
 The panel discussion examined how AI is changing scientific work, including transparency, reproducibility, and the continuing role of human expertise and responsibility.
 
-The [published poster list](https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026) also includes contributions from group members [Giacomo Bottacini]({{ '/people/giacomo-bottacini/' | relative_url }}) on surrogate modeling for subsurface systems and [Arturo De Marinis]({{ '/people/arturo-de-marinis/' | relative_url }}) on structured neural ordinary differential equations for signal decomposition.
+The [published poster list](https://www.tudelft.nl/ellis-delft-unit/about/ellis-delft-machine-learning-symposium-2026) includes group members [Amirreza Pouyan Sadat Madani]({{ '/people/amirreza-pouyan-sadat-madani/' | relative_url }}), [Giacomo Bottacini]({{ '/people/giacomo-bottacini/' | relative_url }}), and [Arturo De Marinis]({{ '/people/arturo-de-marinis/' | relative_url }}). Giacomo’s poster addressed surrogate modeling for subsurface systems, and Arturo’s focused on structured neural ordinary differential equations for signal decomposition.
+
+[Daan Gruntjes]({{ '/people/daan-gruntjes/' | relative_url }}) also attended the symposium.
 
 Thank you to the speakers, poster presenters, and everyone who helped organize the symposium.
 
