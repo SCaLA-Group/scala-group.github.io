@@ -132,14 +132,14 @@
     },
     {
       "asset": "/assets/img/blog/2026-events/ellis-delft.svg",
-      "pages": ["/blog/"],
+      "pages": ["/blog/", "/blog/2026/ellis-delft-symposium/"],
       "uses": ["image"],
-      "sha256": "714f98f9ddffb0191cadc925d3f1443b182b1f601e63efcfdbe3e2bcdab357ad",
-      "checked_on": "2026-11-29",
+      "sha256": "1d7c90c8ec4f4297873f905381fb2be7d9475417f0b84e1f161cdcb945226d8e",
+      "checked_on": "2026-12-02",
       "category": "original-illustration",
       "status": "in-project-provenance",
       "source": "Original vector artwork created for this website",
-      "finding": "No copied third-party photograph, publication figure, or project logo incorporated. No borrowed CC license or invented rights holder is asserted."
+      "finding": "Original architectural event banner inspired by TU Delft’s Aula; no third-party photograph, figure, or logo incorporated."
     },
     {
       "asset": "/assets/img/blog/2026-events/hpsf-community-summit.svg",
