@@ -1,30 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-  <title id="title">Machine learning across disciplines</title>
-  <desc id="desc">Original illustrative event cover. ELLIS DELFT SYMPOSIUM · 2026. NOVEMBER 19 · TU DELFT.</desc>
-  <rect width="1200" height="675" fill="#0c2340" />
-  <rect width="1200" height="8" fill="#00a6d6" />
-  <circle cx="1130" cy="330" r="345" fill="#102e47" />
-  <path d="M827 210L1016 160" stroke="#2596be" stroke-width="4" />
-  <path d="M1016 160L1140 295" stroke="#2596be" stroke-width="4" />
-  <path d="M1140 295L1062 464" stroke="#2596be" stroke-width="4" />
-  <path d="M1062 464L858 466" stroke="#2596be" stroke-width="4" />
-  <path d="M858 466L827 210" stroke="#2596be" stroke-width="4" />
-  <path d="M827 210L967 315" stroke="#2596be" stroke-width="4" />
-  <path d="M1016 160L967 315" stroke="#2596be" stroke-width="4" />
-  <path d="M1140 295L967 315" stroke="#2596be" stroke-width="4" />
-  <path d="M1062 464L967 315" stroke="#2596be" stroke-width="4" />
-  <path d="M858 466L967 315" stroke="#2596be" stroke-width="4" />
-  <circle cx="827" cy="210" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
-  <circle cx="1016" cy="160" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
-  <circle cx="1140" cy="295" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
-  <circle cx="1062" cy="464" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
-  <circle cx="858" cy="466" r="24" fill="#2596be" stroke="#b6edf6" stroke-width="3" />
-  <circle cx="967" cy="315" r="32" fill="#a4ecf0" stroke="#b6edf6" stroke-width="3" />
+  <title id="title">ELLIS Delft Symposium 2026</title>
+  <desc id="desc">Original architectural illustration inspired by TU Delft’s Aula, with the symposium name and November 19, 2026 date.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#e8f4f8"/><stop offset="1" stop-color="#c6e4ed"/></linearGradient>
+    <linearGradient id="concrete" x2="0.2" y2="1"><stop stop-color="#f1f3f2"/><stop offset="1" stop-color="#a9bfc5"/></linearGradient>
+    <linearGradient id="underside" x2="1" y2="1"><stop stop-color="#829ea8"/><stop offset="1" stop-color="#476976"/></linearGradient>
+    <clipPath id="right"><path d="M660 0H1200V675H660Z"/></clipPath>
+  </defs>
+  <rect width="1200" height="675" fill="#0c2340"/>
+  <g clip-path="url(#right)">
+    <rect x="660" width="540" height="675" fill="url(#sky)"/>
+    <circle cx="1100" cy="122" r="210" fill="#fff" opacity=".35"/>
+    <path d="M660 566L1200 518V675H660Z" fill="#a6c5bd"/>
+    <path d="M660 612L1200 574" stroke="#d8e6e5" stroke-width="25"/>
+    <path d="M764 493H1200V553H764Z" fill="#294d5c"/>
+    <path d="M790 500V547M845 500V547M900 500V547M955 500V547M1010 500V547M1065 500V547M1120 500V547M1175 500V547" stroke="#b6cfd4" stroke-width="3"/>
+    <path d="M704 300L1033 177L1350 267L1081 414Z" fill="url(#concrete)"/>
+    <path d="M704 300L1081 414L980 551Z" fill="url(#underside)"/>
+    <path d="M1081 414L1350 267L1077 550L980 551Z" fill="#93adb6"/>
+    <path d="M744 286L1033 181L1317 263L1076 379Z" fill="#243f51"/>
+    <path d="M741 276L1033 166L1329 250L1317 263L1033 181L744 286Z" fill="#edf2f2"/>
+    <path d="M750 299L1034 196L1291 271" fill="none" stroke="#b88c69" stroke-width="7"/>
+    <path d="M748 318L1034 218L1257 284" fill="none" stroke="#bf9878" stroke-width="5"/>
+    <path d="M778 290V328M838 268V310M898 246V290M958 224V270M1018 202V249M1080 210V256M1140 228V272M1200 244V291" stroke="#e1e9e9" stroke-width="3"/>
+    <path d="M731 327L977 540M767 338L978 528M806 350L980 516M846 362L982 503M885 374L984 492M923 386L987 479M962 397L990 467" stroke="#c6d6d9" opacity=".22" stroke-width="2"/>
+    <path d="M980 551L1080 549L1074 574H976Z" fill="#73909a"/>
+    <path d="M686 584H1190" stroke="#6b9290" opacity=".35"/>
+  </g>
+  <path d="M660 0V675" stroke="#00a6d6" stroke-width="5"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="60" y="93" fill="#7bd6eb" font-size="22" letter-spacing="2">ELLIS DELFT SYMPOSIUM · 2026</text>
-    <text x="60" y="292" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">Machine learning</text>
-    <text x="60" y="376" fill="#fff" font-size="66" font-weight="700" letter-spacing="-1.5">across disciplines</text>
-    <path d="M60 498H710" stroke="#45627b" />
-    <text x="60" y="552" fill="#c6d9e6" font-size="24" letter-spacing="1">NOVEMBER 19 · TU DELFT</text>
+    <text x="64" y="180" fill="#7bd6eb" font-size="21" letter-spacing="3">MACHINE LEARNING COMMUNITY</text>
+    <text x="60" y="293" fill="#fff" font-size="96" font-weight="700" letter-spacing="-3">ELLIS Delft</text>
+    <text x="64" y="369" fill="#fff" font-size="57" font-weight="400" letter-spacing="-1">Symposium</text>
+    <path d="M64 416H164" stroke="#00a6d6" stroke-width="4"/>
+    <text x="64" y="473" fill="#c6d9e6" font-size="25">November 19, 2026</text>
+    <text x="64" y="514" fill="#c6d9e6" font-size="23">Aula · TU Delft</text>
   </g>
 </svg>
