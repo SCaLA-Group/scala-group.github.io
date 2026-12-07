@@ -47,7 +47,7 @@ nav_order: 1
 {% if project_title %}<p class="scala-member-topic">{{ project_title | escape }}</p>{% endif %}
 {% assign normalized_project_title = project_title | downcase %}
 {% assign normalized_member_note = member.note | downcase %}
-{% if member.note %}{% unless normalized_project_title contains normalized_member_note %}<p class="scala-member-note">{{ member.note }}</p>{% endunless %}{% endif %}
+{% if member.note %}{% unless normalized_project_title contains normalized_member_note %}<p class="scala-member-note">{% include linked_member_names.liquid names=member.note %}</p>{% endunless %}{% endif %}
 </div>
 <div class="scala-member-links">
 <a href="{{ member.profile_url | relative_url }}#project">{{ member_project.link_label | default: 'Project' | escape }}</a>{% if member.website %}<a href="{{ member.website }}">External profile</a>{% endif %}

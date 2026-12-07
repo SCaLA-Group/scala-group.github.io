@@ -281,7 +281,7 @@ yuhuang-meng:
   summary: The research investigates numerical solvers that combine classical iterative
     methods with machine learning for systems of linear and nonlinear equations.
   title_is_descriptive: true
-  co_supervisors: Jing Zhao
+  co_supervisors: Jing Zhao (Deltares)
   source_url: https://arxiv.org/abs/2610.07211
   links:
     - label: Related preprint

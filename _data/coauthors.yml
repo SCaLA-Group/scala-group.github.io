@@ -450,7 +450,8 @@
 
 "zhao":
   - firstname: ["Jing", "J."]
-    url:
+    link_names: ["Jing Zhao"]
+    url: https://www.deltares.nl/en/expertise/our-people/jing-zhao
 
 "zunker":
   - firstname: ["Henrik", "H."]
