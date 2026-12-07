@@ -38,7 +38,7 @@
       {% endif %}
     {% endif %}
     {% if member.note and member.category != 'alumni' %}
-      <p>{{ member.note | escape }}</p>
+      <p>{% include linked_member_names.liquid names=member.note %}</p>
     {% endif %}
     {% if contact_email or profile.links.size > 0 or member.website %}
       <nav class="scala-profile-links" aria-label="Contact and academic profiles">

@@ -1,6 +1,19 @@
 {%- comment -%}Link known names in plain-text metadata; retain spelling and punctuation.{%- endcomment -%}
 {%- assign linked_names_text = include.names | escape -%}
 {%- if linked_names_text != '' -%}
+  {%- for external_group in site.data.coauthors -%}
+    {%- assign external_group_index = forloop.index -%}
+    {%- for external_person in external_group[1] -%}
+      {%- assign external_person_index = forloop.index -%}
+      {%- if external_person.url != blank -%}
+        {%- for external_name in external_person.link_names -%}
+          {%- capture external_token -%}SCALA_EXTERNAL_{{ external_group_index }}_{{ external_person_index }}_{{ forloop.index }}_END{%- endcapture -%}
+          {%- assign external_name_escaped = external_name | escape -%}
+          {%- assign linked_names_text = linked_names_text | replace: external_name_escaped, external_token -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
   {%- for linked_person in site.data.people -%}
     {%- assign linked_person_index = forloop.index -%}
     {%- assign linked_person_profile = site.data.member_profiles[linked_person.id] -%}
@@ -33,6 +46,19 @@
       {%- capture linked_name_token -%}SCALA_MEMBER_{{ linked_person_index }}_NAME_{{ forloop.index }}_END{%- endcapture -%}
       {%- capture linked_name_anchor -%}<a href="{{ linked_person.profile_url | relative_url }}">{{ linked_name | escape }}</a>{%- endcapture -%}
       {%- assign linked_names_text = linked_names_text | replace: linked_name_token, linked_name_anchor -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- for external_group in site.data.coauthors -%}
+    {%- assign external_group_index = forloop.index -%}
+    {%- for external_person in external_group[1] -%}
+      {%- assign external_person_index = forloop.index -%}
+      {%- if external_person.url != blank -%}
+        {%- for external_name in external_person.link_names -%}
+          {%- capture external_token -%}SCALA_EXTERNAL_{{ external_group_index }}_{{ external_person_index }}_{{ forloop.index }}_END{%- endcapture -%}
+          {%- capture external_anchor -%}<a href="{{ external_person.url | escape }}">{{ external_name | escape }}</a>{%- endcapture -%}
+          {%- assign linked_names_text = linked_names_text | replace: external_token, external_anchor -%}
+        {%- endfor -%}
+      {%- endif -%}
     {%- endfor -%}
   {%- endfor -%}
 {%- endif -%}
