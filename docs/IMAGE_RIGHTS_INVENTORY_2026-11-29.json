@@ -1332,6 +1332,20 @@
       "status": "policy-backed-identification",
       "policy": "https://lfprojects.org/policies/trademark-policy/",
       "finding": "Official unchanged logo; link to the project homepage provided wherever displayed. Attribution identifies Trilinos and LF Projects. This is a specific logo-use policy, not a blanket CC license."
+    },
+    {
+      "asset": "/assets/img/people/sahir-sujahudeen.jpg",
+      "pages": ["/group/", "/people/sahir-sujahudeen/"],
+      "uses": ["image"],
+      "sha256": "c3814bce85de13886f9953edb7af0fe8802edb81e643f54e9185e0fa22f208c2",
+      "checked_on": "2026-12-07",
+      "category": "member-portrait",
+      "status": "owner-confirmed-use",
+      "source": "Portrait supplied by Alexander in the website editing conversation on December 7, 2026.",
+      "finding": "Supplied for use as Sahir’s portrait on the group website. No public license or photographer identity was provided; no independent rights-holder statement is inferred.",
+      "modification": "Original attached image retained; portrait framing uses the existing website layout.",
+      "confirmed_on": "2026-12-07",
+      "confirmation_basis": "Alexander explicitly requested replacing Sahir’s photo with the attached portrait, overriding the general TU Delft-source preference for this image."
     }
   ]
 }
