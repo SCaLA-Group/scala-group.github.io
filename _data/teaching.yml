@@ -1466,6 +1466,23 @@ projects:
     links:
       - label: Project description
         url: "/assets/pdf/thesis_projects/2026/2026-voskov_heinlein-foundation-model-proxies-porous-media/2026-voskov_heinlein-foundation-model-proxies-porous-media-project-description.pdf"
+  - id: master-thesis-projects-61-machine-learning-water-supply-optimization
+    category: master-thesis-projects
+    title: Machine Learning for Real-Time Groundwater Recharge Optimization in Zurich
+    summary: The project investigates machine learning for predicting starting values for real-time groundwater recharge optimization in Zurich. It uses pumping rates, hydrogeological conditions, and previous simulation and optimization results to improve optimization quality and reduce computational cost.
+    summary_source: /assets/pdf/thesis_projects/2026/2026-heinlein_kuenze_oechslin-water-supply-optimization/machine-learning-water-supply-optimization.pdf
+    summary_source_note: Concise version of the supplied project description.
+    summary_reviewed_on: "2026-12-13"
+    institution: TU Delft
+    status: open
+    order: 61
+    url: "/teaching/projects/master-thesis-projects-61-machine-learning-water-supply-optimization/"
+    collaboration: Kuenze Numerical Engineering and Water Supply Zurich
+    supervisors: Alexander Heinlein
+    co_supervisors: Rouven Kuenze (Kuenze Numerical Engineering), Rahel Oechslin (Water Supply Zurich)
+    links:
+      - label: Project description
+        url: "/assets/pdf/thesis_projects/2026/2026-heinlein_kuenze_oechslin-water-supply-optimization/machine-learning-water-supply-optimization.pdf"
   - id: master-thesis-projects-8-ddm-helmholtz-part1
     category: master-thesis-projects
     title: Domain Decomposition Techniques for the Helmholtz Equation
