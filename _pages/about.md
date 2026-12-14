@@ -3,7 +3,7 @@ layout: default
 title: Home
 permalink: /
 homepage: true
-description: Scalable Scientific and Learning Algorithms at TU Delft. Research in scientific computing, numerical methods, and machine learning.
+description: Scalable Scientific Computing and Learning Algorithms at TU Delft. Research in scientific computing, numerical methods, and machine learning.
 ---
 
 {% capture home_link_icon %}<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align: text-bottom"><circle cx="10" cy="10" r="8.25"/><path d="m8.5 6.5 3.5 3.5-3.5 3.5"/></svg>{% endcapture %}
@@ -13,7 +13,7 @@ description: Scalable Scientific and Learning Algorithms at TU Delft. Research i
     <div class="scala-home-introduction">
       <p class="scala-eyebrow">SCaLA · TU Delft</p>
       <h1 id="home-title">Scientific computing.<br>Machine learning.<br><span>At scale.</span></h1>
-      <p class="scala-home-summary">SCaLA (Scalable Scientific and Learning Algorithms) brings together numerical analysis, scientific computing, and machine learning at TU Delft. We develop scalable methods for partial differential equations, combining domain decomposition, multiscale methods, high-performance computing, and scientific machine learning. Our work connects mathematical foundations with research software and applications in engineering and the life sciences.</p>
+      <p class="scala-home-summary">SCaLA (Scalable Scientific Computing and Learning Algorithms) brings together numerical analysis, scientific computing, and machine learning at TU Delft. We develop scalable methods for partial differential equations, combining domain decomposition, multiscale methods, high-performance computing, and scientific machine learning. Our work connects mathematical foundations with research software and applications in engineering and the life sciences.</p>
       <div class="scala-actions">
         <a class="scala-button" href="{{ '/research/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a>
         <a class="scala-home-text-link" href="{{ '/group/' | relative_url }}">Meet the group <span aria-hidden="true">→</span></a>
