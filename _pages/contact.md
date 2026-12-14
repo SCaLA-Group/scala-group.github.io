@@ -14,7 +14,7 @@ You can also contact researchers directly through the [Group page]({{ '/group/' 
 
 ## Find us
 
-**SCaLA — Scalable Scientific and Learning Algorithms**  
+**SCaLA — Scalable Scientific Computing and Learning Algorithms**  
 Delft Institute of Applied Mathematics (DIAM)  
 Faculty of Electrical Engineering, Mathematics and Computer Science  
 Delft University of Technology  

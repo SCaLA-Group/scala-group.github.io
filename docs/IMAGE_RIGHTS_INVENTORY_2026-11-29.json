@@ -784,8 +784,8 @@
         "/teaching/projects/member-uzay-eskikoy/"
       ],
       "uses": ["image"],
-      "sha256": "f0d352df7817a7cea438efe54a6e28fd9f4c73432f21fa46d9ce01bff72d362d",
-      "checked_on": "2026-11-29",
+      "sha256": "96cbb941b4e77972cbb021d59c44b424b7682f1ae6e29344a0e895e9f3f38eb1",
+      "checked_on": "2026-12-14",
       "category": "site-branding",
       "status": "owner-supplied-provenance",
       "source": "Owner-supplied SCaLA branding; TikZ source under docs/branding/",
