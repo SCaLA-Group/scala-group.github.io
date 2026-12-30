@@ -83,6 +83,7 @@ scientific-machine-learning:
   title: Scientific machine learning
   research_anchor: scientific-machine-learning
   publications:
+    - Bedwal:2026:BLEND
     - Mollaali:2026:CKU
     - Yang:2025:NSH
     - Wu:2026:DLHIM
@@ -284,6 +285,7 @@ computational-fluid-dynamics:
   title: Computational fluid dynamics
   research_anchor: multiphysics-and-multiscale-models
   publications:
+    - Bedwal:2026:BLEND
     - Heinlein:2026:MBO
     - Heinlein:2025:CDF
     - Zandbergen:2025:IPT
@@ -359,6 +361,7 @@ applications:
   title: Applications
   research_anchor: multiphysics-and-multiscale-models
   publications:
+    - Bedwal:2026:BLEND
     - Husanovic:2025:DON
     - Balzani:2024:CFP
     - Frei:2023:TPT
@@ -417,6 +420,7 @@ physics-informed-learning:
   title: Physics-informed learning
   research_anchor: scientific-machine-learning
   publications:
+    - Bedwal:2026:BLEND
     - Wu:2026:DLHIM
     - Visser:2026:PAC
     - Grimm:2025:LSO
@@ -641,6 +645,7 @@ training-optimization:
   title: Training and optimization
   research_anchor: scientific-machine-learning
   publications:
+    - Bedwal:2026:BLEND
     - Yang:2025:NSH
     - Grimm:2024:SHS
     - Visser:2026:PAC
